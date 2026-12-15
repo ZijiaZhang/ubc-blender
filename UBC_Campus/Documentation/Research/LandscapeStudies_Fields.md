@@ -1,0 +1,11 @@
+# Ken Woods Field and the pavilion gardens
+
+v027 · FieldEdges · **Pending user testing**
+
+The [campus landscape inventory](../../References/GIS/ubcv_landscape_soft.geojson) locates Ken Woods Field at object 4161. Its four corners cover approximately 9,518 m². The mesh interpolates that quadrilateral in the Garden frame. Each row follows the original terrain. [UBC Sport Facilities](https://sportfacilities.ubc.ca/thunderbird-park/) gives the playing dimensions as 120 × 75 yards, or 109.728 × 68.58 m. The field includes a run-off margin outside the linework.
+
+The [UBC upgrade account](https://sportfacilities.ubc.ca/construction-news/completed-projects/wolfson-west-ken-woods-field-upgrades/) documents artificial turf and improved lighting. [AFTN’s venue photographs and site description](https://aftn.ca/the-grounds-of-league1-bc-ken-woods-field-ubc-vancouver-home-of-vancouver-whitecaps-u19-and-girls-elite/) support the high fence, low opposite rail, cedar screen, covered stand and open bleachers. The positions of the stands are inferred from the recesses in the west bed. The precise tiers, cover, lights, gate positions and line layout are estimates. The inlays portray a full soccer pitch. The six light masts are exterior geometry only. No match, logos, temporary advertising or crowd is depicted.
+
+The [campus tree register](../../References/GIS/ubcv_campus_trees.geojson) places western red cedars along the side of East Mall. The clipped screen adds mass between the existing stems. It includes three breaks along planting bed 1067. The pavilion’s north and west approaches receive additional low plants in 1097 and 1217. On the stadium side, the planting in 673 continues the round lawn at the football centre. [The local access routes](../../References/GIS/ubcv_routes.geojson) inform links 604, 1216, 3095, 5907 and 5958. Route 1216 passes through part of the mapped pavilion, so the strip east of that building starts beyond the façade.
+
+The landscape work preserves the original trees, grade and earlier building geometry. Contact is approximated with individual boxes for the seats, goals, fence and mast bases. **WoodsTouchline**, **WoodsStand**, **PavilionPath** and **FootballGarden** are navigation stations. Field lighting, terrain contact, markings and vegetation await visual review by the user.

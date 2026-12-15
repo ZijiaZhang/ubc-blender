@@ -1,0 +1,7 @@
+# Panhellenic House
+
+UBC PANH VBL10313 occupies 2770 Wesbrook Mall. The survey U has a 6.97 m recess width at entrance 624, reached on diagonal route 2360 between lawns 2797 and 2808. The model follows those coordinates to (519.970, −1194.292). PanhellenicWest and PanhellenicNorth look from Wesbrook into the entrance and towards the northern wing.
+
+[VanMar construction photographs](https://bc.vanmarconstructors.com/projects/panhellenic-sorority-house/) show the two projecting standing-seam bays, long narrow transoms, buff brick to the third level, upper siding and broad wood soffits. [UBC Sororities](https://www.ubcsororities.com/housing.html) gives the entry view with the two perpendicular stone signs. The [Vancouver Alumnae Panhellenic Association](https://vanpanhellenic.ca/overview.html) identifies the same address. The August 2024 panorama YC1dM6RJXwQYZul-hG2qrg at 59° and [oblique](https://www.google.com/maps/@49.258508,-123.239032,175a,35y,39.47t/data=!3m1!1e3) support the four visible levels and open court. Campus GIS counts five floors. The NRCan 1 m surface shows hips near 108 m and soffits near 106 m.
+
+Individual room openings, rear bay arrangements, signs and roof valley joins use photographic proportions. Existing ground provides the pedestrian walking surface at the front steps. All image references were used for observation. No image data is included. User testing pending.

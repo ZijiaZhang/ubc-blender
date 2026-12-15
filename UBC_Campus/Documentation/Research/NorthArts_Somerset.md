@@ -1,0 +1,9 @@
+# Somerset and Binning Studios
+
+v048 · SomersetStudio · Pending user testing
+
+The [UBC Binning Studio heritage assessment](https://planning.ubc.ca/sites/default/files/2019-12/HERITAGE_UBC_BinningStudioSOS.pdf) records the truss profile, longitudinal fenestration and paired studios. The green rendered walls, warm gable panels, low white barge boards and the high row of small subdivided windows follow the building photos and elevations. The two studios use independent roof pitches and gutter heights. The former University Boulevard buildings now have multiple doors on their side elevations.
+
+UBC footprints VBL10130 and VBL10134 and 17 mapped entrance records locate the principal walls, paired shutters, smaller service doors and two side projections. The Garden frame places the Somerset walls between x −209.23 and −189.87 m. Binning's west wall is x −230.50 m. The 1 m HRDEM surface suggests a ridge at 101.95 m at Somerset and 97.47 m on the Binning gable, dropping to a level north wing with a roof at 95.68 m. Small projections use their own lower coping. Ground elevations at entrances come from the campus triangulation.
+
+Team observations from [June 2022 UBC Street View](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICOh5_yNg&heading=235&pitch=8), [Binning west](https://www.google.com/maps/@?api=1&map_action=pano&pano=KEpnsxjPdLy0WBIW-0RNxQ&heading=97&pitch=9) and [the roof oblique](https://www.google.com/maps/@49.26397,-123.254646,97a,35y,39.47t/data=!3m1!1e3) informed the tripled sashes, dull olive north return, red divisions, silver Somerset roof and skylights. Exact spacing, downspouts, door hardware, threshold profiles and hatch positions are estimates. The side corridor remains open. Cross-link, access rails and interior workshops remain unresolved. SomersetFront and BinningFront approach the ensemble from the east and south.

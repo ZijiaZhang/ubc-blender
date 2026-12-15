@@ -1,0 +1,52 @@
+# Campus exterior source notes, volume 8
+
+Follow-up to [volume 7](GeographicAudit_ExteriorSources7.md). On 13 December 2026 the [historic structure index](GeographicAudit_Structures.json) left six small polygons without parent IDs. The site uses below explain why the six should be treated separately from the current main building inventory. The oblique views establish context. Maps copyright dates do not reliably date the individual aerial captures.
+
+## Historical outbuildings
+
+| Historical object number | Source | Interpretation |
+|---|---|---|
+| 720 | [stadium edge](https://www.google.com/maps/@49.254514,-123.242344,67a,35y,39.47t/data=!3m1!1e3) | Trees partly obscure a short pale rectangular feature near the sports grounds. There is no clear indication of a separate occupied building. Leave its precise form open. |
+| 729 | [Ross and Gray](https://www.google.com/maps/@49.250471,-123.235676,99a,35y,39.47t/data=!3m1!1e3), [Aug 2024](https://www.google.com/maps/@?api=1&map_action=pano&pano=E_IhIl0bfAZjQKzMv8ynQg&heading=142&pitch=4&fov=84), [2022 site description, section 2](https://planning.ubc.ca/sites/default/files/2023-05/UBC26%20-%20Preliminary%20Geotechnical%20Report%20-%20Rev%200%20-%20Signed%26Sealed%20-%202022-12-22.pdf#page=1), [UBC Lot 26](https://planning.ubc.ca/Lot26) | A single-storey sales pavilion stood at the west end of Lot 26. The approved design places open space there. Omit the historic pavilion in a scene using the new scheme. |
+| 730, 731, 732 | [Binning Road](https://www.google.com/maps/@49.250929,-123.2299,107a,35y,39.47t/data=!3m1!1e3), [interim yard location](https://charlesmenzies.substack.com/p/south-campus-works-yard-redevelopment), [replacement application](https://planning.ubc.ca/UNAWorksYard) | These small sheds and a broad pale roof belong to the interim yard east of Theory. The permit anticipates relocation to South Campus. The relocation date is uncertain. Retain as provisional context only if modelling the earlier streetscape. |
+| 741 | [edge of UBC Farm](https://www.google.com/maps/@49.250626,-123.237453,70a,35y,39.47t/data=!3m1!1e3) | Green rectangular housings under the trees beside the trail. Treat as site furniture unless new ground photography establishes an occupied building. |
+
+## Gray Avenue
+
+| Building | Public views from August 2024 | Exterior notes |
+|---|---|---|
+| CYPR | [west](https://www.google.com/maps/@?api=1&map_action=pano&pano=myFfe0GMM4ORNVMv-9piPA&heading=87&pitch=8&fov=84), [north](https://www.google.com/maps/@?api=1&map_action=pano&pano=TzY7P5XMyjztq_feeMd5eg&heading=151&pitch=6&fov=84) | Pale brick, olive spandrels, projecting shallow frosted balcony panels and a short flight through a stone retaining wall with a clipped hedge. |
+| DAHL | [north](https://www.google.com/maps/@?api=1&map_action=pano&pano=G-LOCVDJ2vwM0rn9yOANsA&heading=154&pitch=13&fov=84) | Brick uprights between stretches of grey-green siding. Black horizontal balcony rails, white frames and reddish timber at ground level. |
+| EVLV | [Wesbrook Mall](https://www.google.com/maps/@?api=1&map_action=pano&pano=iEwTHJdEvpXFO0-VcObLgA&heading=53&pitch=15&fov=84) | Opaque white balcony panels alternate with recessed ochre and dark panels. Greenish screened fences and planting sit above a smooth concrete wall. |
+| ULTM | [south](https://www.google.com/maps/@?api=1&map_action=pano&pano=2TC7Tn0pYs2RfTfFmvvtzw&heading=357&pitch=14&fov=84), [neighbourhood](https://www.google.com/maps/@49.250896,-123.234188,164a,35y,39.47t/data=!3m1!1e3) | Tan brick, dark shingles, orange spandrels, black balustrades and low street-facing planters with tufted grasses. |
+
+## Hebb, Hennings and Hospital Lane
+
+The first three passages were photographed by UBC Studios in June 2022. The dates on the two Hospital Lane views matter because the July 2018 panorama has temporary plywood hoardings in front of the link.
+
+| Passage | Street View | Visible features |
+|---|---|---|
+| HENN west | [east](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2660809%2C-123.2523394&heading=63&pitch=0&fov=84), [west](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2662126%2C-123.2521378&heading=244&pitch=0&fov=84) | Asphalt beside the black mesh ramp enclosure. Five blue bins line the adjoining paved strip. Metal hoods over the lower doors. |
+| HEBB link | [skybridge](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2663073%2C-123.2517415&heading=244&pitch=-3&fov=84), [Hebb 100](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2663073%2C-123.2517415&heading=107&pitch=-7&fov=84), [planting](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2663073%2C-123.2517415&heading=12&pitch=-4&fov=84) | Seven silver hoops beside the low white wall. A narrow dark strip crosses the jointed concrete and returns along the building. Slim square bollards beneath the bridge. Small dark plaque and wall light beside the inset doorway. |
+| WLIB | [uphill May 2023](https://www.google.com/maps/@?api=1&map_action=pano&pano=B-GPGOZ-SV5u-qda8l6mUw&heading=317&pitch=1&fov=84), [parking area](https://www.google.com/maps/@?api=1&map_action=pano&pano=B-GPGOZ-SV5u-qda8l6mUw&heading=43&pitch=1&fov=84) | Chipped yellow curb, segmented concrete walk, continuous two-rail galvanized handrail and sloping hedge. Two mushroom-shaped lights along the walk and smaller hood lamps on the rough concrete wall. |
+| IRC | [steps May 2023](https://www.google.com/maps/@?api=1&map_action=pano&pano=f3tlLMqRVtCZf8axZ3ohiw&heading=334&pitch=1&fov=84), [earlier works Jul 2018](https://www.google.com/maps/@?api=1&map_action=pano&pano=GgRpSO-bi1etSGIeJ5yycA&heading=335&pitch=1&fov=84) | A separate broad riser, then two short flights of about four and five steps to the red door beside three frosted panes. The handrail on the west side is a rusty red. The L-shaped planter contains a low spreading tree. |
+
+## Agronomy Road
+
+[Rix from the south, UBC Studios July 2022](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2616829%2C-123.2460693&heading=329&pitch=2&fov=74) shows a white-framed door at the left of the recess, a narrow sidelight, wider right-hand panes and transoms. The central canopy projects beyond the flanking red hoods above a darker patch of pavers. About ten cycle hoops follow the wall toward the intersection. The [August 2024 west corner](https://www.google.com/maps/@?api=1&map_action=pano&pano=QaJsFtvOfJ_ewYSmpQTyWw&heading=349&pitch=4&fov=72) and [intersection](https://www.google.com/maps/@?api=1&map_action=pano&pano=BaP-qIbAqhf-L03fhM13fA&heading=314&pitch=8&fov=84) distinguish the open drive between the buildings from the glazed entrance. The drive has three lengthwise strips of concrete with clipped shrubs on both sides and parallel parking at McGavin.
+
+## Library Garden
+
+| Place | Views | Exterior notes |
+|---|---|---|
+| KLIB | [northern return](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2668652%2C-123.255627&heading=132&pitch=17&fov=84), [service court](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2665699%2C-123.2553388&heading=354&pitch=13&fov=84), [south](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2662573%2C-123.2544548&heading=307&pitch=9&fov=84) | UBC Studios July 2019 shows four rows of eight diamond-shaped windows on the ochre wall, two steel doors below illuminated fixtures on the raised level and a stair to the nearer door with a blue nameplate fixed to its rail. The lower court behind the white railing descends to a grey door and roll-up beside yellow bollards. |
+| IRSC | [entrance Jul 2019](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2672703%2C-123.2534946&heading=214&pitch=0&fov=62), [lower court Aug 2021](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2671967%2C-123.2538071&heading=355&pitch=-9&fov=84) | Recessed door between a dark-clad wing and sloping timber post. Low concrete walls with tubular handrails along the path, irregular granite slabs on grass above the pool. The August 2021 panorama points roughly a quarter turn away from its indicated compass direction, so use it for appearance only. |
+| CLCK | [tower base Jul 2019](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2672703%2C-123.2534946&heading=335&pitch=9.5&fov=62), [plaza](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2672598%2C-123.2531977&heading=235&pitch=-1&fov=84) | Alternating blue and gold glass units above a recessed channel with a small pale plaque. Three steps, narrow dark rails, and adjacent green, grey and black bins. |
+
+## Street planting and paving beside laboratories
+
+| Place | Views | Exterior notes |
+|---|---|---|
+| SPPH, FBIC and BRC | [west Aug 2024](https://www.google.com/maps/@?api=1&map_action=pano&pano=wHbPN-QmSfXGPaeTVQrLag&heading=62&pitch=-1&fov=84), [north wall](https://www.google.com/maps/@?api=1&map_action=pano&pano=aQemfDAwszeeuBnc2552-A&heading=115&pitch=0&fov=84), [east](https://www.google.com/maps/@?api=1&map_action=pano&pano=H2mUASRN45EpokNm9dy_9w&heading=73&pitch=2&fov=84), [crossing May 2023](https://www.google.com/maps/@?api=1&map_action=pano&pano=2qzAp8Zm9brjwVnyNvGjNQ&heading=245&pitch=-2&fov=84) | A narrow asphalt lane divides a broad walk beside five trees from the black ribbed FBIC facade. Ferns, small shrubs, two stones and a strip of light gravel border the wall. The older view records the crossing and signage before completion. |
+| MSL and FNH | [west Aug 2024](https://www.google.com/maps/@?api=1&map_action=pano&pano=bp9KYMpesSgCWuP0f2te2g&heading=62&pitch=1&fov=84), [east](https://www.google.com/maps/@?api=1&map_action=pano&pano=Nnc89HfbXQAAWGJkUoyNXw&heading=242&pitch=0&fov=84) | Dark green doors, yellow bollard, worn yellow curb, paired silver lights and peach concrete below projecting upper floors. Galvanized picket rails at the other end of MSL. The FNH walk has a low wall, fine railings and a square bin alongside ivy. |
+| MEDC and WLIB | [west May 2016](https://www.google.com/maps/@?api=1&map_action=pano&pano=WXK-9q8NAbWbSrxedSIDxg&heading=62&pitch=-2&fov=84), [east Jul 2019](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2650378%2C-123.2474186&heading=244&pitch=1&fov=84) | An upright blue map stands near the west end of the aggregate path through evergreen planting. Two short lights between MEDC terrace and broad steps at the library, with cycle hoops and a bench beside the steps. |

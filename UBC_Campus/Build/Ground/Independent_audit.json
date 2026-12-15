@@ -1,0 +1,1174 @@
+{
+  "frame": {
+    "equal": true,
+    "v003_hash": "36dd67342760fbab1f765bb0d5e950d7365f133be30e3953c34cd6b16f3c1564",
+    "v004_hash": "36dd67342760fbab1f765bb0d5e950d7365f133be30e3953c34cd6b16f3c1564",
+    "differences": []
+  },
+  "lighting": {
+    "equal": true,
+    "v003_hash": "fb5fe4f54625058d4ab39a217c9449629498a80dd575129941ef5a1049b8c6a8",
+    "v004_hash": "fb5fe4f54625058d4ab39a217c9449629498a80dd575129941ef5a1049b8c6a8",
+    "differences": []
+  },
+  "cameras": {
+    "Bend": {
+      "equal": true,
+      "v003_hash": "6e355f72d37a7e8d32fb89c15ce4734e1037d6d9096d77dca352690cf4226e9a",
+      "v004_hash": "6e355f72d37a7e8d32fb89c15ce4734e1037d6d9096d77dca352690cf4226e9a",
+      "differences": [],
+      "details": {
+        "world": [
+          [
+            0.8867138624191284,
+            0.09166216850280762,
+            -0.45314064621925354,
+            -8.741466522216797
+          ],
+          [
+            -0.4623185098171234,
+            0.17580543458461761,
+            -0.8691110610961914,
+            30.150615692138672
+          ],
+          [
+            -8.250616190252913e-09,
+            0.980148196220398,
+            0.19826623797416687,
+            83.1500015258789
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "basis": [
+          [
+            0.5658764839172363,
+            0.16346853971481323,
+            -0.8081223964691162,
+            -28.860000610351562
+          ],
+          [
+            -0.8244900107383728,
+            0.11219420284032822,
+            -0.5546428561210632,
+            -13.420000076293945
+          ],
+          [
+            -8.250616190252913e-09,
+            0.980148196220398,
+            0.19826623797416687,
+            83.1500015258789
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "parent": "EPSG 32610 \u00b7 Garden frame",
+        "optics": {
+          "type": "PERSP",
+          "lens": 34.0,
+          "sensor_fit": "AUTO",
+          "sensor_width": 36.0,
+          "sensor_height": 24.0,
+          "shift_x": 0.0,
+          "shift_y": 0.0,
+          "clip_start": 0.03500000014901161,
+          "clip_end": 800.0
+        },
+        "dof": {
+          "use_dof": true,
+          "focus_subtarget": "",
+          "focus_distance": 3.984546422958374,
+          "aperture_fstop": 10.0,
+          "aperture_blades": 0,
+          "aperture_rotation": 0.0,
+          "aperture_ratio": 1.0
+        },
+        "focus_object": null
+      }
+    },
+    "Curb": {
+      "equal": true,
+      "v003_hash": "ff92dd81f8570e5a5223b94738c15aac022b3edd5759c43455dca13d52cdcf65",
+      "v004_hash": "ff92dd81f8570e5a5223b94738c15aac022b3edd5759c43455dca13d52cdcf65",
+      "differences": [],
+      "details": {
+        "world": [
+          [
+            0.8147744536399841,
+            0.16929668188095093,
+            -0.5545098185539246,
+            23.45220184326172
+          ],
+          [
+            -0.5797780156135559,
+            0.23791640996932983,
+            -0.7792645692825317,
+            34.889305114746094
+          ],
+          [
+            8.914426530282071e-08,
+            0.9564175009727478,
+            0.29200273752212524,
+            87.31999969482422
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "basis": [
+          [
+            0.4472138583660126,
+            0.26117509603500366,
+            -0.8554456830024719,
+            1.7899999618530273
+          ],
+          [
+            -0.8944270610809326,
+            0.13058774173259735,
+            -0.42772313952445984,
+            -24.350000381469727
+          ],
+          [
+            8.914426530282071e-08,
+            0.9564175009727478,
+            0.29200273752212524,
+            87.31999969482422
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "parent": "EPSG 32610 \u00b7 Garden frame",
+        "optics": {
+          "type": "PERSP",
+          "lens": 45.0,
+          "sensor_fit": "AUTO",
+          "sensor_width": 36.0,
+          "sensor_height": 24.0,
+          "shift_x": 0.0,
+          "shift_y": 0.0,
+          "clip_start": 0.03500000014901161,
+          "clip_end": 800.0
+        },
+        "dof": {
+          "use_dof": true,
+          "focus_subtarget": "",
+          "focus_distance": 2.431481122970581,
+          "aperture_fstop": 10.0,
+          "aperture_blades": 0,
+          "aperture_rotation": 0.0,
+          "aperture_ratio": 1.0
+        },
+        "focus_object": null
+      }
+    },
+    "Flight": {
+      "equal": true,
+      "v003_hash": "73c923af966f4a2192cb4dff0a25bd73dea2802ae5accac51363231ca6685ec6",
+      "v004_hash": "73c923af966f4a2192cb4dff0a25bd73dea2802ae5accac51363231ca6685ec6",
+      "differences": [],
+      "details": {
+        "world": [
+          [
+            0.8664222359657288,
+            0.03399970009922981,
+            -0.49815303087234497,
+            -12.779886245727539
+          ],
+          [
+            -0.4993119239807129,
+            0.058997370302677155,
+            -0.8644112944602966,
+            23.49571990966797
+          ],
+          [
+            -6.3669105543340265e-09,
+            0.9976789951324463,
+            0.06809309870004654,
+            81.83000183105469
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "basis": [
+          [
+            0.530592679977417,
+            0.057717543095350266,
+            -0.8456595540046692,
+            -35.54999923706055
+          ],
+          [
+            -0.8476269245147705,
+            0.03612969443202019,
+            -0.5293611884117126,
+            -17.399999618530273
+          ],
+          [
+            -6.3669105543340265e-09,
+            0.9976789951324463,
+            0.06809309870004654,
+            81.83000183105469
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "parent": "EPSG 32610 \u00b7 Garden frame",
+        "optics": {
+          "type": "PERSP",
+          "lens": 32.0,
+          "sensor_fit": "AUTO",
+          "sensor_width": 36.0,
+          "sensor_height": 24.0,
+          "shift_x": 0.0,
+          "shift_y": 0.0,
+          "clip_start": 0.03500000014901161,
+          "clip_end": 800.0
+        },
+        "dof": {
+          "use_dof": true,
+          "focus_subtarget": "",
+          "focus_distance": 4.552657604217529,
+          "aperture_fstop": 10.0,
+          "aperture_blades": 0,
+          "aperture_rotation": 0.0,
+          "aperture_ratio": 1.0
+        },
+        "focus_object": null
+      }
+    },
+    "LawnEdge": {
+      "equal": true,
+      "v003_hash": "4c787b2228b15064c34df30cdb3b8976cb4dc163d756eb0cbac8b275b1d511d7",
+      "v004_hash": "4c787b2228b15064c34df30cdb3b8976cb4dc163d756eb0cbac8b275b1d511d7",
+      "differences": [],
+      "details": {
+        "world": [
+          [
+            0.6164328455924988,
+            -0.10963691771030426,
+            0.7797372937202454,
+            23.841636657714844
+          ],
+          [
+            0.7874075174331665,
+            0.0858306959271431,
+            -0.6104281544685364,
+            40.95175552368164
+          ],
+          [
+            6.05923773377981e-08,
+            0.9902589917182922,
+            0.13923779129981995,
+            87.1500015258789
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "basis": [
+          [
+            0.913943350315094,
+            -0.05650857836008072,
+            0.40188851952552795,
+            4.980000019073486
+          ],
+          [
+            0.4058418571949005,
+            0.1272554248571396,
+            -0.9050405621528625,
+            -19.18000030517578
+          ],
+          [
+            6.05923773377981e-08,
+            0.9902589917182922,
+            0.13923779129981995,
+            87.1500015258789
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "parent": "EPSG 32610 \u00b7 Garden frame",
+        "optics": {
+          "type": "PERSP",
+          "lens": 47.0,
+          "sensor_fit": "AUTO",
+          "sensor_width": 36.0,
+          "sensor_height": 24.0,
+          "shift_x": 0.0,
+          "shift_y": 0.0,
+          "clip_start": 0.03500000014901161,
+          "clip_end": 800.0
+        },
+        "dof": {
+          "use_dof": true,
+          "focus_subtarget": "",
+          "focus_distance": 3.1600799560546875,
+          "aperture_fstop": 10.0,
+          "aperture_blades": 0,
+          "aperture_rotation": 0.0,
+          "aperture_ratio": 1.0
+        },
+        "focus_object": null
+      }
+    },
+    "Overlook": {
+      "equal": true,
+      "v003_hash": "ef156c2fc26e20720dced483e4bf7c83721fde66bac3ee77d8f7322f287d812a",
+      "v004_hash": "ef156c2fc26e20720dced483e4bf7c83721fde66bac3ee77d8f7322f287d812a",
+      "differences": [],
+      "details": {
+        "world": [
+          [
+            0.8984837532043457,
+            0.0012635549064725637,
+            -0.4390048682689667,
+            -14.564516067504883
+          ],
+          [
+            -0.4390066862106323,
+            0.0025860806927084923,
+            -0.8984801173210144,
+            19.37561798095703
+          ],
+          [
+            2.301280233041325e-08,
+            0.9999958872795105,
+            0.0028782605659216642,
+            83.7699966430664
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "basis": [
+          [
+            0.5872129201889038,
+            0.002329744165763259,
+            -0.8094291687011719,
+            -39.060001373291016
+          ],
+          [
+            -0.8094325065612793,
+            0.001690170494839549,
+            -0.5872105360031128,
+            -20.200000762939453
+          ],
+          [
+            2.301280233041325e-08,
+            0.9999958872795105,
+            0.0028782605659216642,
+            83.7699966430664
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "parent": "EPSG 32610 \u00b7 Garden frame",
+        "optics": {
+          "type": "PERSP",
+          "lens": 36.0,
+          "sensor_fit": "AUTO",
+          "sensor_width": 36.0,
+          "sensor_height": 24.0,
+          "shift_x": 0.0,
+          "shift_y": 0.0,
+          "clip_start": 0.03500000014901161,
+          "clip_end": 800.0
+        },
+        "dof": {
+          "use_dof": true,
+          "focus_subtarget": "",
+          "focus_distance": 17.37026596069336,
+          "aperture_fstop": 10.0,
+          "aperture_blades": 0,
+          "aperture_rotation": 0.0,
+          "aperture_ratio": 1.0
+        },
+        "focus_object": null
+      }
+    },
+    "Paving": {
+      "equal": true,
+      "v003_hash": "9633753b88ae00644041fb5174cf2c8b2395444769e395424a3c405ad0decbb9",
+      "v004_hash": "9633753b88ae00644041fb5174cf2c8b2395444769e395424a3c405ad0decbb9",
+      "differences": [],
+      "details": {
+        "world": [
+          [
+            0.8384531736373901,
+            -0.11899396032094955,
+            0.5318238139152527,
+            25.619857788085938
+          ],
+          [
+            0.5449735522270203,
+            0.1830747127532959,
+            -0.8182221055030823,
+            36.75538635253906
+          ],
+          [
+            -6.545266550972428e-10,
+            0.9758709073066711,
+            0.2183481603860855,
+            87.95999908447266
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "basis": [
+          [
+            0.9961598515510559,
+            -0.01911705732345581,
+            0.08544052392244339,
+            4.579999923706055
+          ],
+          [
+            0.08755309879779816,
+            0.2175096571445465,
+            -0.9721234440803528,
+            -23.719999313354492
+          ],
+          [
+            -6.545266550972428e-10,
+            0.9758709073066711,
+            0.2183481603860855,
+            87.95999908447266
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "parent": "EPSG 32610 \u00b7 Garden frame",
+        "optics": {
+          "type": "PERSP",
+          "lens": 31.0,
+          "sensor_fit": "AUTO",
+          "sensor_width": 36.0,
+          "sensor_height": 24.0,
+          "shift_x": 0.0,
+          "shift_y": 0.0,
+          "clip_start": 0.03500000014901161,
+          "clip_end": 800.0
+        },
+        "dof": {
+          "use_dof": true,
+          "focus_subtarget": "",
+          "focus_distance": 5.266819953918457,
+          "aperture_fstop": 10.0,
+          "aperture_blades": 0,
+          "aperture_rotation": 0.0,
+          "aperture_ratio": 1.0
+        },
+        "focus_object": null
+      }
+    },
+    "Rise": {
+      "equal": true,
+      "v003_hash": "6fa33575e21f95c0cd2ad7ba8d988047ae67567f086277bfbb30e0d7a11328c3",
+      "v004_hash": "6fa33575e21f95c0cd2ad7ba8d988047ae67567f086277bfbb30e0d7a11328c3",
+      "differences": [],
+      "details": {
+        "world": [
+          [
+            0.7783987522125244,
+            0.019705303013324738,
+            -0.6274608373641968,
+            -1.8914318084716797
+          ],
+          [
+            -0.627770185470581,
+            0.024433337152004242,
+            -0.77801513671875,
+            35.28783416748047
+          ],
+          [
+            -6.408313879546768e-08,
+            0.9995072484016418,
+            0.031389281153678894,
+            83.98999786376953
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "basis": [
+          [
+            0.3925650417804718,
+            0.0288695078343153,
+            -0.9192710518836975,
+            -20.399999618530273
+          ],
+          [
+            -0.9197242259979248,
+            0.012322274968028069,
+            -0.39237159490585327,
+            -12.100000381469727
+          ],
+          [
+            -6.408313879546768e-08,
+            0.9995072484016418,
+            0.031389281153678894,
+            83.98999786376953
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "parent": "EPSG 32610 \u00b7 Garden frame",
+        "optics": {
+          "type": "PERSP",
+          "lens": 28.0,
+          "sensor_fit": "AUTO",
+          "sensor_width": 36.0,
+          "sensor_height": 24.0,
+          "shift_x": 0.0,
+          "shift_y": 0.0,
+          "clip_start": 0.03500000014901161,
+          "clip_end": 800.0
+        },
+        "dof": {
+          "use_dof": true,
+          "focus_subtarget": "",
+          "focus_distance": 4.460056304931641,
+          "aperture_fstop": 10.0,
+          "aperture_blades": 0,
+          "aperture_rotation": 0.0,
+          "aperture_ratio": 1.0
+        },
+        "focus_object": null
+      }
+    },
+    "Water": {
+      "equal": true,
+      "v003_hash": "9dcafcc9bf0b1a6ffcb34e314ca24792f545d3991b5cb207254798a3d37aec1d",
+      "v004_hash": "9dcafcc9bf0b1a6ffcb34e314ca24792f545d3991b5cb207254798a3d37aec1d",
+      "differences": [],
+      "details": {
+        "world": [
+          [
+            0.6233475804328918,
+            -3.417989447029868e-08,
+            -0.7819448113441467,
+            -18.96417236328125
+          ],
+          [
+            -0.7819448113441467,
+            -2.7247390121942772e-08,
+            -0.6233475804328918,
+            14.99765396118164
+          ],
+          [
+            0.0,
+            1.0,
+            -4.371138828673793e-08,
+            82.19000244140625
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "basis": [
+          [
+            0.18328236043453217,
+            -4.297093170180233e-08,
+            -0.9830603003501892,
+            -45.0
+          ],
+          [
+            -0.9830603003501892,
+            -8.011526553275417e-09,
+            -0.18328236043453217,
+            -22.0
+          ],
+          [
+            0.0,
+            1.0,
+            -4.371138828673793e-08,
+            82.19000244140625
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "parent": "EPSG 32610 \u00b7 Garden frame",
+        "optics": {
+          "type": "PERSP",
+          "lens": 22.0,
+          "sensor_fit": "AUTO",
+          "sensor_width": 36.0,
+          "sensor_height": 24.0,
+          "shift_x": 0.0,
+          "shift_y": 0.24400000274181366,
+          "clip_start": 0.07999999821186066,
+          "clip_end": 700.0
+        },
+        "dof": {
+          "use_dof": true,
+          "focus_subtarget": "",
+          "focus_distance": 60.01666259765625,
+          "aperture_fstop": 8.0,
+          "aperture_blades": 0,
+          "aperture_rotation": 0.0,
+          "aperture_ratio": 1.0
+        },
+        "focus_object": null
+      }
+    }
+  },
+  "kept": {
+    "03": {
+      "equal": true,
+      "v003_hash": "9be89cbff84dc6671f34360bd11cfb03bfbdc4bf77a4ce2f658d250dd24d4ead",
+      "v004_hash": "9be89cbff84dc6671f34360bd11cfb03bfbdc4bf77a4ce2f658d250dd24d4ead",
+      "differences": [],
+      "breakdown": {
+        "objects": {
+          "n_v003": 26,
+          "n_v004": 26,
+          "equal": true
+        },
+        "mesh": {
+          "n_v003": 26,
+          "n_v004": 26,
+          "equal": true
+        },
+        "materials": {
+          "n_v003": 12,
+          "n_v004": 12,
+          "equal": true
+        },
+        "images": {
+          "n_v003": 6,
+          "n_v004": 6,
+          "equal": true
+        }
+      },
+      "name": "03 | CLCK \u00b7 Ladner Clock Tower"
+    },
+    "04": {
+      "equal": true,
+      "v003_hash": "0224a82fe4fd9a70c03c0ed87ea73a8abbe02dc83437c595fe503d45fd843272",
+      "v004_hash": "0224a82fe4fd9a70c03c0ed87ea73a8abbe02dc83437c595fe503d45fd843272",
+      "differences": [],
+      "breakdown": {
+        "objects": {
+          "n_v003": 13,
+          "n_v004": 13,
+          "equal": true
+        },
+        "mesh": {
+          "n_v003": 13,
+          "n_v004": 13,
+          "equal": true
+        },
+        "materials": {
+          "n_v003": 22,
+          "n_v004": 22,
+          "equal": true
+        },
+        "images": {
+          "n_v003": 9,
+          "n_v004": 9,
+          "equal": true
+        }
+      },
+      "name": "04 | IBLC \u00b7 Irving K. Barber"
+    },
+    "05": {
+      "equal": true,
+      "v003_hash": "2893ecb703ac8c75f9bec8a8bba39fd07e9ae34d91bad9158266fb823a731683",
+      "v004_hash": "2893ecb703ac8c75f9bec8a8bba39fd07e9ae34d91bad9158266fb823a731683",
+      "differences": [],
+      "breakdown": {
+        "objects": {
+          "n_v003": 12,
+          "n_v004": 12,
+          "equal": true
+        },
+        "mesh": {
+          "n_v003": 12,
+          "n_v004": 12,
+          "equal": true
+        },
+        "materials": {
+          "n_v003": 21,
+          "n_v004": 21,
+          "equal": true
+        },
+        "images": {
+          "n_v003": 6,
+          "n_v004": 6,
+          "equal": true
+        }
+      },
+      "name": "05 | IRSC \u00b7 Dialogue Centre"
+    },
+    "09": {
+      "equal": true,
+      "v003_hash": "fccee1a74f4317fa67124496c75fe5a1a8f9ab8ba20286fe60db56a459ed6dad",
+      "v004_hash": "fccee1a74f4317fa67124496c75fe5a1a8f9ab8ba20286fe60db56a459ed6dad",
+      "differences": [],
+      "breakdown": {
+        "objects": {
+          "n_v003": 325,
+          "n_v004": 325,
+          "equal": true
+        },
+        "mesh": {
+          "n_v003": 7,
+          "n_v004": 7,
+          "equal": true
+        },
+        "materials": {
+          "n_v003": 18,
+          "n_v004": 18,
+          "equal": true
+        },
+        "images": {
+          "n_v003": 44,
+          "n_v004": 44,
+          "equal": true
+        }
+      },
+      "name": "09 | Surveyed tree positions"
+    }
+  },
+  "world_details": {
+    "name": "Point Grey | Daylight",
+    "graph": {
+      "nodes": {
+        "Background": {
+          "type": "BACKGROUND",
+          "location_absolute": [
+            -200.0,
+            100.0
+          ],
+          "name": "Background",
+          "label": "",
+          "warning_propagation": "ALL",
+          "use_custom_color": false,
+          "color": [
+            0.6079999804496765,
+            0.6079999804496765,
+            0.6079999804496765
+          ],
+          "color_tag": "SHADER",
+          "show_options": true,
+          "show_preview": false,
+          "hide": false,
+          "mute": false,
+          "show_texture": false,
+          "bl_idname": "ShaderNodeBackground",
+          "bl_label": "Background",
+          "bl_description": "Add background light emission.\nNote: This node should only be used for the world surface output",
+          "bl_icon": "NONE",
+          "bl_static_type": "BACKGROUND",
+          "bl_width_default": 140.0,
+          "bl_width_min": 100.0,
+          "bl_width_max": 700.0,
+          "bl_height_default": 100.0,
+          "bl_height_min": 30.0,
+          "bl_height_max": 30.0,
+          "sockets": {
+            "in/Color": [
+              0.05000000074505806,
+              0.05000000074505806,
+              0.05000000074505806,
+              1.0
+            ],
+            "in/Strength": 1.0,
+            "in/Weight": 0.0
+          }
+        },
+        "World Output": {
+          "type": "OUTPUT_WORLD",
+          "location_absolute": [
+            200.0,
+            100.0
+          ],
+          "name": "World Output",
+          "label": "",
+          "warning_propagation": "ALL",
+          "use_custom_color": false,
+          "color": [
+            0.6079999804496765,
+            0.6079999804496765,
+            0.6079999804496765
+          ],
+          "color_tag": "OUTPUT",
+          "show_options": true,
+          "show_preview": false,
+          "hide": false,
+          "mute": false,
+          "show_texture": false,
+          "bl_idname": "ShaderNodeOutputWorld",
+          "bl_label": "World Output",
+          "bl_description": "Output light color information to the scene's World",
+          "bl_icon": "NONE",
+          "bl_static_type": "OUTPUT_WORLD",
+          "bl_width_default": 140.0,
+          "bl_width_min": 100.0,
+          "bl_width_max": 700.0,
+          "bl_height_default": 100.0,
+          "bl_height_min": 30.0,
+          "bl_height_max": 30.0,
+          "is_active_output": true,
+          "target": "ALL",
+          "sockets": {}
+        },
+        "Texture Coordinate": {
+          "type": "TEX_COORD",
+          "location_absolute": [
+            -940.0,
+            300.0
+          ],
+          "name": "Texture Coordinate",
+          "label": "",
+          "warning_propagation": "ALL",
+          "use_custom_color": false,
+          "color": [
+            0.6079999804496765,
+            0.6079999804496765,
+            0.6079999804496765
+          ],
+          "color_tag": "INPUT",
+          "show_options": true,
+          "show_preview": false,
+          "hide": false,
+          "mute": false,
+          "show_texture": false,
+          "bl_idname": "ShaderNodeTexCoord",
+          "bl_label": "Texture Coordinate",
+          "bl_description": "Retrieve multiple types of texture coordinates.\nTypically used as inputs for texture nodes",
+          "bl_icon": "NONE",
+          "bl_static_type": "TEX_COORD",
+          "bl_width_default": 140.0,
+          "bl_width_min": 100.0,
+          "bl_width_max": 700.0,
+          "bl_height_default": 100.0,
+          "bl_height_min": 30.0,
+          "bl_height_max": 30.0,
+          "from_instancer": false,
+          "sockets": {
+            "out/Generated": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "out/Normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "out/UV": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "out/Object": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "out/Camera": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "out/Window": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "out/Reflection": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "Mapping": {
+          "type": "MAPPING",
+          "location_absolute": [
+            -710.0,
+            300.0
+          ],
+          "name": "Mapping",
+          "label": "",
+          "warning_propagation": "ALL",
+          "use_custom_color": false,
+          "color": [
+            0.6079999804496765,
+            0.6079999804496765,
+            0.6079999804496765
+          ],
+          "color_tag": "VECTOR",
+          "show_options": true,
+          "show_preview": false,
+          "hide": false,
+          "mute": false,
+          "show_texture": false,
+          "bl_idname": "ShaderNodeMapping",
+          "bl_label": "Mapping",
+          "bl_description": "Transform the input vector by applying translation, rotation, and scale",
+          "bl_icon": "NONE",
+          "bl_static_type": "MAPPING",
+          "bl_width_default": 140.0,
+          "bl_width_min": 100.0,
+          "bl_width_max": 700.0,
+          "bl_height_default": 100.0,
+          "bl_height_min": 30.0,
+          "bl_height_max": 30.0,
+          "vector_type": "POINT",
+          "sockets": {
+            "in/Vector": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "in/Location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "in/Rotation": [
+              0.0,
+              0.0,
+              1.5184364318847656
+            ],
+            "in/Scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "out/Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "Environment Texture": {
+          "type": "TEX_ENVIRONMENT",
+          "location_absolute": [
+            -430.0,
+            300.0
+          ],
+          "name": "Environment Texture",
+          "label": "",
+          "warning_propagation": "ALL",
+          "use_custom_color": false,
+          "color": [
+            0.6079999804496765,
+            0.6079999804496765,
+            0.6079999804496765
+          ],
+          "color_tag": "TEXTURE",
+          "show_options": true,
+          "show_preview": false,
+          "hide": false,
+          "mute": false,
+          "show_texture": false,
+          "bl_idname": "ShaderNodeTexEnvironment",
+          "bl_label": "Environment Texture",
+          "bl_description": "Sample an image file as an environment texture. Typically used to light the scene with the background node",
+          "bl_icon": "NONE",
+          "bl_static_type": "TEX_ENVIRONMENT",
+          "bl_width_default": 240.0,
+          "bl_width_min": 140.0,
+          "bl_width_max": 700.0,
+          "bl_height_default": 100.0,
+          "bl_height_min": 30.0,
+          "bl_height_max": 30.0,
+          "projection": "EQUIRECTANGULAR",
+          "interpolation": "Linear",
+          "image": "kloofendal_48d_partly_cloudy_puresky.hdr",
+          "sockets": {
+            "in/Vector": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "out/Color": [
+              0.800000011920929,
+              0.800000011920929,
+              0.800000011920929,
+              1.0
+            ]
+          }
+        }
+      },
+      "links": [
+        [
+          "Background",
+          "Background",
+          "World Output",
+          "Surface"
+        ],
+        [
+          "Environment Texture",
+          "Color",
+          "Background",
+          "Color"
+        ],
+        [
+          "Mapping",
+          "Vector",
+          "Environment Texture",
+          "Vector"
+        ],
+        [
+          "Texture Coordinate",
+          "Generated",
+          "Mapping",
+          "Vector"
+        ]
+      ]
+    },
+    "images": {
+      "kloofendal_48d_partly_cloudy_puresky.hdr": [
+        "Linear Rec.709",
+        "3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88"
+      ]
+    },
+    "color": [
+      0.05000000074505806,
+      0.05000000074505806,
+      0.05000000074505806
+    ],
+    "cycles": {
+      "name": "",
+      "is_caustics_light": false,
+      "sampling_method": "MANUAL",
+      "sample_map_resolution": 2048,
+      "max_bounces": 1024,
+      "homogeneous_volume": false,
+      "volume_sampling": "EQUIANGULAR",
+      "volume_interpolation": "LINEAR",
+      "volume_step_size": 1.0
+    },
+    "use_nodes": true,
+    "lights": {},
+    "color_management": {
+      "exposure": 0.25999999046325684,
+      "look": "AgX - Medium High Contrast",
+      "gamma": 1.0,
+      "view_transform": "AgX",
+      "use_curve_mapping": false
+    }
+  },
+  "garden_frame": [
+    "EPSG 32610 \u00b7 Garden frame",
+    [
+      [
+        0.882947564125061,
+        -0.4694715738296509,
+        0.0,
+        10.440092086791992
+      ],
+      [
+        0.4694715738296509,
+        0.882947564125061,
+        0.0,
+        55.54872131347656
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    481536.0,
+    5457152.0
+  ],
+  "cache_validation": {
+    "Mall": {
+      "world_same_as_garden": true,
+      "xyz_match": true,
+      "triangle_match": true,
+      "triangles": 94187,
+      "materials_match": true
+    },
+    "Plaza": {
+      "world_same_as_garden": true,
+      "xyz_match": true,
+      "triangle_match": true,
+      "triangles": 236951,
+      "materials_match": true
+    },
+    "Pond": {
+      "world_same_as_garden": true,
+      "xyz_match": true,
+      "triangle_match": true,
+      "triangles": 14498,
+      "materials_match": true
+    },
+    "Site": {
+      "world_same_as_garden": true,
+      "xyz_match": true,
+      "triangle_match": true,
+      "triangles": 297662
+    }
+  }
+}

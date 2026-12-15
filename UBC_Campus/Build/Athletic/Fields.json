@@ -1,0 +1,310 @@
+[
+ {
+  "id": 3644,
+  "title": "Wesbrook Community",
+  "ubc_name": "Wesbrook Community Field",
+  "surface": "Astro",
+  "axis": [
+   0.881788167867575,
+   0.4716456583164373
+  ],
+  "centre": [
+   1068.001801747359,
+   -1517.1629741075342
+  ],
+  "length": 105.0,
+  "width": 68.0,
+  "size_basis": "Estimated",
+  "sectors": [
+   "SEC_008_006",
+   "SEC_008_007",
+   "SEC_009_006",
+   "SEC_009_007"
+  ],
+  "uncovered_percent": -0.0,
+  "goals": [
+   [
+    -52.5,
+    0,
+    -1,
+    0,
+    false
+   ],
+   [
+    52.5,
+    0,
+    1,
+    0,
+    false
+   ],
+   [
+    -26.25,
+    -32.0,
+    0,
+    -1,
+    true
+   ],
+   [
+    -26.25,
+    32.0,
+    0,
+    1,
+    true
+   ],
+   [
+    26.25,
+    -32.0,
+    0,
+    -1,
+    true
+   ],
+   [
+    26.25,
+    32.0,
+    0,
+    1,
+    true
+   ]
+  ],
+  "paint_triangles": 5514
+ },
+ {
+  "id": 4161,
+  "title": "Ken Woods",
+  "ubc_name": "Ken Woods Field",
+  "surface": "Astro",
+  "axis": [
+   0.46981536952132863,
+   -0.8827647016966284
+  ],
+  "centre": [
+   762.0851081886215,
+   -964.4243481060826
+  ],
+  "length": 109.728,
+  "width": 68.58,
+  "size_basis": "UBC Sport Facilities",
+  "sectors": [
+   "SEC_007_008",
+   "SEC_007_009",
+   "SEC_008_008",
+   "SEC_008_009"
+  ],
+  "uncovered_percent": -0.0,
+  "goals": [
+   [
+    -54.864,
+    0,
+    -1,
+    0,
+    false
+   ],
+   [
+    54.864,
+    0,
+    1,
+    0,
+    false
+   ]
+  ],
+  "paint_triangles": 2150
+ },
+ {
+  "id": 4167,
+  "title": "South Turf",
+  "ubc_name": "South Turf Field",
+  "surface": "Astro",
+  "axis": [
+   0.882623444065345,
+   0.4700806909310664
+  ],
+  "centre": [
+   917.5416999175911,
+   -1142.7580750663951
+  ],
+  "length": 105.0,
+  "width": 68.0,
+  "size_basis": "Estimated",
+  "sectors": [
+   "SEC_008_008"
+  ],
+  "uncovered_percent": -0.0,
+  "goals": [
+   [
+    -52.5,
+    0,
+    -1,
+    0,
+    false
+   ],
+   [
+    52.5,
+    0,
+    1,
+    0,
+    false
+   ]
+  ],
+  "paint_triangles": 2158
+ },
+ {
+  "id": 4171,
+  "title": "Harry Warren",
+  "ubc_name": "Harry Warren Field",
+  "surface": "Astro",
+  "axis": [
+   0.4690656419841423,
+   -0.8831633051197295
+  ],
+  "centre": [
+   820.6167517637874,
+   -1083.4597508660563
+  ],
+  "length": 100.584,
+  "width": 64.9224,
+  "size_basis": "UBC Sport Facilities",
+  "sectors": [
+   "SEC_007_008",
+   "SEC_008_008",
+   "SEC_008_009"
+  ],
+  "uncovered_percent": -0.0,
+  "goals": [
+   [
+    -50.292,
+    0,
+    -1,
+    0,
+    false
+   ],
+   [
+    50.292,
+    0,
+    1,
+    0,
+    false
+   ]
+  ],
+  "paint_triangles": 2194
+ },
+ {
+  "id": 3641,
+  "title": "NSDC west grass",
+  "ubc_name": "Natural Grass Field",
+  "surface": "Grass",
+  "axis": [
+   0.4694715703484655,
+   -0.8829475888378346
+  ],
+  "centre": [
+   969.0047344769557,
+   -1003.9886562448061
+  ],
+  "length": 105.0,
+  "width": 68.0,
+  "size_basis": "Estimated",
+  "sectors": [
+   "SEC_008_008",
+   "SEC_008_009",
+   "SEC_009_008"
+  ],
+  "uncovered_percent": -0.0,
+  "goals": [
+   [
+    -52.5,
+    0,
+    -1,
+    0,
+    false
+   ],
+   [
+    52.5,
+    0,
+    1,
+    0,
+    false
+   ]
+  ],
+  "paint_triangles": 2145
+ },
+ {
+  "id": 3642,
+  "title": "NSDC east grass",
+  "ubc_name": "Natural Grass Field",
+  "surface": "Grass",
+  "axis": [
+   0.46947202234617796,
+   -0.8829473485062344
+  ],
+  "centre": [
+   1034.6880007514112,
+   -969.2216470710006
+  ],
+  "length": 105.0,
+  "width": 68.0,
+  "size_basis": "Estimated",
+  "sectors": [
+   "SEC_008_008",
+   "SEC_008_009",
+   "SEC_009_008",
+   "SEC_009_009"
+  ],
+  "uncovered_percent": -0.0,
+  "goals": [
+   [
+    -52.5,
+    0,
+    -1,
+    0,
+    false
+   ],
+   [
+    52.5,
+    0,
+    1,
+    0,
+    false
+   ]
+  ],
+  "paint_triangles": 2174
+ },
+ {
+  "id": 3656,
+  "title": "MacInnes Family",
+  "ubc_name": "MacInnes Field",
+  "surface": "Astro",
+  "axis": [
+   0.46977193667280664,
+   -0.8827878156809147
+  ],
+  "centre": [
+   353.348009641533,
+   -15.311736709033912
+  ],
+  "length": 88.5,
+  "width": 44.5,
+  "size_basis": "UBC Sport Facilities",
+  "sectors": [
+   "SEC_006_012",
+   "SEC_006_013"
+  ],
+  "uncovered_percent": 0.0,
+  "goals": [
+   [
+    -44.25,
+    0,
+    -1,
+    0,
+    false
+   ],
+   [
+    44.25,
+    0,
+    1,
+    0,
+    false
+   ]
+  ],
+  "paint_triangles": 2062
+ }
+]

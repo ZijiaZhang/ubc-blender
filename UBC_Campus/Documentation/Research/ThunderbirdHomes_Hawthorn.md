@@ -1,0 +1,27 @@
+# Cascara and Sumac · 6385 and 6395 Hawthorn Lane
+
+[ThunderbirdHomes_Hawthorn.py](../../Scripts/ThunderbirdHomes_Hawthorn.py) builds two connected exterior studies in SEC_006_009. Archive the two original `BLD_CSCA_` and `BLD_SUMA_` meshes and their campus envelope skins when adding `HawthornMall`. The exterior model keeps both lobbies and the parking door closed. The shared garden and pergola are open to foot traffic.
+
+## Evidence
+
+- UBC Properties Trust identifies [Cascara House](https://ubcproperties.com/project/cascara-house/) and [Sumac House](https://ubcproperties.com/project/sumac-house/). The [Cascara oblique](https://ubcproperties.com/wp-content/uploads/2023/08/Cascara-House-1-1-1024x768.jpg) shows the cross gables, gray roof, projecting dormers, light chimney stacks, dark caps, white sash and red brick. The [Sumac view](https://ubcproperties.com/wp-content/uploads/2023/08/Sumac-House-1-1024x576.jpg) shows stepped West Mall entrances, black balcony rails, light cladding above the brick and the garage at the end of the building.
+- Village Gate Homes publishes [Cascara](https://www.villagegatehomes.com/properties/cascara-house/) and [Sumac](https://www.villagegatehomes.com/properties/sumac-house/) photos and plans. The [6385 entry photo](https://www.villagegatehomes.com/wp-content/uploads/2012/01/001-2.jpg) shows the dark pergola on stone piers, address plaque, stair and handrails. A [second view](https://www.villagegatehomes.com/wp-content/uploads/2012/01/002-2.jpg) shows the flowering trees beside the shared lawn.
+- The [Cascara ground](https://www.villagegatehomes.com/wp-content/themes/villagegatehomes2022/images/buildingplans/cascara-house-1.png) and [upper](https://www.villagegatehomes.com/wp-content/themes/villagegatehomes2022/images/buildingplans/cascara-house-4.png) plans, with the [Sumac lower](https://www.villagegatehomes.com/wp-content/themes/villagegatehomes2022/images/buildingplans/sumac-house-1-2.png) and [upper](https://www.villagegatehomes.com/wp-content/themes/villagegatehomes2022/images/buildingplans/sumac-house-4.png) plans, support four visible storeys. The GIS maximum floor count is five at both sites. A fifth exposed residential level has not been assumed.
+- Project [observation W24](../Campus_Observations.csv) describes the [West Mall frontage in August 2024](https://www.google.com/maps/@?api=1&map_action=pano&pano=eY81bzlR8O3BgKVqUhJlYg&heading=351.14&pitch=13.75&fov=84). It is a previously recorded Street View observation. There is no independently calibrated camera pose or correction from Google imagery in this model.
+
+## Location and heights
+
+[UBC building footprints](../../References/Buildings/ubcv_buildings.geojson) supply the perimeter loops. [UBC entrances](../../References/Buildings/ubcv_building_entraces.geojson) locate the two lobby axes. The [routes](../../References/GIS/ubcv_routes.geojson) and [hard surface polygons 64 and 450](../../References/GIS/ubcv_landscape_hard.geojson) locate the garage driveway, paths through the shared garden and West Mall stoops. The [2 m HRDEM terrain and surface rasters](../Terrain.md) inform the main roof ridge estimates. Chimney caps use the maximum roof elevation recorded by Phase 1. Garden coordinates use the 28° local frame relative to the clock tower.
+
+| Site | UID | Corners | Entrance XY, m | Threshold Z, m | Lobby recess, m | Ridge / eave, m | Top cap, m | Largest vertex difference, m |
+| --- | --- | ---: | --- | ---: | ---: | --- | ---: | ---: |
+| Cascara | VBL10347 | 16 | −213.68715, −1030.54605 | 85.1344 | 1.1282 | 99.51 / 96.27 | 101.0822 | 0.000086 |
+| Sumac | VBL10041 | 32 | −249.62411, −1040.71226 | 81.8085 | 0.9566 | 98.53 / 95.31 | 101.4850 | 0.000126 |
+
+The vertex differences compare the Phase 1 survey file with the linked v014 meshes in Blender. They test the coordinate transform. Absolute ground truth and façade alignment remain unmeasured. The entrance controls sit inside the surveyed roof boundary. Each lobby is recessed to its control, with glazing 81 mm ahead of it. The five modeled risers at 6385 are about 146 mm high. A continuous sloped surface supports the walk.
+
+## Verification and outstanding details
+
+Run Blender 4.5 from `UBC_Campus` with `-b --factory-startup --python-exit-code 1 -P Scripts/ThunderbirdHomes_Review.py`. The [isolated review](../../Scripts/ThunderbirdHomes_Review.py) evaluates 264,546 triangles and 30 collision objects. The two entries, West Mall and garden paths passed all 1,452 vertical clearance rays at 121 stations on three lines per route. Centre rays for `CascaraLane`, `SumacWest` and `HawthornCourt` reached the cladding, windows and garden branches at 18.794 m, 25.525 m and 32.088 m respectively. The four walk legs are also recorded in the build report for separate assembled Godot controller tests.
+
+Two rounds of 560 px six-sample CPU Cycles previews helped identify exposed gable edges and sparse planting. The second round includes revised end walls, four private West Mall stoops and low hedges. Six possible approaches are visible in the hardscape, so the remaining two stoops need field confirmation. The shared garden has ten estimated trees missing from the local census. Verify crown spacing against the full campus planting. Additional checks are needed for the northern ends, cladding above the upper balconies, chimney spacing, dormer widths, bench placement, door hardware, stair dimensions and the grade at private entries. The low-resolution previews omit the rest of the campus.

@@ -1,0 +1,5 @@
+# Rose Garden
+
+UBCV planting polygons 3481, 3491, 3492 and 3493 define the four central beds. Polygon 3490 defines the roundel. The stone edges track the polygon bends and the cross-shaped walk remains open between the beds. Earlier work already corrected the underground parkade proxy. This study leaves that correction and the flag in place.
+
+[Visit UBC](https://visit.ubc.ca/see-and-do/gardens-and-nature/ubc-rose-garden/) and [Sage](https://sage.ubc.ca/venue/ubc-rose-garden/) describe more than a dozen rose varieties in summer. [Seasonal photographs](https://www.mattiec.com/blog-2/ubc-university-of-british-columbia-rose-garden-wedding) and [the garden gallery](https://www.beautifullifebc.com/garden-photoshoot-locations-vancouver/ubc-rose-garden) inform the flower colours and climbing habit. The new geometry includes multiple petal layers, folded leaves, a clipped border and an estimated metal arbour supported on pale stone piers. The colour groups are a visual interpretation. Exact varieties, arch measurements, bench positions and planting counts are uncertain. Pending user testing.

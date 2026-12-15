@@ -1,0 +1,34 @@
+{
+  "asset": "https://polyhaven.com/a/periwinkle_plant",
+  "license": "CC0",
+  "authors": {
+    "Amal Kumar": "All"
+  },
+  "dimensions_mm": [
+    1248.7584352493286,
+    334.93997156620026,
+    410.85796465631574
+  ],
+  "files": {
+    "periwinkle_plant.gltf": {
+      "md5": "7a736c4dc3906ea9dbed2baacf6c0b7d",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/periwinkle_plant/periwinkle_plant_1k.gltf"
+    },
+    "textures/periwinkle_plant_nor_gl_1k.jpg": {
+      "md5": "10e7ee6a4ccf292564237c2b31a5a4be",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/periwinkle_plant/periwinkle_plant_nor_gl_1k.jpg"
+    },
+    "textures/periwinkle_plant_diff_1k.jpg": {
+      "md5": "32b2cba340cf12c976f0fb4c26cc5721",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/periwinkle_plant/periwinkle_plant_diff_1k.jpg"
+    },
+    "textures/periwinkle_plant_arm_1k.jpg": {
+      "md5": "3c9e09319e49893167ea0ab009b09526",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/periwinkle_plant/periwinkle_plant_arm_1k.jpg"
+    },
+    "periwinkle_plant.bin": {
+      "md5": "dd2ff3280b0d69c3b03fed2753a6ee84",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/periwinkle_plant/periwinkle_plant.bin"
+    }
+  }
+}

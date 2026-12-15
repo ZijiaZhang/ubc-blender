@@ -1,0 +1,26 @@
+{
+  "asset": "https://polyhaven.com/a/concrete_wall_008",
+  "license": "CC0",
+  "authors": {
+    "Dario Barresi": "Processing ",
+    "Charlotte Baglioni": "Photography"
+  },
+  "dimensions_mm": [
+    2710.0000381469727,
+    2710.0000381469727
+  ],
+  "files": {
+    "Diffuse.jpg": {
+      "md5": "9e834dad5c07a3ba452a2ad0f1454c9f",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_008/concrete_wall_008_diff_2k.jpg"
+    },
+    "Rough.jpg": {
+      "md5": "8b4997c293727d89322a7dbe30ae34ae",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_008/concrete_wall_008_rough_2k.jpg"
+    },
+    "nor_gl.jpg": {
+      "md5": "deca87f9fa074c7f041d23178f74ec95",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_008/concrete_wall_008_nor_gl_2k.jpg"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "asset": "https://polyhaven.com/a/yellow_flower_mulch",
+  "license": "CC0",
+  "authors": {
+    "Dimitrios Savva": "All"
+  },
+  "dimensions_mm": [
+    2000,
+    2000
+  ],
+  "files": {
+    "Diffuse.jpg": {
+      "md5": "7c62aeb8b5dfbed6f9fd23df9cc2abbf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/yellow_flower_mulch/yellow_flower_mulch_diff_2k.jpg"
+    },
+    "Rough.jpg": {
+      "md5": "ede36f53ae80df651c22ae2a0a96f499",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/yellow_flower_mulch/yellow_flower_mulch_rough_2k.jpg"
+    },
+    "nor_gl.jpg": {
+      "md5": "8918277429abb239c5536a3903171efe",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/yellow_flower_mulch/yellow_flower_mulch_nor_gl_2k.jpg"
+    }
+  }
+}

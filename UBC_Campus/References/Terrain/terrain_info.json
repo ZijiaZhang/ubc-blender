@@ -1,0 +1,41 @@
+{
+  "source": "Natural Resources Canada HRDEM Mosaic",
+  "licence": "Contains information licensed under the Open Government Licence – Canada. https://open.canada.ca/en/open-government-licence-canada/",
+  "source_catalogue": "https://datacube.services.geo.ca/stac/api/search?bbox=-123.284,49.222,-123.20,49.29&collections=hrdem-mosaic-1m&limit=100",
+  "tile": "2_3-mosaic-1m",
+  "horizontal": "EPSG:32610",
+  "vertical": "CGVD2013",
+  "bounds_wsen": [
+    479360,
+    5452288,
+    485632,
+    5459456
+  ],
+  "grid_pitch_m": 2,
+  "nodata": -32767.0,
+  "interpolation": "bilinear",
+  "rasters": [
+    {
+      "native_crop": "2_3-mosaic-1m-dtm-crop.tif",
+      "native_crop_sha256": "36c136f3fbdbb26eef536ca361f484713b2716621bd5b36606a9cb79b2012e79",
+      "source_url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-mosaic-1m/2_3-mosaic-1m-dtm.tif",
+      "file": "dem.tif",
+      "sha256": "e945f802e2f7074bf4b0764f8b0d1713f78fd23d8021bbe7c5d6fb57de0b2910",
+      "valid_cells": 7560605,
+      "nodata_cells": 3678819,
+      "min_m": -2.1279304027557373,
+      "max_m": 102.1920166015625
+    },
+    {
+      "native_crop": "2_3-mosaic-1m-dsm-crop.tif",
+      "native_crop_sha256": "f8995e5bb0350c75aae9e8a909b75ef5812bb6cb169611cae8f88012e82c0fd9",
+      "source_url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-mosaic-1m/2_3-mosaic-1m-dsm.tif",
+      "file": "dsm.tif",
+      "sha256": "6020ed550daf5e4799eb04cd801c0dbec8aa34394a1ed9322a903a082f8b2907",
+      "valid_cells": 7767453,
+      "nodata_cells": 3471971,
+      "min_m": -2.3044018745422363,
+      "max_m": 157.7932891845703
+    }
+  ]
+}

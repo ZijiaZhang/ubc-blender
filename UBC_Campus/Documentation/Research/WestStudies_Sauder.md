@@ -1,0 +1,7 @@
+# Sauder Powerhouse Expansion
+
+[WestStudies_Sauder.py](../../Scripts/WestStudies_Sauder.py) 生成 `SauderMall`、`SauderWest` 与 `SauderCourt`。**施工中的方案外观，未入住，尚未测试。** 替换 `BLD_SBUS_*` 及 `SBUS | Distant bay study`。旧 Power House 和消防厅原址未叠加重建。消防厅迁建体另见 [LMPF](WestStudies_FireHall.md)。
+
+- [UBC 规划项目](https://planning.ubc.ca/SauderExpansion) 说明位于 2053 Main Mall 的 Henry Angus 之后。[UBC 物业项目](https://ubcproperties.com/project/ubc-sauder-school-of-business-powerhouse-expansion/) 记录 11 层、Patkau 与 Acton Ostry 设计及 2027 年计划工期。[GIS VBL10456](../../References/Buildings/ubcv_buildings.geojson) 记录 2046 West Mall、11 层和 51.7 米高，地块西端约 84.6 米，至东端约 89 米。
+- [DP23026 建筑图](https://planning.ubc.ca/sites/default/files/2023-07/PHX%20230629%20Development%20Permit%20Drawings%20Architectural.pdf) A101–111 虽早于现址 GIS，但能区分地面长廊、伸向南部的小翼、朝 West Mall 的分叉外挑、面向 Angus 的空中联系和上部长弧形体。裙房保留 50 个 GIS 角点，底部按内凹玻璃庭院和南部会堂收窄，塔楼另外设置 5 段剖面，包括两处后退玻璃横带及顶部金属屏。A202、A301–304 用于按比例定高，顶屏约 136.7 米，局部设备再上升。新旧平面有差异，翼部屋顶和连桥为估计。
+- [建筑师外观图](https://www.actonostry.ca/work/current/ubc-sauder-powerhouse)、[C+CP 2025 年效果图](https://planning.ubc.ca/news/testing-new-strategies-reduce-embodied-carbon-campus) 及 [2024 年校董会材料](https://bog3.sites.olt.ubc.ca/files/2024/09/5.1_2024.09_UBC-Sauder-School-of-Business-Power-House-Expansion-Project-Board-3.pdf#page=16) 参照银白竖板、开槽玻璃、层间断带、圆柱廊、木条檐底和弧形庭座。入口 931、932、933、1258、1259 据[门点](../../References/Buildings/ubcv_building_entraces.geojson) 投影。局部门位、格栅、设备、字牌和座椅为推定，现状地形未下挖，坡面过渡与设计有差异。未保存效果图或室内。

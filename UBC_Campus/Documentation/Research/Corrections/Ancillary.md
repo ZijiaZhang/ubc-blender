@@ -1,0 +1,25 @@
+# Thames Court and FPInnovations
+
+[Ancillary.py](../../../Scripts/Corrections/Ancillary.py) adds two small exterior shells in the existing Garden frame. It keeps the two original residential common buildings and the long research shed. Neither added object is a new registered campus building. The empty intervals in the assembled extract had only terrain at both locations. A check against the separate Blender roof scan found no surface more than a metre above the median local ground in 38 Thames Court and 96 FPInnovations sample cells.
+
+## Placement and evidence
+
+* The [UBC planning structure service](https://services2.arcgis.com/NlsizNmbMFiinWw4/ArcGIS/rest/services/Timeslider_UBC_Buildings_WFL1/FeatureServer/0) identifies VBST10712 near THAC2 and VBST10721 near FPIN. The earlier [ancillary review](../GeographicAudit_Ancillary.md) records the corresponding oblique observations and the differences between the community map and the historic index. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). These records help distinguish nearby structures. They do not fix the height of either roof.
+* The [Natural Resources Canada 1 m mosaic](https://datacube.services.geo.ca/pgstac/api/collections/hrdem-mosaic-1m/items/2_3-mosaic-1m) supplied ground and surface profiles. Contains information licensed under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada/). Each check sampled the native EPSG 3979 DTM and DSM at 0.75 m intervals using bilinear interpolation. Neighbouring samples can share raster pixels. Times and resolutions vary, particularly around the residential sites. The implementation uses simple fitted planes and approximate offsets in Garden metres.
+* The historical layer is a separate service from the [UBC open-data master footprints](../../../References/Buildings/ubcv_buildings.geojson). Its redistribution terms need independent review. No source photos, service response files or new third-party texture assets are embedded in these objects.
+
+## Thames Court
+
+At [5880 Hampton Place](https://www.zealty.ca/strata-LMS365/Thames-Court-5880-Hampton-Place-Vancouver-BC), object 713 sits in a gap between the common buildings. The [earlier court observation](https://www.google.com/maps/@49.256879,-123.2363884,84a,35y,332h/data=!3m1!1e3) records a near-square hipped top. Median measured ground is 89.65 m. The sampled surface rises towards 93.8 m, with lower returns near the edges. The new small roof is centred near (557.20, −1619.29), has a 92.36 m eave and meets at 93.99 m. A low stone base, horizontal siding, vent screens, dark fascia and cap strips reuse the local [Thames palette](../../../Scripts/EastEngineering_Thames.py). The function of the structure, door location, cladding, vents and exact eave depths are estimates. The residential listing establishes the property context only.
+
+## FPInnovations
+
+[UBC Facilities](https://facilities.ubc.ca/resources/fpinnovations-wood-products-forintek/) identifies the research campus at 2665 East Mall. The [earlier aerial observation](https://www.google.com/maps/@49.2567653,-123.2455511,99a,35y,332h/data=!3m1!1e3) records a lighter roof north of the dark weathered building. Historical 722 and the smaller community plan differ by 3.48 m at their centres. The measured profile supported the narrow northwest return, with the east corner left clear. Median ground is 89.17 m. Across the broad southern bay the surface rises from about 92.6 m on the west side to roughly 93.6 m towards the east. A shallow sloping light metal roof follows these returns. Its southern edge remains about 2.7 m from the existing [long shed 721](../../../Scripts/ScienceStudies_Outbuildings.py) roof. Folded seams, ribbed walls, drainage and an east service door are inferred. No current street photograph resolved the blind western wall.
+
+## Other reviewed structures
+
+[UBC Properties Trust](https://ubcproperties.com/project/magnolia-house/) confirms the Magnolia shared courtyard has a covered patio and water feature. The [existing Magnolia study](../ThunderbirdHomes_Magnolia.md) records a screened structure. The [Mundell project description](https://ubcproperties.com/project/mundell-house/) identifies a courtyard with shared outdoor facilities. The [prior exterior study](../ThunderbirdHomes_Mundell.md) cites the [open garden canopy photograph](https://ubcproperties.com/wp-content/uploads/2023/08/MundellHouse0288-768x577.jpg). The oblique mesh comparison shows open shelters at both addresses. The elevation surface omits much of the surrounding modern development. Both shelters remain, with exact pier and rooflight positions unconfirmed.
+
+## Scene integration
+
+Only `THAC2 | Court outbuilding shell` and `FPIN | North service outbuilding shell` request collision. Each has one separate non-colliding trim mesh. No existing colliders are hidden. The new geometry uses no interior, occupancy or accessibility assumptions. Verify grade contact and the passage to the long shed in the assembled scene.

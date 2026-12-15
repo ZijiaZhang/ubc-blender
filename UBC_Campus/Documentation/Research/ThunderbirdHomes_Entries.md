@@ -1,0 +1,7 @@
+# Thunderbird pedestrian approaches
+
+ThunderbirdEntriesMall is additive at THR1 through THR5. It preserves the earlier passage, windows, gate piers, walk supports, Coast and Hazelton flights, bike rack and opposite independent wings. Testing pending.
+
+UBC Housing's [September 2026 view of 6335](https://vancouver.housing.ubc.ca/wp-content/uploads/2026/10/Thunderbird_BuildingEtrance_20260911-1-1024x683.webp) shows low concrete planting walls returning to the side lights, paired outlets in the short edge, dark faceplates at the two supports and smaller recessed soffit lights. The [other rounded entrance](https://vancouver.housing.ubc.ca/wp-content/uploads/2026/10/Thunderbird_BuildingBack_20260911-1024x683.webp) shows low shrubs flanking a stair with white rails. The new borders use the previously surveyed tangencies. Heights and planting density outside Selkirk are estimates transferred within this housing family.
+
+The [separate 6335 entrance](https://vancouver.housing.ubc.ca/wp-content/uploads/2026/10/Thunderbird_Entrance_20260911-1024x683.webp) shows brick paving directly outside the doors, a separate concrete bike apron to the right, small cage lights, a dark standing bollard and planted bed to the left. This secondary approach follows the tangent from −134.128, −941.803 m in Garden coordinates. Both the west gate and the east lobby keep their own entrance directions. Drain locations and fine trim dimensions are estimates. The [base module notes](ThunderbirdHomes.md) describe the five survey controls and their residuals.

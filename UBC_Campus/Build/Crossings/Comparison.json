@@ -1,0 +1,109 @@
+{
+  "credit": "Map data \u00a9 OpenStreetMap contributors \u00b7 https://www.openstreetmap.org/copyright \u00b7 ODbL 1.0",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "extract": "References/GIS/OSM/ubc.osm.pbf",
+  "snapshot": "2026-12-05",
+  "matching": "One marked node and one agreeing way, no OSM vertices exported",
+  "checks": [
+    {
+      "routes": [
+        1800,
+        2027
+      ],
+      "node": 729440532,
+      "way": 956436937,
+      "markings": "zebra",
+      "residual_m": 2.036
+    },
+    {
+      "routes": [
+        2016,
+        2967
+      ],
+      "node": 1237906073,
+      "way": 956436934,
+      "markings": "zebra",
+      "residual_m": 1.652
+    },
+    {
+      "routes": [
+        1762,
+        1996
+      ],
+      "node": 3377788902,
+      "way": 956436936,
+      "markings": "zebra",
+      "residual_m": 1.197
+    },
+    {
+      "routes": [
+        1259,
+        1504
+      ],
+      "node": 7695781465,
+      "way": 824261508,
+      "markings": "lines",
+      "residual_m": 1.068
+    },
+    {
+      "routes": [
+        1250,
+        1251
+      ],
+      "node": 5850510725,
+      "way": 824261507,
+      "markings": "lines",
+      "residual_m": 1.453
+    },
+    {
+      "routes": [
+        2944,
+        3997
+      ],
+      "node": 14030296885,
+      "way": 1541193228,
+      "markings": "lines",
+      "residual_m": 1.635
+    },
+    {
+      "routes": [
+        730,
+        2352
+      ],
+      "node": 973434824,
+      "way": 971406440,
+      "markings": "zebra",
+      "residual_m": 1.155
+    },
+    {
+      "routes": [
+        7639,
+        7640
+      ],
+      "node": 10909275779,
+      "way": 1383342283,
+      "markings": "zebra",
+      "residual_m": 1.515
+    },
+    {
+      "routes": [
+        3694,
+        3695
+      ],
+      "node": 1140225515,
+      "way": 1209650701,
+      "markings": "zebra",
+      "residual_m": 1.998
+    },
+    {
+      "routes": [
+        2751,
+        4021
+      ],
+      "node": 6232041252,
+      "way": 1209650694,
+      "markings": "zebra",
+      "residual_m": 0.956
+    }
+  ]
+}

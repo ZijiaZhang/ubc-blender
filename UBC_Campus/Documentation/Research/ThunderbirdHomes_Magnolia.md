@@ -1,0 +1,11 @@
+# Pine House and Magnolia House
+
+MagnoliaMall covers VBL10321, VBL10191 and VWF10005. Testing pending. Exterior source only.
+
+[UBC’s study inventory](https://sustain.ubc.ca/sites/default/files/seedslibrary/PLAN_528A_Zero%20Waste%20Design%20Strategies%20in%20Multi-Unit%20Residential%20Buildings_FinalReport.pdf#page=15) and [Ventana Construction](https://www.ventanaconstruction.com/multi-family-residential/pine-house-and-cypress-house-ubc) distinguish the later six-storey pair at Pine and Cypress from the four occupied levels at Magnolia and Dahlia. GIS maxima of seven and five remain in the source inventory.
+
+[UBC Properties Trust](https://ubcproperties.com/project/pine-house/) and the [broad Pine elevation](https://ubcproperties.com/wp-content/uploads/2023/08/Pine-House-Aloy-July_DJI_0123-1-1-768x432.jpg) give a warm base, grey centre, lighter upper floor, frosted guards and projecting dark-edged roof. [Ross Drive view](https://www.google.com/maps/@?api=1&map_action=pano&pano=nDrHfMJHYGd1aIZfymqw9A&heading=341&pitch=22&fov=84) shows the opal front fences and raised concrete edge. The scan predates the building. The 19.94 m eave follows the measured height allowance for terrace forms. The Ross entry is shifted inward along the survey edge for the width of its double door.
+
+[UBC's Magnolia description](https://ubcproperties.com/project/magnolia-house/) and [garden view](https://ubcproperties.com/wp-content/uploads/2023/08/Magnolia-House-Aloy-July_DJI_0070-1-768x576.jpg) show hipped shingle roofs, grey-green siding, upper cream wall, red brick end bays, dark railings and a screened common shelter. The [Wesbrook street view](https://www.google.com/maps/@?api=1&map_action=pano&pano=LuNmN03yMeyb2kf_r3c5MQ&heading=343&pitch=12&fov=84) gives additional evidence for the paired brick bays and garage descent. The inclined garage approach is deferred because its lower limit is outside the ground model. Roof intersects and terrace spacing are approximate. The eave and ridges range from 88.4 to 91.0 m in line with the DSM.
+
+The four corners of VWF10005 give the pool outline in the gap north of Magnolia. The shared court pavilion is placed near 435.13, −2216.53 m with four piers, a timber lattice and three skylights. Exact pavilion position, seat sizes and paths are inferred. The screen and patio materials come from MundellMall.

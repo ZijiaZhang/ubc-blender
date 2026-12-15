@@ -1,0 +1,14 @@
+# Cecil Green Park House
+
+GreenParkMall, CGPH VBL10342 in SEC_003_014. Retire both mass and envelope. The shared joinery and roof module is RecreationStudies_Estate.py. GreenParkEntry faces the porch and GreenParkTerrace looks back from the garden. Exterior production is pending user review.
+
+## Geometry and calibration
+
+* The UBCV survey has a 791.05 m² outline. Garden point (−59.167, 530.439) and the southeast-running porch edge to (−58.217, 529.925) define local axes. Local v increases towards the garden. The entry pin (−54.544, 528.166) is at approximately (5.148, 0.200) in this frame. [UBC's dimensioned plan](https://cecilgreenpark.ubc.ca/wp-content/uploads/2026/12/BasewDimensionsfromCGPHSamples.pdf) places the sheltered threshold on the east return, around 4.3 m from that pin. The stair and landing follow the pin. The closed door follows the return. The porch remains open.
+* [UBC structure 428, VBST10427](https://services2.arcgis.com/NlsizNmbMFiinWw4/ArcGIS/rest/services/Timeslider_UBC_Buildings_WFL1/FeatureServer/0) gives 61.170 m ground and 77.210 m top. The original model added the full height to a 62.413 m mid-slope datum, placing the peak 1.243 m higher. NRCan surface profiles show a lower eastern ridge, high centre and lower conservatory. UBCV landscape_hard 731 identifies upper terrace, lower terrace and the broad flight to the lawn. The ground under the last flight drops from approximately 61 to 60 m.
+* The [estate history](https://cecilgreenpark.ubc.ca/facilities/history/) identifies the house as Samuel Maclure's 1912 design. [Evelyn Lett's historical account](https://legacies.alumni.ubc.ca/files/2020/02/Cecil-Green-Park-by-Evelyn-Lett.pdf) and the [2014 venue photograph](https://brnet.unl.edu/sites/unl.edu.cehs.bullying-research-network/files/media/file/2-1774-BRNET%20June%202014%20Newsletter.pdf#page=9) show the projecting bays, hipped dormers, half timber, grouped fanlights and masonry piers.
+* [UBC's garden photograph](https://cecilgreenpark.ubc.ca/) and [terrace and solarium photographs](https://cecilgreenpark.ubc.ca/facilities-old/) inform the red tile, covered timber walk, steps, garden lamps, divided glazing and exposed stone. [Google Maps 3D](https://www.google.com/maps/@49.270432,-123.257801,124a,35y,39.47t/data=!3m1!1e3) supports the south dormers, crossing gable and high stone stacks. The imagery supplied visual proportions only.
+
+## Remaining uncertainty
+
+Wall setbacks beneath upper projections, roof valley intersections, dormer and stack spacing, side and rear casement divisions and the terrace levels remain approximations. The main visible garden stairs use straight contact planes. The curved lower landing, outer service steps, masonry profiles and baluster ornament need closer documentation. The overhead glass uses reflected sky panels. Only the exterior is included.

@@ -1,0 +1,5 @@
+# St James House · 5835 Hampton Place
+
+Production geometry pending testing. VBL10115 in SEC_009_009. UBC locations 885732d gives two continuous rings. The courtyard remains open. The 18.65 m height is treated as an upper bound above the inventory 90.3965 m datum. [Front photograph](https://shared-s3.property.ca/public/images/buildings/3403/st-james-house-5835-hampton-pl-original-1.jpg) and [another view](https://condos.ca/vancouver/st-james-house-5835-hampton-pl/unit-305-R2596951) show four visible levels, divided lights, broad white cornices, paired pale posts, an arched copper-edged porte cochère and clipped planting. The count takes priority over the five-level inventory estimate.
+
+Route 4118 meets UBC entrance 410 at the west jamb. Driveway arms 6096 and 6271 pass beneath the porte cochère. The glazed entry bisects the surveyed recess roughly 4.3 m east of point 410. JamesCourt and JamesEntry place the user at grade on opposite sides. Rear bay groups, rail spacing, roof heights behind the cornices and plant spacing remain estimates. Photo assets are reference only.

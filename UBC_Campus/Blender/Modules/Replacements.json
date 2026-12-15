@@ -1,0 +1,66 @@
+{
+  "objects": {
+    "BOOK | VBL10065": [
+      "BOOK | VBL10065.002",
+      [
+        46.44285080508689,
+        -365.8027226166855,
+        84.6500015258789,
+        103.71199367466079,
+        -300.02802078696004,
+        106.43699645996094
+      ]
+    ],
+    "Bookstore | Folding terrace furniture": [
+      "Flight | Round terrace tables.001",
+      [
+        76.41927337646484,
+        -306.9088134765625,
+        86.77652740478516,
+        96.9495620727539,
+        -298.9541015625,
+        87.78022003173828
+      ]
+    ]
+  },
+  "materials": {
+    "BOOK | VBL10065": {
+      "0": "Bookstore | Cast",
+      "1": "Garden | Slate",
+      "2": "Bookstore | Mineral",
+      "3": "Bookstore | Grey brick",
+      "4": "IBLC | Shadow",
+      "5": "Bookstore | Pearl brick",
+      "6": "Bookstore | Salt brick",
+      "7": "Bookstore | Grey brick",
+      "8": "Parallax | Window 1",
+      "9": "Parallax | Window 2",
+      "10": "Parallax | Window 0",
+      "11": "Parallax | Window 3",
+      "12": "Bookstore | Silicone",
+      "13": "Bookstore | Clear anodized",
+      "14": "Garden | Aluminium",
+      "15": "Bookstore | Powder coat",
+      "16": "Bookstore | Mineral",
+      "17": "Bookstore | Fir",
+      "18": "Barber | Opal",
+      "20": "Garden | Pewter",
+      "21": "Bookstore | Clear anodized",
+      "22": "Bookstore | Powder coat",
+      "23": "Bookstore | Runoff",
+      "24": "Bookstore | Paving",
+      "25": "Bookstore | Valve red",
+      "26": "Bookstore | Valve yellow",
+      "27": "Bookstore | Sill bronze",
+      "29": "Bookstore approach | Gasket",
+      "30": "Focal | Weathering",
+      "31": "Focal | Porcelain",
+      "33": "Bookstore East | Black silicone",
+      "34": "Bookstore East | Clear aluminium",
+      "35": "Bookstore East | Anodized silver",
+      "36": "Bookstore East | Spandrel shadow",
+      "37": "Bookstore East | Raised enamel",
+      "38": "Bookstore East | Safety yellow"
+    }
+  }
+}

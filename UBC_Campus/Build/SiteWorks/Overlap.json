@@ -1,0 +1,649 @@
+{
+  "scene": "UBC_Phase2_v008.blend",
+  "space": "EPSG 32610 local east north, absolute elevation metres",
+  "checks": {
+    "access": {
+      "posts": 206,
+      "max_projection_error_m": 0.0
+    },
+    "module_pairs": {
+      "overlapping_bounds": 31,
+      "mesh_intersections": [
+        {
+          "a": "S Mall | Walk W1",
+          "b": "S Mall | Pedestrian light W3",
+          "tri_pairs": 196
+        },
+        {
+          "a": "S Mall | Walk W1",
+          "b": "S Mall | Pedestrian light W4",
+          "tri_pairs": 199
+        },
+        {
+          "a": "S Mall | Walk W1",
+          "b": "S Mall | Slatted seat W2",
+          "tri_pairs": 138
+        },
+        {
+          "a": "S Mall | Walk W1",
+          "b": "S Mall | Slatted seat W3",
+          "tri_pairs": 184
+        },
+        {
+          "a": "S Mall | Walk E1",
+          "b": "S Mall | Pedestrian light E3",
+          "tri_pairs": 192
+        },
+        {
+          "a": "S Mall | Walk E1",
+          "b": "S Mall | Pedestrian light E4",
+          "tri_pairs": 196
+        },
+        {
+          "a": "S Mall | Walk E1",
+          "b": "S Mall | Slatted seat E2",
+          "tri_pairs": 140
+        },
+        {
+          "a": "S Mall | Walk E1",
+          "b": "S Mall | Slatted seat E3",
+          "tri_pairs": 183
+        },
+        {
+          "a": "S Mall | Walk W2",
+          "b": "S Mall | Pedestrian light W1",
+          "tri_pairs": 195
+        },
+        {
+          "a": "S Mall | Walk W2",
+          "b": "S Mall | Pedestrian light W2",
+          "tri_pairs": 192
+        },
+        {
+          "a": "S Mall | Walk W2",
+          "b": "S Mall | Slatted seat W1",
+          "tri_pairs": 166
+        },
+        {
+          "a": "S Mall | Walk E2",
+          "b": "S Mall | Pedestrian light E1",
+          "tri_pairs": 202
+        },
+        {
+          "a": "S Mall | Walk E2",
+          "b": "S Mall | Pedestrian light E2",
+          "tri_pairs": 189
+        },
+        {
+          "a": "S Mall | Walk E2",
+          "b": "S Mall | Slatted seat E1",
+          "tri_pairs": 164
+        }
+      ]
+    },
+    "existing_fixtures": {
+      "overlapping_bounds": 2,
+      "mesh_intersections": []
+    },
+    "visible_buildings": {
+      "overlapping_bounds": 98,
+      "mesh_intersections": [
+        {
+          "a": "Access | 041 · Fixed",
+          "b": "BLD_PARW_WestParkade_Blockout",
+          "tri_pairs": 62
+        },
+        {
+          "a": "Play 968 | Playing surface",
+          "b": "BLD_TENN_UBCTennisCentre_Blockout",
+          "tri_pairs": 4
+        }
+      ]
+    },
+    "inside_building_candidates": [],
+    "trunk_envelopes": {
+      "registered": 14887,
+      "radius_m": 0.22,
+      "height_m": 2.5,
+      "intersections": []
+    },
+    "south_ground": [
+      {
+        "name": "S Mall | Pedestrian light W1",
+        "grade_delta_m": 0.005,
+        "buried_m": 0.11
+      },
+      {
+        "name": "S Mall | Pedestrian light W2",
+        "grade_delta_m": 0.0049,
+        "buried_m": 0.11
+      },
+      {
+        "name": "S Mall | Pedestrian light W3",
+        "grade_delta_m": 0.005,
+        "buried_m": 0.11
+      },
+      {
+        "name": "S Mall | Pedestrian light W4",
+        "grade_delta_m": 0.005,
+        "buried_m": 0.11
+      },
+      {
+        "name": "S Mall | Slatted seat W1",
+        "grade_delta_m": 0.005,
+        "buried_m": 0.0729
+      },
+      {
+        "name": "S Mall | Slatted seat W2",
+        "grade_delta_m": 0.005,
+        "buried_m": 0.0729
+      },
+      {
+        "name": "S Mall | Slatted seat W3",
+        "grade_delta_m": 0.005,
+        "buried_m": 0.0729
+      },
+      {
+        "name": "S Mall | Pedestrian light E1",
+        "grade_delta_m": 0.005,
+        "buried_m": 0.11
+      },
+      {
+        "name": "S Mall | Pedestrian light E2",
+        "grade_delta_m": 0.005,
+        "buried_m": 0.11
+      },
+      {
+        "name": "S Mall | Pedestrian light E3",
+        "grade_delta_m": 0.005,
+        "buried_m": 0.11
+      },
+      {
+        "name": "S Mall | Pedestrian light E4",
+        "grade_delta_m": 0.005,
+        "buried_m": 0.11
+      },
+      {
+        "name": "S Mall | Slatted seat E1",
+        "grade_delta_m": 0.005,
+        "buried_m": 0.0704
+      },
+      {
+        "name": "S Mall | Slatted seat E2",
+        "grade_delta_m": 0.005,
+        "buried_m": 0.0704
+      },
+      {
+        "name": "S Mall | Slatted seat E3",
+        "grade_delta_m": 0.005,
+        "buried_m": 0.0704
+      },
+      {
+        "name": "S Mall | Great Trek Cairn",
+        "grade_delta_m": -0.0,
+        "buried_m": 0.0745
+      }
+    ],
+    "paving_top_clearance_m": {
+      "n": 49360,
+      "min": 0.004688,
+      "max": 0.00834,
+      "below": 0
+    },
+    "court_surface_m": {
+      "count": 942,
+      "min": 0.003992,
+      "max": 0.019015,
+      "median": 0.004,
+      "below": 0,
+      "above_25mm": 0,
+      "worst": [
+        [
+          "Play 848 | Playing surface",
+          0.01901,
+          [
+            1118.1779,
+            -393.283
+          ]
+        ],
+        [
+          "Play 963 | Playing surface",
+          0.01901,
+          [
+            -291.063,
+            -396.0
+          ]
+        ],
+        [
+          "Play 850 | Playing surface",
+          0.01901,
+          [
+            202.0,
+            -56.136
+          ]
+        ],
+        [
+          "Play 848 | Playing surface",
+          0.01901,
+          [
+            1103.9999,
+            -400.939
+          ]
+        ]
+      ]
+    },
+    "court_paint_m": {
+      "count": 30122,
+      "min": 0.006973,
+      "max": 0.009024,
+      "median": 0.007004,
+      "below": 0,
+      "above_25mm": 0,
+      "worst": [
+        [
+          "Play 961 | Court markings",
+          0.00902,
+          [
+            -296.2486,
+            -395.8557
+          ]
+        ],
+        [
+          "Play 961 | Court markings",
+          0.00902,
+          [
+            -288.2474,
+            -410.6614
+          ]
+        ],
+        [
+          "Play 961 | Court markings",
+          0.00902,
+          [
+            -305.5348,
+            -399.425
+          ]
+        ],
+        [
+          "Play 836 | Court markings",
+          0.00902,
+          [
+            609.0789,
+            -678.0949
+          ]
+        ]
+      ]
+    },
+    "buchanan_contacts": {
+      "samples": [
+        {
+          "x": -3.35,
+          "y": 181.1,
+          "deck": 85.605,
+          "grade": 85.5296,
+          "above": 0.0754
+        },
+        {
+          "x": -3.35,
+          "y": 182.4,
+          "deck": 85.682,
+          "grade": 85.5604,
+          "above": 0.1216
+        },
+        {
+          "x": -3.35,
+          "y": 183.6,
+          "deck": 85.759,
+          "grade": 85.5869,
+          "above": 0.1721
+        },
+        {
+          "x": -3.35,
+          "y": 184.62,
+          "deck": 85.835,
+          "grade": 85.625,
+          "above": 0.21
+        },
+        {
+          "x": 3.24,
+          "y": 186.1,
+          "deck": 85.835,
+          "grade": 85.7529,
+          "above": 0.0821
+        },
+        {
+          "x": 9.1,
+          "y": 185.3,
+          "deck": 85.835,
+          "grade": 85.7034,
+          "above": 0.1316
+        },
+        {
+          "x": -6.06,
+          "y": 188.6,
+          "deck": 85.5927,
+          "grade": 85.5686,
+          "above": 0.024
+        },
+        {
+          "x": -0.63,
+          "y": 188.6,
+          "deck": null,
+          "grade": 85.7293,
+          "above": null
+        }
+      ],
+      "basin_m": {
+        "count": 134,
+        "min": -0.001007,
+        "max": 0.014008,
+        "median": 0.014,
+        "below": 23,
+        "above_25mm": 0,
+        "worst": [
+          [
+            "BUCH | Dry reflecting basin",
+            0.01401,
+            [
+              -74.0,
+              215.096
+            ]
+          ],
+          [
+            "BUCH | Dry reflecting basin",
+            0.01401,
+            [
+              -66.0,
+              219.403
+            ]
+          ],
+          [
+            "BUCH | Dry reflecting basin",
+            0.01401,
+            [
+              -83.962,
+              219.868
+            ]
+          ],
+          [
+            "BUCH | Dry reflecting basin",
+            0.01401,
+            [
+              -72.0,
+              220.0
+            ]
+          ]
+        ]
+      }
+    },
+    "cameras": {
+      "SouthAllee": {
+        "position": [
+          -14.238,
+          -84.7378,
+          91.1044
+        ],
+        "floor_clearance": 1.55002,
+        "direction": [
+          0.5291,
+          -0.8467,
+          -0.0558
+        ],
+        "centre": [
+          "ENV_SEC_004_012_Ground",
+          23.5872
+        ],
+        "near_hits": [],
+        "nearest_trunk": 7.477
+      },
+      "SouthCrossing": {
+        "position": [
+          24.3863,
+          -123.6608,
+          91.6978
+        ],
+        "floor_clearance": 1.51,
+        "direction": [
+          -0.9965,
+          -0.0749,
+          -0.0366
+        ],
+        "centre": [
+          "S Mall | Great Trek Cairn",
+          7.1699
+        ],
+        "near_hits": [],
+        "nearest_trunk": 9.162
+      },
+      "BuchananWest": {
+        "position": [
+          -61.9557,
+          208.6181,
+          87.0865
+        ],
+        "floor_clearance": 1.56999,
+        "direction": [
+          -0.6853,
+          0.7282,
+          0.0046
+        ],
+        "centre": null,
+        "near_hits": [],
+        "nearest_trunk": 11.157
+      },
+      "BuchananPool": {
+        "position": [
+          -60.7446,
+          221.1654,
+          87.0088
+        ],
+        "floor_clearance": 1.49,
+        "direction": [
+          -0.9786,
+          0.2049,
+          0.0197
+        ],
+        "centre": null,
+        "near_hits": [],
+        "nearest_trunk": 3.041
+      },
+      "HebbApproach": {
+        "position": [
+          181.09,
+          -47.51,
+          87.5344
+        ],
+        "floor_clearance": 1.5,
+        "direction": [
+          0.4665,
+          -0.8802,
+          -0.0875
+        ],
+        "centre": [
+          "ENV_SEC_005_012_Ground",
+          16.6643
+        ],
+        "near_hits": [],
+        "nearest_trunk": 10.381
+      },
+      "SurveyCourt": {
+        "position": [
+          191.9166,
+          -58.5822,
+          87.4952
+        ],
+        "floor_clearance": 1.49001,
+        "direction": [
+          -0.0042,
+          0.9998,
+          0.0219
+        ],
+        "centre": null,
+        "near_hits": [],
+        "nearest_trunk": 14.246
+      },
+      "TennisCourt": {
+        "position": [
+          -309.0697,
+          -424.433,
+          79.8702
+        ],
+        "floor_clearance": 1.64999,
+        "direction": [
+          -0.0979,
+          0.9944,
+          -0.0389
+        ],
+        "centre": [
+          "BLD_VNR13_PlaceVanierResidenceTweedsmui_Blockout",
+          52.7761
+        ],
+        "near_hits": [],
+        "nearest_trunk": 8.141
+      }
+    }
+  },
+  "modules": {
+    "Mall_South": {
+      "pavers": 49360,
+      "lights": 8,
+      "benches": 6,
+      "cairn_stones": 352,
+      "cairn_centre": [
+        -79.226318,
+        -161.479674
+      ],
+      "paving_area_m2": 1719.02,
+      "cameras": [
+        "SouthAllee",
+        "SouthCrossing"
+      ]
+    },
+    "Buchanan_West": {
+      "cameras": [
+        "BuchananWest",
+        "BuchananPool"
+      ],
+      "basin_m2": 128.93,
+      "span_m": 15.24,
+      "roof_m": 89.65,
+      "deck_m": 85.835,
+      "steps": 3,
+      "meshes": 8,
+      "colliders": 3
+    },
+    "Campus_Access": {
+      "count": 206,
+      "central": 39,
+      "types": {
+        "Collapsible": 22,
+        "Fixed": 60,
+        "Static": 99,
+        "Chain": 25
+      },
+      "sectors": 43,
+      "skips": {
+        "in north assembly": 5,
+        "building overlap": 3,
+        "missing in 2020": 6,
+        "tree clearance": 2,
+        "unsuitable surface": 1
+      },
+      "designs": 12,
+      "cameras": [
+        "HebbApproach"
+      ]
+    },
+    "Campus_Courts": {
+      "pads": 9,
+      "aprons": 3,
+      "hoops": 10,
+      "tennis_nets": 4,
+      "area_m2": 3968.68,
+      "mapping_difference_m2": 0.4868,
+      "ids": [
+        836,
+        837,
+        839,
+        848,
+        850,
+        961,
+        962,
+        963,
+        965,
+        966,
+        967,
+        968
+      ],
+      "central_id": 850,
+      "cameras": [
+        "SurveyCourt",
+        "TennisCourt"
+      ]
+    }
+  },
+  "counts": {
+    "new_meshes": 267,
+    "registered_trees": 14887,
+    "buildings": 500,
+    "older_fixtures": 123,
+    "cameras": 7
+  },
+  "scope": "Triangle intersections between modules and against visible exterior proxies. Intra-module equipment-to-surface and Buchanan assembly contacts omitted. Tree bases approximated by 0.22 m radius x 2.5 m cylinders. Contact distances in metres. 3x3 camera near-ray tests to 0.62 m, 90 m centre rays.",
+  "review": {
+    "method": "Independent EPSG:32610 shape intersection against ubcv_buildings, ubcv_landscape_hard and Posts.json",
+    "findings": [
+      "The 14 South light and bench contacts are seated anchors in their own paving.",
+      "Court 968 boundary at TENN shares a 29 m edge. GIS intersection 0.00001842 square metres, below the float mesh tolerance.",
+      "Post 041 surveyed centre clears West Parkade by 63.85 mm, its footing radius is 117 mm. Approximately 53 mm of the footing crosses the blockout wall. Both building contacts are outside playable sectors.",
+      "No new conflicts found at University Square or Buchanan. Of 134 basin vertices 23 project ~1 mm below the highest coincident terrain hit, within tolerance."
+    ]
+  },
+  "garden_followup": {
+    "scene": "UBC_Phase2_v008.blend",
+    "modules": [
+      "Garden_Terrace",
+      "Garden_Marsh",
+      "Garden_Flagstone"
+    ],
+    "geometry": {
+      "caps": 43,
+      "flags": 86,
+      "ashlars": 22,
+      "boulders": 12,
+      "cross_component_intersections": 0,
+      "collider_vertex_clearance_from_stairs_route_m": {
+        "bank": 7.47565,
+        "boulders": 0.78866
+      }
+    },
+    "cameras": {
+      "method": "5x3 forward ray array from each camera. Absolute clearance is above terrain, not planting.",
+      "GardenVista": {
+        "tested_z_m": 83.65,
+        "clearance_m": 0.08411,
+        "centre": "Planting | fern_02_b.445",
+        "hit_m": 0.006,
+        "retested_in_memory": {
+          "z_m": 85.1,
+          "clearance_m": 1.53411,
+          "nearest_ray_m": 6.344,
+          "centre": "Sedgewick | Sloping precast shelves",
+          "hit_m": 30.561
+        }
+      },
+      "GardenReturn": {
+        "clearance_m": 1.38697,
+        "nearest_ray_m": 4.085,
+        "centre": "Sedgewick | Two glazed levels",
+        "hit_m": 35.637
+      },
+      "WindowWalk": {
+        "clearance_m": 1.64188,
+        "nearest_ray_m": 4.116,
+        "centre": "Sedgewick | Two glazed levels",
+        "hit_m": 12.343
+      }
+    }
+  }
+}

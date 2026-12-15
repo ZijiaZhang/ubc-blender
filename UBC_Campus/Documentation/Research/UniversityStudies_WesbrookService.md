@@ -1,0 +1,5 @@
+# Wesbrook Mall and Berton Avenue · street silhouettes
+
+Production pending testing. Public street scenery only. VBL10046 and VBL10179 retain their UBC locations 885732d footprints and broad height datums. Both camera stations are on public sidewalks. The module treats the buildings as closed scenery.
+
+[UBC Campus Planning's existing-site photographs](https://planning.ubc.ca/public-safety-site-redevelopment-plan) document the buff masonry, brown hip, darker roof edges, taller box silhouette and clipped planting. The proposed redevelopment on that page is excluded. Roof subdivisions and facade rhythm are broad approximations for street appearance. [UBC Facilities](https://facilities.ubc.ca/resources/telus-hub/) and [the UBC address map](https://planning.ubc.ca/sites/default/files/2024-08/V_AddressMap_Aug2024_0.pdf) establish the second building's identity. The GIS height of 1.65 m for the small Berton object is uncertain. Plain low cladding and coping are illustrative, with no reliable finish photograph from UBC. No technical systems or access features modelled.

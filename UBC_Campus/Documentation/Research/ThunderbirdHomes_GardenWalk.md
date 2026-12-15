@@ -1,0 +1,9 @@
+# Garden visitor entrances
+
+GardenWalkMall adds public approach details for BOT1 VBL10419, BOT3 VBL10008 and BOT4 VBL10003. Exterior source only. Testing pending.
+
+The [Garden shop's own photograph](https://shop.botanicalgarden.ubc.ca/collections/admission-membership) shows a sloping green fabric awning with white lettering, dark timber around the doors, pots of red flowers, a low hedge, a slatted wooden bench and a brick apron. The [June 2011 shop panorama](https://www.google.com/maps/@?api=1&map_action=pano&pano=GGms8K0FyEhEzOOVHCVPLQ&heading=192&pitch=1&fov=84) supports the framing and colours. The new apron follows mapped pedestrian surface 785 from the end of the existing v030 shop bridge. The shop's image shows paving at the door. Its orientation is unconfirmed, and the existing rail bridge at the GIS main entry is still provisional. The awning now carries plain lettering over the existing dark sign panel. Planting colours are illustrative.
+
+The [Reception Centre side](https://www.google.com/maps/@?api=1&map_action=pano&pano=N0ZwrZ-zjdFGMWqRSttSUA&heading=303&pitch=4&fov=84) shows a short WC bridge across the bed beside the brick plaza. The new link uses the secondary control at −544.798, −1383.032, with a 2.165 m deck extending to −546.873, −1385.583. This follows the short finger of surface 785. The other bridge remains at the principal entry.
+
+The [Pavilion panorama](https://www.google.com/maps/@?api=1&map_action=pano&pano=NW8DPIh1svOEs55MKuQKNg&heading=238&pitch=9&fov=84) and [official gallery](https://botanicalgarden.ubc.ca/venues/garden-pavillion/) support exposed timberwork and a raised ramp edge. New cast edges and rails track the existing short ramp exactly, from 75.988 to 76.818 m. An approach follows surface 358. The steep rise remains a terrain approximation. Exact ramp and handrail profiles, paving colours, bench placement and timber divisions are estimates.

@@ -1,0 +1,7 @@
+# Thames Court
+
+[UBC Facilities](https://facilities.ubc.ca/resources/hampton-place-lot-3-thames-court/) places Thames Court at 5880 Hampton Place. Campus outlines THAC1 VBL10417 and THAC2 VBL10253 supply two apartment buildings and fourteen distinct townhouse or common building outlines. The southeastern elbow has two ridges so that the inner courtyard stays open. Survey entrance 409 at (575.929, −1552.762) falls about 10 cm inside the southern wall line. The door is projected to that wall at the end of route 4156. The entrance road follows routes 6269 and 6095.
+
+[The gate photograph](https://assets-listings.rew.ca/listing/brc_idx_rew/263126119/00_41d0b052a3065b1375e04192030c6405.jpeg) supports the stone pillars, ironwork, opposing small hipped roofs, red masonry and dark green Tudor trim. [An individual front door](https://assets.rew.ca/building-group/5431/images/06b620317e38527ce42665d29d012f7d.jpg?auto=format&fit=crop&h=392&trim=auto&w=753) shows a projecting gabled porch and cream infill. [Thames Court listing details](https://www.zealty.ca/strata-LMS365/Thames-Court-5880-Hampton-Place-Vancouver-BC) support brick, stucco and wood siding. The estimated roof peaks follow the 1 m HRDEM, including two substantially lower communal buildings. Small roof details, gate offsets, side openings and colours are interpreted from these references.
+
+ThamesFront looks down the entrance drive. ThamesLane faces the western range from its access walk. No photographs are embedded. User testing pending.

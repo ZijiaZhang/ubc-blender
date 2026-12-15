@@ -1,0 +1,26 @@
+{
+  "asset": "https://polyhaven.com/a/gravel_concrete_02",
+  "license": "CC0",
+  "authors": {
+    "Dario Barresi": "Processing ",
+    "Charlotte Baglioni": "Photography"
+  },
+  "dimensions_mm": [
+    2099.9996662139893,
+    2099.9999046325684
+  ],
+  "files": {
+    "Diffuse.jpg": {
+      "md5": "ee4ea02959195ffbc55fd01d39d5bf56",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_02/gravel_concrete_02_diff_2k.jpg"
+    },
+    "Rough.jpg": {
+      "md5": "3fa933f32896ca5546965fbdc6f13a02",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_02/gravel_concrete_02_rough_2k.jpg"
+    },
+    "nor_gl.jpg": {
+      "md5": "4aa19f691956c21929e3d87895a09e2c",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_02/gravel_concrete_02_nor_gl_2k.jpg"
+    }
+  }
+}

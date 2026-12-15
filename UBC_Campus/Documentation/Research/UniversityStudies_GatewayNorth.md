@@ -1,0 +1,13 @@
+# Gateway North · design study
+
+VBL10462 (GATN), 2047 Wesbrook Mall, SEC_006_013. Production pending testing. The inventory and [UBC development permit DP24035](https://planning.ubc.ca/GatewayNorth) describe a building in development. This is an interpretation of the proposed finished exterior. The [oblique aerial](https://www.google.com/maps/@49.266136,-123.246934,150a,35y,39.47t/data=!3m1!1e3) reviewed by calibration still shows an open yard and temporary structures. The north July 2019 CIHM0ogKEICAgIDa_YrtFg and east December 2009 O5lMcQNZjJJkZoCRzezKcQ panoramas predate the project.
+
+## Dimensions and control
+
+* UBC GIS, EPSG 32610, Garden frame. The four upper vertices retain the mapped shear. Span 54.05 to 54.17 m against 53.95 m on [Acton Ostry A101](https://planning.ubc.ca/sites/default/files/2024-11/GTN%20241119%20ISSUED%20FOR%20DP%20APPLICATION.pdf#page=6). The two end strips absorb the difference around the central four 11 m spans. The shared service lane has at least 6.393 m between the upper footprints. Ground setbacks and chamfer depth are estimates.
+* [Section A201](https://planning.ubc.ca/sites/default/files/2024-11/GTN%20241119%20ISSUED%20FOR%20DP%20APPLICATION.pdf#page=14) sets the floor datums, 120 m roof and 121.5 m / 127.525 m parapets. Highest parapet is 1.106 m above the old uniform mass. Six occupied levels plus mechanical enclosure. Exhaust profiles and offsets interpreted from elevations.
+* Entrance 83 (448.57, −235.55) falls just inside the upper outline. The door centre follows the same easting and retreats roughly 1.1 m onto the recessed ground line. Terrain near entries varies from 89.3 to 90.6 m, spanning both sides of proposed Level 1 at 89.92 m. Individual thresholds and unit paving use the campus terrain. Proposed exact slope breaks, grading and utility changes remain unresolved.
+
+## Exterior sources
+
+[A301–303](https://planning.ubc.ca/sites/default/files/2024-11/GTN%20241119%20ISSUED%20FOR%20DP%20APPLICATION.pdf#page=16) and the [design rationale](https://planning.ubc.ca/sites/default/files/2024-11/GTN%20241119%20Design%20Rationale.pdf#page=3) inform the north frit, four north entry groups, louvred service side, two split white masonry ends and wood soffits. Market and lab lettering use the generic permit wording. Mullion and brick spacing, frit motif, rear shutter count, lane fixtures and bench stations are estimates. A101 indicates six and ten cycle spaces, interpreted as three and five two-sided hoops. The adjoining bus shelters belong to the exchange work. GatewayNorthEast and GatewayNorthBus approach the two public corners.

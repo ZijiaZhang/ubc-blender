@@ -1,0 +1,7 @@
+# West Hampstead
+
+At [5760 Hampton Place](https://facilities.ubc.ca/resources/hampton-place-lot-2-west-hampstead/) the campus surveys WHM1 VBL10281 and WHM2 VBL10398 supply one four-storey apartment building and ten distinct ranges. Entrance 678 on route 4155 gives the main vestibule at (677.57, −1568.05). The lengths, setbacks and individual surveyed returns determine the rhythm of openings. The main eaves sit near 102.3 m with low crossing hips and gables reaching about 108 m. The ten townhouse ridges range from 99.9 to 101.8 m in the 1 m NRCan surface data.
+
+[Apartment court](https://media.pixilinkserver.com/upload/house/images/condo/22550/4091388.jpg?w=1600) shows the dark brick base, white framed windows, stacked balcony recesses and half-timbered projecting peaks. [Townhouse reference](https://media.pixilinkserver.com/upload/house/images/condo/4100/1788750.jpg?w=1600) shows the garage at street level under a shallow white balustrade, narrow upright dormers and light trim. [West Hampstead](https://www.rew.ca/buildings/9107/west-hampstead-vancouver-bc) identifies brick construction. Roof intersections, exact window groups and minor threshold/garage positions are interpreted. The central landscaping is a separate phase.
+
+HampsteadTower and HampsteadLane look towards the apartment block and the east rows from pedestrian routes. Original geometry uses existing project scans. User testing pending.

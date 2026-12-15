@@ -1,0 +1,7 @@
+# Sail at Mundell Park
+
+SailMall includes the southern VBL10172 at 5983 Gray and north VBL10390 at 5981 Gray. Testing pending. Exterior only.
+
+[BC Housing's featured project, page 4](https://www.bchousing.org/publications/Mid-Rise-Best-Practice-Guide.pdf#page=4) records two six-storey timber buildings over two parking levels. The [Mundell elevation photograph](https://www.rew.ca/buildings/9974/sail-1-vancouver-bc) shows the white wall fields facing the pools, an orange vertical strip at the northern building, balconies with edge timbers, wide brow at the fifth storey and a line of rooftop boxes. The [entrance illustration](https://assets.rew.ca/building-group/5340/images/8401_sail-1.jpg?auto=format&fit=crop&h=392&trim=auto&w=753) informs the broad timber soffit and grouped posts of the covered gate. [Oblique imagery](https://www.google.com/maps/@49.25079,-123.235018,215a,35y,39.47t/data=!3m1!1e3) corroborates the southern return wing and the staggered upper roof profiles.
+
+The local access route from about 365.03, −2080.14 m to 381.55, −2092.44 m turns toward the north entry at 430.77, −2096.40 m. The gate straddles the western alignment. The VWF10059 pools remain separate scenery. Both entrance recesses follow the survey points. The scene uses six occupied levels at each site. Campus seven- and eight-level maxima are retained in the source GIS. Roof edges at 98.764 and 99.562 m rise to roughly 101 and 102 m at the terrace boxes, guided by the scans. Exact gate station, number of slats, window widths, finish and end terrace outlines are interpretive.

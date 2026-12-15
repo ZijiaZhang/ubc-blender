@@ -1,0 +1,352 @@
+{
+  "measured_heights": {
+    "Mall": {
+      "caps": {
+        "samples": 15977,
+        "surface17": 15977,
+        "delta_from_v003_mm": 0.0,
+        "offset_range_mm": [
+          13.29803466796875,
+          16.900797308622373
+        ],
+        "below_grade_count": 0
+      },
+      "backs": {
+        "samples": 1781,
+        "surface17": 1781,
+        "delta_from_v003_mm": 0.0,
+        "offset_range_mm": [
+          2.3989965191617557,
+          2.4034369020000668
+        ],
+        "below_grade_count": 0
+      }
+    },
+    "Plaza": {
+      "caps": {
+        "samples": 40417,
+        "surface17": 40417,
+        "delta_from_v003_mm": 0.0,
+        "offset_range_mm": [
+          13.29803466796875,
+          16.899182243065525
+        ],
+        "below_grade_count": 0
+      },
+      "backs": {
+        "samples": 5793,
+        "surface17": 5793,
+        "delta_from_v003_mm": 0.0,
+        "offset_range_mm": [
+          2.398988903451027,
+          2.4035058130920106
+        ],
+        "below_grade_count": 0
+      }
+    },
+    "Pond": {
+      "caps": {
+        "samples": 2350,
+        "surface17": 2350,
+        "delta_from_v003_mm": 0.0,
+        "offset_range_mm": [
+          13.333609948602998,
+          16.900391174857532
+        ],
+        "below_grade_count": 0
+      },
+      "backs": {
+        "samples": 258,
+        "surface17": 258,
+        "delta_from_v003_mm": 0.0,
+        "offset_range_mm": [
+          2.398722558183408,
+          2.403304862568234
+        ],
+        "below_grade_count": 0
+      }
+    }
+  },
+  "header_pairs": {
+    "Bend": {
+      "before": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v003.blend",
+        "Date": "2026/12/12 20:21:34",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "Bend",
+        "Scene": "Library Garden | UBC Vancouver",
+        "RenderTime": "00:18.95",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:17.71",
+        "cycles.ViewLayer.render_time": "00:09.77",
+        "cycles.ViewLayer.synchronization_time": "00:07.93"
+      },
+      "after": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v004.blend",
+        "Date": "2026/12/12 20:24:06",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "Bend",
+        "Scene": "Library Garden | Walks and terraces",
+        "RenderTime": "00:17.16",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:16.24",
+        "cycles.ViewLayer.render_time": "00:10.55",
+        "cycles.ViewLayer.synchronization_time": "00:05.68"
+      },
+      "same_frame": true
+    },
+    "Curb": {
+      "before": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v003.blend",
+        "Date": "2026/12/12 20:21:47",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "Curb",
+        "Scene": "Library Garden | UBC Vancouver",
+        "RenderTime": "00:11.16",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:10.77",
+        "cycles.ViewLayer.render_time": "00:08.80",
+        "cycles.ViewLayer.synchronization_time": "00:01.96"
+      },
+      "after": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v004.blend",
+        "Date": "2026/12/12 20:24:22",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "Curb",
+        "Scene": "Library Garden | Walks and terraces",
+        "RenderTime": "00:13.25",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:12.85",
+        "cycles.ViewLayer.render_time": "00:10.18",
+        "cycles.ViewLayer.synchronization_time": "00:02.66"
+      },
+      "same_frame": true
+    },
+    "Flight": {
+      "before": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v003.blend",
+        "Date": "2026/12/12 20:22:00",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "Flight",
+        "Scene": "Library Garden | UBC Vancouver",
+        "RenderTime": "00:12.18",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:11.78",
+        "cycles.ViewLayer.render_time": "00:09.79",
+        "cycles.ViewLayer.synchronization_time": "00:01.98"
+      },
+      "after": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v004.blend",
+        "Date": "2026/12/12 20:24:36",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "Flight",
+        "Scene": "Library Garden | Walks and terraces",
+        "RenderTime": "00:12.65",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:12.09",
+        "cycles.ViewLayer.render_time": "00:09.45",
+        "cycles.ViewLayer.synchronization_time": "00:02.63"
+      },
+      "same_frame": true
+    },
+    "LawnEdge": {
+      "before": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v003.blend",
+        "Date": "2026/12/12 20:22:31",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "LawnEdge",
+        "Scene": "Library Garden | UBC Vancouver",
+        "RenderTime": "00:12.48",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:12.07",
+        "cycles.ViewLayer.render_time": "00:09.92",
+        "cycles.ViewLayer.synchronization_time": "00:02.14"
+      },
+      "after": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v004.blend",
+        "Date": "2026/12/12 20:25:08",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "LawnEdge",
+        "Scene": "Library Garden | Walks and terraces",
+        "RenderTime": "00:15.45",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:14.76",
+        "cycles.ViewLayer.render_time": "00:11.70",
+        "cycles.ViewLayer.synchronization_time": "00:03.05"
+      },
+      "same_frame": true
+    },
+    "Overlook": {
+      "before": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v003.blend",
+        "Date": "2026/12/12 20:23:07",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "Overlook",
+        "Scene": "Library Garden | UBC Vancouver",
+        "RenderTime": "00:14.90",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:14.17",
+        "cycles.ViewLayer.render_time": "00:11.43",
+        "cycles.ViewLayer.synchronization_time": "00:02.73"
+      },
+      "after": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v004.blend",
+        "Date": "2026/12/12 20:25:39",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "Overlook",
+        "Scene": "Library Garden | Walks and terraces",
+        "RenderTime": "00:13.23",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:12.83",
+        "cycles.ViewLayer.render_time": "00:10.46",
+        "cycles.ViewLayer.synchronization_time": "00:02.36"
+      },
+      "same_frame": true
+    },
+    "Paving": {
+      "before": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v003.blend",
+        "Date": "2026/12/12 20:22:17",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "Paving",
+        "Scene": "Library Garden | UBC Vancouver",
+        "RenderTime": "00:14.46",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:14.03",
+        "cycles.ViewLayer.render_time": "00:10.98",
+        "cycles.ViewLayer.synchronization_time": "00:03.04"
+      },
+      "after": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v004.blend",
+        "Date": "2026/12/12 20:24:51",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "Paving",
+        "Scene": "Library Garden | Walks and terraces",
+        "RenderTime": "00:13.05",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:12.65",
+        "cycles.ViewLayer.render_time": "00:10.29",
+        "cycles.ViewLayer.synchronization_time": "00:02.35"
+      },
+      "same_frame": true
+    },
+    "Rise": {
+      "before": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v003.blend",
+        "Date": "2026/12/12 20:22:49",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "Rise",
+        "Scene": "Library Garden | UBC Vancouver",
+        "RenderTime": "00:16.21",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:15.63",
+        "cycles.ViewLayer.render_time": "00:12.69",
+        "cycles.ViewLayer.synchronization_time": "00:02.94"
+      },
+      "after": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v004.blend",
+        "Date": "2026/12/12 20:25:25",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "Rise",
+        "Scene": "Library Garden | Walks and terraces",
+        "RenderTime": "00:14.32",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:13.89",
+        "cycles.ViewLayer.render_time": "00:11.28",
+        "cycles.ViewLayer.synchronization_time": "00:02.60"
+      },
+      "same_frame": true
+    },
+    "Water": {
+      "before": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v003.blend",
+        "Date": "2026/12/12 20:23:19",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "Water",
+        "Scene": "Library Garden | UBC Vancouver",
+        "RenderTime": "00:10.92",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:10.50",
+        "cycles.ViewLayer.render_time": "00:08.37",
+        "cycles.ViewLayer.synchronization_time": "00:02.13"
+      },
+      "after": {
+        "width": 2240,
+        "height": 1400,
+        "depth": 16,
+        "File": "Blender/UBC_Phase2_v004.blend",
+        "Date": "2026/12/12 20:25:54",
+        "Time": "00:00:00:01",
+        "Frame": "001",
+        "Camera": "Water",
+        "Scene": "Library Garden | Walks and terraces",
+        "RenderTime": "00:12.48",
+        "cycles.ViewLayer.samples": "64",
+        "cycles.ViewLayer.total_time": "00:11.86",
+        "cycles.ViewLayer.render_time": "00:08.32",
+        "cycles.ViewLayer.synchronization_time": "00:03.54"
+      },
+      "same_frame": true
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "asset": "https://polyhaven.com/a/concrete_wall_007",
+  "license": "CC0",
+  "authors": {
+    "Dario Barresi": "Processing",
+    "Rico Cilliers": "Tiling",
+    "Charlotte Baglioni": "Photography"
+  },
+  "dimensions_mm": [
+    2159.9998474121094,
+    2159.9998474121094
+  ],
+  "files": {
+    "Diffuse.jpg": {
+      "md5": "0805d124f36cc6c8408b66e4c49b8c50",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_007/concrete_wall_007_diff_2k.jpg"
+    },
+    "Rough.jpg": {
+      "md5": "6579780dfb9a3ddf22bc883fb1af4cf4",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_007/concrete_wall_007_rough_2k.jpg"
+    },
+    "nor_gl.jpg": {
+      "md5": "6f85128b9b5704228f865b090561163f",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_007/concrete_wall_007_nor_gl_2k.jpg"
+    }
+  }
+}

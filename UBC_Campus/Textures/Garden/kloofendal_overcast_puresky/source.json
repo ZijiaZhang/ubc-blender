@@ -1,0 +1,14 @@
+{
+  "asset": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+  "license": "CC0",
+  "authors": {
+    "Greg Zaal": "All"
+  },
+  "dimensions_mm": null,
+  "files": {
+    "kloofendal_overcast_puresky.hdr": {
+      "md5": "6678d8e9a87f9b8cdfc4fc4038591d59",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloofendal_overcast_puresky_4k.hdr"
+    }
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "Mall_South": {
+    "pavers": 49360,
+    "lights": 8,
+    "benches": 6,
+    "cairn_stones": 352,
+    "cairn_centre": [
+      -79.226318,
+      -161.479674
+    ],
+    "paving_area_m2": 1719.02,
+    "cameras": [
+      "SouthAllee",
+      "SouthCrossing"
+    ]
+  },
+  "Buchanan_West": {
+    "cameras": [
+      "BuchananWest",
+      "BuchananPool"
+    ],
+    "basin_m2": 128.93,
+    "span_m": 15.24,
+    "roof_m": 89.65,
+    "deck_m": 85.835,
+    "steps": 3,
+    "meshes": 8,
+    "colliders": 3
+  },
+  "Campus_Access": {
+    "count": 205,
+    "central": 39,
+    "types": {
+      "Collapsible": 22,
+      "Fixed": 59,
+      "Static": 99,
+      "Chain": 25
+    },
+    "sectors": 43,
+    "skips": {
+      "in north assembly": 5,
+      "building overlap": 3,
+      "parkade anchor interference": 1,
+      "missing in 2020": 6,
+      "tree clearance": 2,
+      "unsuitable surface": 1
+    },
+    "designs": 12,
+    "cameras": [
+      "HebbApproach"
+    ]
+  },
+  "Campus_Courts": {
+    "pads": 9,
+    "aprons": 3,
+    "hoops": 10,
+    "tennis_nets": 4,
+    "area_m2": 3968.68,
+    "mapping_difference_m2": 0.4868,
+    "ids": [
+      836,
+      837,
+      839,
+      848,
+      850,
+      961,
+      962,
+      963,
+      965,
+      966,
+      967,
+      968
+    ],
+    "central_id": 850,
+    "cameras": [
+      "SurveyCourt",
+      "TennisCourt"
+    ]
+  },
+  "Garden_Terrace": {
+    "panes": 63,
+    "brick_units": 10265,
+    "cleared_instances": 1277,
+    "levels": [
+      80.533,
+      84.535,
+      89.462
+    ],
+    "cameras": [
+      "GardenReturn",
+      "GardenVista",
+      "WindowWalk"
+    ],
+    "roof_rosettes": 3880,
+    "upper_lip_m": 88.303,
+    "upper_rails": 0
+  },
+  "Garden_Marsh": {
+    "sedges": 961,
+    "seed_stalks": 2883,
+    "pebbles": 7968,
+    "cleared": 128,
+    "meshes": 10,
+    "cameras": []
+  },
+  "Garden_Flagstone": {
+    "slabs": 86,
+    "risers": 27,
+    "courses": 3,
+    "ashlars": 22,
+    "boulders": 12,
+    "blades": 3458,
+    "meshes": 6,
+    "colliders": 2,
+    "cameras": []
+  },
+  "Athletic_Fields": {
+    "full_pitches": 7,
+    "junior_cross_pitches": 2,
+    "goals": 18,
+    "flags": 28,
+    "cameras": [
+      "WesbrookGoal",
+      "WesbrookLayout",
+      "ThunderbirdFields"
+    ],
+    "paint_height_tests": 1677,
+    "fields": [
+      {
+        "ubc_id": 3644,
+        "name": "Wesbrook Community",
+        "goals": 6,
+        "marks": 5514
+      },
+      {
+        "ubc_id": 4161,
+        "name": "Ken Woods",
+        "goals": 2,
+        "marks": 2150
+      },
+      {
+        "ubc_id": 4167,
+        "name": "South Turf",
+        "goals": 2,
+        "marks": 2158
+      },
+      {
+        "ubc_id": 4171,
+        "name": "Harry Warren",
+        "goals": 2,
+        "marks": 2194
+      },
+      {
+        "ubc_id": 3641,
+        "name": "NSDC west grass",
+        "goals": 2,
+        "marks": 2145
+      },
+      {
+        "ubc_id": 3642,
+        "name": "NSDC east grass",
+        "goals": 2,
+        "marks": 2174
+      },
+      {
+        "ubc_id": 3656,
+        "name": "MacInnes Family",
+        "goals": 2,
+        "marks": 2062
+      }
+    ]
+  },
+  "Campus_Produce": {
+    "crop_parcels": 33,
+    "community_parcels": 9,
+    "raised_beds": 296,
+    "rows": 449,
+    "row_metres": 29846.69,
+    "rosettes": 99354,
+    "models": 16,
+    "cameras": [
+      "FarmRows",
+      "AcadiaGarden"
+    ]
+  },
+  "Campus_Crossings": {
+    "crossings": 10,
+    "cameras": [
+      "CampusCrossing"
+    ],
+    "zebra": 7,
+    "lines": 3,
+    "strips": 67,
+    "area_m2": 90.895,
+    "triangle_probes": 539,
+    "max_error_m": 1.23e-05
+  },
+  "Koerner_Glass": {
+    "meshes": 4,
+    "uid": "VBL10154",
+    "front_bays": 16,
+    "peak_m": 118.244
+  },
+  "weather": {
+    "sky": "kloofendal_48d_partly_cloudy_puresky.hdr.001",
+    "rotation": 84.0,
+    "ev": 0.66,
+    "cloud_world": "Main Mall | Summer cloud \u00b7 v006",
+    "cloud_ev": 0.8199999928474426
+  }
+}

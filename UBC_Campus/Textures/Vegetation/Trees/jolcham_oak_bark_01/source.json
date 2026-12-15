@@ -1,0 +1,31 @@
+{
+  "source": "https://polyhaven.com/a/jolcham_oak_bark_01",
+  "license": "CC0",
+  "maps": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/jolcham_oak_bark_01/jolcham_oak_bark_01_diff_2k.jpg",
+      "size": 7512396,
+      "md5": "2836557140894ed530aed39818b79f57"
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/jolcham_oak_bark_01/jolcham_oak_bark_01_nor_gl_2k.jpg",
+      "md5": "c5daadd598c38113271ea14480b09cc9",
+      "size": 10334471
+    },
+    "Displacement": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/jolcham_oak_bark_01/jolcham_oak_bark_01_disp_2k.jpg",
+      "md5": "0c92bf4fb113f9f64a81ed4f47ad7ba9",
+      "size": 2652494
+    },
+    "Rough": {
+      "size": 3347715,
+      "md5": "32379d55c2811647bbd8cc0b3089af41",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/jolcham_oak_bark_01/jolcham_oak_bark_01_rough_2k.jpg"
+    },
+    "AO": {
+      "md5": "8e19fe46d0bcab9b2578c012808fc451",
+      "size": 6712248,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/jolcham_oak_bark_01/jolcham_oak_bark_01_ao_2k.jpg"
+    }
+  }
+}

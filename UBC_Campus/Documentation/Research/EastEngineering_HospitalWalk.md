@@ -1,0 +1,8 @@
+# UBC Hospital approach walks
+
+HospitalWalk adds street-level surfaces to PurdyMall (VBL10388) and DetwillerMall (VBL10334). Both stations start on pedestrian routes at terrain plus 1.64 m. Pending user testing.
+
+* PurdyReturn looks obliquely towards the red approach canopy. [Entrance photograph](https://purdypavilion.weebly.com/uploads/3/1/6/9/3169861/7831036_orig.jpg) shows a brown-black soffit, slim edge flashing, side returns, aluminium sign uprights, left arrow and slender ornamental tree behind the directory. The original red face, lamps and VCH wording remain. The return connects the 5733 approach to UBC pedestrian polygon 602. The panel joints and grate pitch are estimates.
+* DetwillerPath looks down the path between the timber railings. [UBC Developmental Cognitive Neuroscience photograph](https://www.devcogneuro.com/images/contact/directions_photo_2016_250_188.jpg) shows a second low timber and ivy along the concrete at the door. [West street view](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICOpNSPTA&heading=62&pitch=10) from June 2022 informs the red paver edge at the chess court and finishes at the western four-step return. [East approach](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICu7LqTvwE&heading=242&pitch=10) supports a rail through planting, with exact lengths uncertain.
+
+The local 602 polygon includes several paved spurs not individually visible on the 1 m surface model. They use the terrain and stop short of previous approach pieces. The support on the west steps belongs to DetwillerMall. New handrails, lighting covers, planting volumes and narrow edge bands are image-based estimates, without survey accuracy. No interiors are present.

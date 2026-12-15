@@ -1,0 +1,14 @@
+# Saltwater residences along Student Union Boulevard
+
+SaltwaterSouthMall v036 replaces q̓əlɬaləməcən leləm̓ (Orca House) and qʷta:yθən leləm̓ (Sturgeon House). The staggered window recesses have angled metal returns, a narrower vent sash, and wider fixed panes. The pavement elevations use thin running-bond joints over tinted scans. Timber soffits and glass storefronts are separate from the upper walls. The west canopy at Sturgeon stands on paired pale uprights above a slatted bench.
+
+| Site | UBC structure | Inventory and adopted peak in metres | Ground entrances in Garden metres |
+| --- | --- | --- | --- |
+| QLCN VBL10381, SEC_006_013 | VBST10464 | 118.344 and 116.370 | 355.347, −1.302 and 312.908, 14.351 |
+| QTYN VBL10378, SEC_006_014 | VBST10462 | 123.348 and 122.070 | 416.254, −0.232 plus 406.464, 14.108 and 429.748, 14.055 and 442.660, 14.161 |
+
+Current UBC footprints govern the upper corners. The older [UBC structure inventory](https://services2.arcgis.com/NlsizNmbMFiinWw4/ArcGIS/rest/services/Timeslider_UBC_Buildings_WFL1/FeatureServer/0) supplies peak elevations. The NRCan surface predates construction at these sites. [DP19001, sheets B1 and B2](https://planning.ubc.ca/sites/default/files/2019-12/DP19001%20Architectural%20Plans.pdf#page=19) supplies the structural bays, roof plant offsets and reveal studies. The original permit scheme shows more floors on B1 than built. The model uses the current UBC count of eight at Orca and ten at Sturgeon, including the ground level. The top of the occupied masonry and the plant sizes are estimates.
+
+The [structural engineer's completed photographs](https://www.bushbohlman.com/projects/ubc-pacific-residence/), [glazing contractor's close views](https://rutlandglass.com/projects/ubc-pacific-residences/) and [UBC Food Services](https://food.ubc.ca/places/tim-hortons-orca-house/) inform the pale and charcoal finishes, retail tenant and glazed entrances. [Orca](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICOh8vCKg&heading=193&pitch=15) and [Sturgeon](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICOx-jPIA&heading=118&pitch=20) were observed in June 2022 imagery. The [aerial](https://www.google.com/maps/@49.268085,-123.248603,175a,35y,39.47t/data=!3m1!1e3), [landscape photos](https://publicgrounds.ca/projects/ubc-salt-water) and [plaza section B](https://planning.ubc.ca/sites/default/files/2020-10/200930%20GAGE%20RE-ISSUED%20FOR%20DP%20REV01.pdf#page=10) inform the two Sturgeon canopies. Exact glazing colours, canopy print, individual folds, seats and soffit widths are approximations. No photograph or logo graphic was imported.
+
+Orca's south entrance centre moves 0.534 m west for jamb clearance at the recessed corner. Other points project to the corresponding storefront face. Navigation poses are SaltwaterOrca and SaltwaterSturgeon. User inspection is pending.

@@ -1,0 +1,5 @@
+# Acadia modular buildings
+
+The campus inventory gives VBL10372, VBL10373 and VBL10375 as three separate modular buildings. The 2019 [UBC permit DP19002](https://planning.ubc.ca/acadia-modular-child-care) includes the [architectural resubmission](https://planning.ubc.ca/sites/default/files/2019-12/DP19002%20Architectural%20Resub_0.pdf). Public exterior elevations A2.01 to A2.03 show two mirrored buildings and a third shorter arrangement, vertical panel joints, varied high and low lights, head flashings and thin glazed projections. The [ROC Modular photograph](https://rocmodular.com/wp-content/uploads/2023/09/Complete-1-scaled.jpg) suggests a charcoal exterior and narrow light edge. The resulting geometry uses measured campus outlines, 4.29 m parapet heights and separate site levels. The older surface model shows tree crowns and grass at some of the present footprints.
+
+These are exterior mass and finish studies from Salmo and Revelstoke. Exact glazing, canopy depths, small roof details and planting are interpreted. The scene contains no people or interiors. Photographs and permit drawings are visual references only. User testing pending.

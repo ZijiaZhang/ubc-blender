@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UBC Vancouver · 校园建筑四周核对</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#143d42;background:#f5f6f0;font:15px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}header{background:#10373e;color:#f6f8f1}header>div,main{max-width:1560px;width:94%;margin:auto}header>div,.row,nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header>div{min-height:64px;justify-content:space-between}header a{color:#d0f2db}header b{font-size:17px}a{color:#13695c;text-underline-offset:4px}a:hover{color:#b77b3f}code,small{font:12px/1.4 Consolas,monospace;letter-spacing:.04em}header small{color:#a3d5d2;margin-left:8px}
+main{padding:18px 0}.row{justify-content:space-between}input,select,button{font:inherit;color:inherit;border:1px solid #c6d6d1;background:white;border-radius:6px;padding:7px 11px;min-width:0;max-width:100%}button,select{cursor:pointer}button:hover,button:focus{border-color:#238473}button[aria-pressed=true]{background:#116557;color:white}button:disabled{opacity:.5;cursor:default}
+#count{font-size:14px;color:#506565}.grid{display:grid;grid-template-columns:minmax(310px,32%) minmax(0,1fr);gap:26px;margin-top:16px}
+#map{width:100%;aspect-ratio:1/1.03;display:block;border:1px solid #cbd7cd;border-radius:9px;touch-action:none;cursor:crosshair;background:#eaf0e9}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(20px,2vw,32px);line-height:1.2;letter-spacing:-.025em}h2{font-size:17px}h3{font-size:14px}
+#pane{padding:4px 0}.line{padding:10px 0;border-bottom:1px solid #d3dbd4;margin-bottom:12px}.hint,.mute,footer{font-size:13px;color:#536e6a}.hint{margin:8px 0}.tip{display:inline-block;font-size:12px;border-radius:4px;padding:4px 7px;background:#e0ebe3;color:#245747}.ok{background:#cee9de;color:#0a6255}.warn{background:#f5e5cf;color:#81491f}.small{font-size:13px}#shots{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;margin-top:12px}
+article{border-bottom:1px solid #cbd8ce;padding-bottom:9px}article img{width:100%;aspect-ratio:16/9;display:block;border-radius:6px;margin-bottom:6px;background:#e3ede4}article .row{gap:5px}.muted{color:#677b7b;font-size:13px}#records{margin-top:20px}.note{padding:12px 0;border-top:1px solid #cbd8ce}.note p{font-size:14px;margin:5px 0}.legend{width:9px;height:9px;display:inline-block;border-radius:50%;margin-right:4px}.tabs{justify-content:space-between;margin-bottom:10px}#finder{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:12px}#pick{grid-column:1/-1;width:100%}#q{width:100%}#filters{display:flex;gap:6px;flex-wrap:wrap}
+#queue{margin-top:13px;max-height:300px;overflow:auto}#queue button{display:block;width:100%;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:0;padding:8px;border:0;background:transparent;border-bottom:1px solid #d9e1dc;font-size:14px}#queue button[aria-pressed=true]{background:#d8eae1;color:#13554a;font-weight:600}
+footer{margin-top:20px;border-top:1px solid #cdd9d3;padding:12px 0}
+@media(max-width:920px){.grid{grid-template-columns:1fr;gap:14px}#map{aspect-ratio:1.7}#queue{display:none}header>div{padding:10px 0}#shots{gap:14px 10px}input,select,button{padding:7px 9px;font-size:14px}header small{display:none}}@media(max-width:570px){#shots{grid-template-columns:1fr}}
+</style>
+<header><div><b>校园建筑四周核对 <small>UBC VANCOUVER　/　V011</small></b><nav><a href="Routes.html">三段外景渲染 ↗</a>　<a href="Exterior_Pending.csv">待建清单</a>　<a href="Facade_Review.csv">楼侧清单</a>　<a href="Campus_Observations.csv">街景记录</a></nav></div></header>
+<main>
+<div class="row"><nav><button id="build">按建筑</button><button id="observed">按实景点</button></nav><p id="count"></p></div>
+<div class="grid"><aside>
+<div class="row tabs"><b id="district">Point Grey</b><nav><button id="local">当前楼</button><button id="all">全校</button><button id="plus">＋</button><button id="minus">−</button></nav></div>
+<canvas id="map" aria-label="按实际地理坐标绘制的校园图，点击建筑或实景点切换"></canvas>
+<p class="hint"><i class="legend" style="background:#e77b37"></i>实地影像位置　<i class="legend" style="background:#137e75"></i>选中楼　<i class="legend" style="background:#365b9a"></i>候选视线　·　图上方为地理北</p>
+<div id="filters"><select id="zone" aria-label="区域"><option value="">全校区域</option></select><select id="status" aria-label="建模进度"><option value="">全部建模进度</option><option value="mass">仅有体量</option><option value="bays">远景窗带</option><option value="partial">局部已细化</option></select><select id="check" aria-label="实景状态"><option value="">全部核查状态</option><option value="ready">待建且有匹配实景</option><option value="notes">有实景记录</option><option value="todo">待核查</option><option value="gap">有机位缺口</option></select></div>
+<div id="finder"><input type="search" id="q" aria-label="筛选" placeholder="楼名、代码或编号"><button id="clear">重置</button><select id="pick" aria-label="选择建筑或街景点"></select></div>
+<div id="queue"></div></aside>
+<section id="pane"><div class="row"><code id="index"></code><nav><button id="prev" aria-label="上一个">←</button><button id="next" aria-label="下一个">→</button></nav></div>
+<h1 id="title"></h1><div id="scope" class="line"></div>
+<div id="mode" class="row"><nav><button id="orbit">楼侧体量</button><button id="street">地面视角</button></nav><span id="caption" class="muted"></span></div>
+<div id="shots"></div><div id="records"></div></section></div>
+<footer>校园坐标采用 EPSG 32610。四侧沿校园轴线划分，校园北比投影北向西偏 28°。楼侧体量使用 Godot 全校简模，采用正交斜视，青色为目标楼。地面视角隐藏树木，近墙或坡地可能遮挡。以上仅供定位。中央区新建细节请看<a href="Routes.html">外景渲染对照</a>。街景只提供外部链接，Google 可能吸附到另一拍摄点或年份。原始全景 ID 见街景记录。</footer>
+</main>
+<script>
+const [B,O,S]=/*DATA*/, $=s=>document.getElementById(s),cid=x=>x.id||x.uid,labels={mass:'仅有体量',bays:'远景窗带',partial:'局部已细化'},dname={N:'北',S:'南',W:'西',E:'东'},ref=id=>O.find(o=>o.id===id),byid=id=>B.find(b=>b.uid===id);
+const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'),link=(s,t)=>'<a href="'+esc(s)+'" target="_blank" rel="noopener noreferrer">'+esc(t)+'</a>';
+let obs=false,current,entries=[],orbit=true,cx=395,cy=-825,span=5000,scale=1,moved=false,start=null,w,h;
+for(let z of Object.keys(S.districts).sort())$('zone').add(new Option(z,z));
+$('count').textContent=S.buildings+' 栋　·　'+S.directions.toLocaleString()+' 个楼侧　·　'+S.observations+' 个外景全景　·　'+S.matched_sides+' 个楼侧与图上视线相符';
+const cv=$('map'),ctx=cv.getContext('2d');
+function xy(x,y){return [w/2+(x-cx)*scale,h/2-(y-cy)*scale]}
+function draw(){
+ let r=cv.getBoundingClientRect(),pr=window.devicePixelRatio||1;w=r.width;h=r.height;cv.width=w*pr;cv.height=h*pr;ctx.scale(pr,pr);scale=Math.min(w,h)/span;
+ const path=(a,fill,stroke,l=1)=>{ctx.beginPath();for(let p of a)ctx.lineTo(...xy(...p));if(fill){ctx.fillStyle=fill;ctx.fill('evenodd')}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=l;ctx.stroke()}};
+ const dot=(x,y,r,c)=>{ctx.beginPath();ctx.arc(...xy(x,y),r,0,Math.PI*2);ctx.fillStyle=c;ctx.fill()};
+ for(let b of B)for(let a of b.shape)path(a,current?.uid===b.uid?'#137e75':b.notes.length?'#89b2a9':'#c8d4cc','#9fb8b0',.52);
+ if(current&&!obs)for(let f of current.faces)if(f.xy){path([f.xy,f.aim],null,'#365b9a',1.6);dot(...f.xy,3.2,'#365b9a');let [x,y]=xy(...f.xy);ctx.fillStyle='#254377';ctx.font='bold 12px Segoe UI';ctx.fillText(f.d,x+5,y-5)}
+ for(let p of O){let x=p.blender_x,y=p.blender_y,a=(p.garden_heading_deg-28)*Math.PI/180;
+ let active=obs?current===p:current?.notes.includes(p.id);
+ if(active||span<410)path([[x,y],[x+Math.sin(a)*32,y+Math.cos(a)*32]],null,active?'#9b3906':'#db813e',active?3:1.4);
+ dot(x,y,active?5:span>1200?1.7:3.2,active?'#b74d0e':'#ed8b44')}
+ ctx.font='bold 12px Segoe UI';ctx.fillStyle='#234747';ctx.fillText('↑ N',14,24);
+ let len=[5,10,25,50,100,200,500,1000].filter(n=>n*scale<w*.23).pop()||5;ctx.fillRect(14,h-13,len*scale,2);ctx.fillText(len+' m',14,h-18)
+}
+function center(){if(!current)return;[cx,cy]=obs?[current.blender_x,current.blender_y]:current.xy;span=obs?210:Math.max(214,...current.shape.flat().map(([x,y])=>2.8*Math.hypot(x-cx,y-cy)));draw()}
+function want(x){return (obs?[x.id,x.note,x.uid,byid(x.uid)?.name]:[x.code,x.name,x.uid]).join(' ').toLowerCase().includes($('q').value.toLowerCase().trim())&&(obs||((!$('zone').value||x.area===$('zone').value)&&(!$('status').value||x.model===$('status').value)&&({ready:x.model==="mass"&&x.faces.some(f=>f.obs.length),notes:x.notes.length,todo:!x.notes.length,gap:x.faces.some(f=>!f.xy),'':true}[$('check').value])))}
+function refresh(id,loc=true){
+ entries=(obs?O:B).filter(want);$('filters').style.display=obs?'none':'flex';
+ $('build').setAttribute('aria-pressed',!obs);$('observed').setAttribute('aria-pressed',obs);
+ $('q').placeholder=obs?'编号、地点或记录内容':'楼名、代码或编号';
+ $('pick').replaceChildren();$('queue').replaceChildren();
+ entries.forEach((x,i)=>{let title=obs?x.id+' · '+x.note.slice(0,30):x.code+' · '+x.name;
+ $('pick').add(new Option(title,i));let b=document.createElement('button');b.textContent=title;b.onclick=()=>choose(i);$('queue').append(b)});
+ choose(Math.max(0,entries.findIndex(x=>cid(x)===id)),loc)
+}
+function record(p){
+ let b=byid(p.uid),hit=byid(p.central_ray_uid);
+ return '<div class="note"><div class="row"><b>'+esc(p.id)+'　'+esc(p.date)+'</b><span class="tip '+(p.side?'ok':'warn')+'">'+(p.side?'实景与轮廓相符 · '+b.code+' '+dname[p.side]+'侧':b?'仅目视识别 · '+b.code:'仅核对周边环境')+'</span></div><p>'+esc(p.note)+'</p><div class="muted">'+esc(p.credit)+' · '+p.latitude+'°, '+p.longitude+'°　朝向 '+p.heading+'°</div>'+
+ (b&&!p.side?'<p class="small">全景中心线未命中该楼。'+(hit?'首个相交轮廓为 '+hit.code+'。':'')+'未计入楼侧匹配。</p>':'')+
+ '<p>'+link(p.url,'去 Google 街景 ↗')+(obs&&b?'　<a href="#'+b.uid+'">查看 '+esc(b.name)+'</a>':'')+(p.id.match(/^[BHL]0[123]$/)?'　<a href="Routes.html#'+p.id+'">模型机位对照</a>':'')+'</p></div>'
+}
+function choose(i,loc=true){
+ current=entries.length?entries[(i+entries.length)%entries.length]:null;let k=entries.indexOf(current);
+ $('pick').selectedIndex=k;[...$('queue').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===k));
+ $('prev').disabled=$('next').disabled=!current;$('mode').style.display=!obs&&current?'flex':'none';
+ $('index').textContent=(k+1)+' / '+entries.length+'　'+(current?cid(current):'');
+ $('title').textContent=current?(obs?(byid(current.uid)?.name||'街道与绿化'):current.name):'没有匹配项';
+ $('scope').innerHTML='';$('shots').replaceChildren();$('records').replaceChildren();$('district').textContent=obs?'实景位置':current?.area||'Point Grey';
+ if(!current){draw();return}
+ if(obs){$('records').innerHTML=record(current)+'<p class="hint">橙色点为街景实际落点，线段表示朝向。橙色不代表建筑已建成。</p>'}
+ else{
+  let b=current;
+  $('scope').innerHTML='<span class="tip">'+labels[b.model]+'</span>　'+esc(b.scope)+'　<small>'+b.code+'</small><p class="hint">四张图仅显示全校简模。该楼有 '+b.notes.length+' 条定向实景记录，'+b.faces.filter(f=>f.obs.length).length+' 个方向通过轮廓比对，完整外立面尚未验收。</p>';
+  $('orbit').setAttribute('aria-pressed',orbit);$('street').setAttribute('aria-pressed',!orbit);
+  $('caption').textContent=orbit?'Godot · 体量核对，邻楼半透明':'Godot · 简模视线检查，未放置树木';
+  for(let f of b.faces){
+   let use=orbit||!f.xy,path='Previews/v011/'+(use?'Orbit/':'Perimeter/')+f.key+'.jpg',el=document.createElement('article');
+   el.innerHTML='<a href="'+path+'" target="_blank"><img src="'+path+'" alt="'+b.code+' '+dname[f.d]+'侧体量"></a><div class="row"><h3>'+dname[f.d]+'侧</h3><span class="tip '+(f.obs.length?'ok':'warn')+'">'+(f.obs.length?'实景匹配 '+f.obs.join(' '):'待现场比对')+'</span></div><div class="small">'+(f.url?link(f.url,'查候选街景 ↗')+'　'+f.station+' · 共用 '+f.shared+' 个方向':f.xy?'仅有模型机位 · 偏离公共步道':'无合适地面机位 · 仅显示体量')+'</div>';
+   $('shots').append(el)
+  }
+  $('records').innerHTML='<h2>实景核对笔记</h2>'+(b.notes.map(id=>record(ref(id))).join('')||'<p class="hint">还没有可明确归到本楼的外景。候选位置只依据路网和轮廓生成。</p>')
+ }
+ if(loc)center();else draw()
+}
+function jump(id,loc=true){obs=!!ref(id);for(let k of ['zone','status','q','check'])$(k).value='';refresh(id,loc)}
+for(let id of ['q','zone','status','check'])$(id).oninput=()=>refresh(current&&cid(current));
+$('clear').onclick=()=>jump(obs?O[0].id:'VBL10359');$('observed').onclick=()=>jump('H01');$('build').onclick=()=>jump(current?.uid||'VBL10359');
+$('orbit').onclick=()=>{orbit=true;choose(entries.indexOf(current),false)};$('street').onclick=()=>{orbit=false;choose(entries.indexOf(current),false)};
+$('pick').onchange=e=>choose(+e.target.value);$('next').onclick=()=>choose(entries.indexOf(current)+1);$('prev').onclick=()=>choose(entries.indexOf(current)-1);
+$('local').onclick=center;$('all').onclick=()=>{cx=445;cy=-760;span=5360;draw()};
+function zoom(n){span=Math.max(55,Math.min(6200,span*n));draw()}
+$('plus').onclick=()=>zoom(.62);$('minus').onclick=()=>zoom(1.65);
+cv.onwheel=e=>{e.preventDefault();zoom(e.deltaY<0?.78:1.28)};
+cv.onpointerdown=e=>{start=[e.clientX,e.clientY,cx,cy];moved=false;cv.setPointerCapture(e.pointerId)};
+cv.onpointermove=e=>{if(!start)return;let dx=e.clientX-start[0],dy=e.clientY-start[1];if(Math.hypot(dx,dy)>4)moved=true;if(moved){cx=start[2]-dx/scale;cy=start[3]+dy/scale;draw()}};
+cv.onpointercancel=()=>start=null;cv.onpointerup=e=>{start=null;if(moved)return;let x=cx+(e.offsetX-w/2)/scale,y=cy-(e.offsetY-h/2)/scale;
+ let best=14/scale,id=null;
+ for(let p of O){let d=Math.hypot(p.blender_x-x,p.blender_y-y);if(d<best){best=d;id=p.id}}
+ if(!id||!obs)for(let b of B){let d=Math.hypot(b.xy[0]-x,b.xy[1]-y);if(d<best||(!id&&d<25)){best=d;id=b.uid}}
+ if(id)jump(id,span>900)};
+window.onhashchange=()=>jump(location.hash.slice(1));window.onresize=draw;
+document.onkeydown=e=>{if(!['INPUT','SELECT'].includes(e.target.tagName)){if(e.key==='ArrowRight')$('next').click();if(e.key==='ArrowLeft')$('prev').click()}};
+jump(location.hash.slice(1)||'VBL10359');
+</script></html>

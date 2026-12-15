@@ -1,0 +1,28 @@
+# Chemistry D · Main Mall entrance · v070
+
+ChemDoorDetail refines the original west entrance at 2036 Main Mall. The parent is ChemMall in v012. [UBC Facilities](https://facilities.ubc.ca/resources/chemistry-building-d-block-centre-wing/) identifies the centre wing. The [UBC Vancouver entrance layer](../../References/Buildings/ubcv_building_entraces.geojson) places VBL10328 main entrance record 523 at Garden x −41.82548, y −161.47881 m, corresponding to 49.26589287, −123.25311455. The original centreline at −161.479 m differs by less than a millimetre. The layered stone face projects toward Main Mall from this plan position. The original [v012 construction](../../Scripts/Mall_Chem.py) establishes the inner portal plane at x −42.549 m and the fifth tread at 90.99860 m. The D wing retains its [existing footprint](ScienceStudies_ChemistryLane.md).
+
+## Photographic interpretation
+
+The [UBC Land and Food Systems close-up](https://indigenous.landfood.ubc.ca/img_7924/) and [full-size photograph](https://indigenous.landfood.ubc.ca/files/2013/10/IMG_7924-scaled.jpg) resolve details that disappear from the opposite walk. Five carved blocks form the inner segmental arch. Three matching flowers interrupt the vertical band on either jamb. Each flower has four lobes. Raised rolls and a hollow channel meet the short horizontal returns at the springing. A tapered stone shield beneath the projecting bay carries an open book over a fan of rays, with a folded band on either side. The model uses simplified relief for the carving. Fine inscriptions cannot be established from the photograph.
+
+The [UBC Science west elevation](https://science.ubc.ca/sites/default/files/news/images/UBC_Chemistry_Building_01.jpg) and [Main Mall location library](https://planning.ubc.ca/about-us/film-outdoor-events-outdoor-signage/location-library/main-mall) establish the relationship to the stone wings and the landscape. The central pier separates two individual timber leaves within one mapped entrance. Each leaf has a tall row of dark lights between smaller rows. Each row contains three lights with a wider apparent centre opening in the reference. The new glazing beads follow the equal spacing of the earlier timber members, an approximation. The original address lettering, bronze push plates, pulls and lanterns stay in place. The small accessibility plaque, right arrow, scrolls and bronze fittings are based on visible forms. Tiny words on the lower plaque remain omitted.
+
+## Google Street View controls
+
+| Panorama and date | Where to look | Relevant detail |
+|---|---|---|
+| [Jessica Ruth, August 2016](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2658208%2C-123.2534326&heading=61.8&pitch=6&fov=70) · CIHM0ogKEICAgIC44ZPDoAE | Heading 61.8°, pitch +6°, 70° field. [Closer crop](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2658208%2C-123.2534326&heading=59.3&pitch=4.6&fov=15) at 59.3°, +4.6°, 15°. | Light jambs, paired black standards, offset side plaque, dark kick plates, timber glazing divisions and the two address plates. |
+| [UBC Studios, July 2019, north](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2659779%2C-123.2535889&heading=98&pitch=6&fov=66) · CIHM0ogKEICAgIDa3YaC1gE | 98°, +6°, 66° | The lower bay projects above the door. A large shrub hides the left side. Five cycle hoops are visible to the right of the approach. |
+| [UBC Studios, July 2019, south](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2655842%2C-123.2532633&heading=17&pitch=2&fov=65) · CIHM0ogKEICAgIDavcuazAE | 17°, +2°, 65° | Left lamp, stepped side stonework, rolled hood and deep arch shadow. The right side is screened by planting. |
+| [UBC Studios, June 2022](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.265774%2C-123.253454&heading=54&pitch=7&fov=19) · CIHM0ogKEICAgICOh4-DmwE | 54°, +7°, 19° | Calibration team observed dark reddish timber leaves, light central pier and shadows beneath the projecting bay. |
+
+The 2016 station projects to (−66.00, −157.61). Its geodesic bearing to entrance 523 is 70.9° over 24.50 m, while the photographic door centre is near 58°. This approximately 13° difference can include both panorama geotag and heading error. The July 2019 north and south pins are about 35.8 and 36.0 m from the GIS point, at geodesic bearings 105.3° and 17.5°. No station moves the surveyed door or walls. No imagery is embedded.
+
+## Assembly
+
+The sole visual superseded by ChemDoorDetail is **CHEM | Oriel and voussoirs**. The new private mesh retains the upper oriel and window heads and replaces the lower arch rings. To follow the adjoining ChemGable wall correction, ChemDoorDetail scales the retained portion above 95.46 m once, mapping the former 113.7678 m roof reference to the DSM-based 107.65 m reference. The corrected height in the Garden frame is `95.46 + (z − 95.46) × (107.65 − 95.46) / (113.7678 − 95.46)` for vertices above that pivot. The other vertices and all horizontal coordinates stay fixed. ChemGable excludes both this source and its private replacement **CHDR | Oriel and retained window heads**.
+
+The new portal carving, doors and lamp details use their own dimensions at the original landing and receive no upper-wall scaling. ChemDoorDetail leaves the existing walking surfaces, collision and mapped entrance in place. ChemThreshold uses the raised landing as its eye-height reference. ChemPortico is south of the approach centreline.
+
+Carving depth, stone colouring, channel curvature, reflected light, scroll curvature, small hardware and exact relief positions remain estimates. The portal is an exterior closure. User testing is pending.

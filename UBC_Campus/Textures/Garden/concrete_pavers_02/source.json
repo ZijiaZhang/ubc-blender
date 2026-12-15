@@ -1,0 +1,25 @@
+{
+  "asset": "https://polyhaven.com/a/concrete_pavers_02",
+  "license": "CC0",
+  "authors": {
+    "Amal Kumar": "All"
+  },
+  "dimensions_mm": [
+    2000,
+    2000
+  ],
+  "files": {
+    "Diffuse.jpg": {
+      "md5": "6d09ccc09effb4ca561bb37324c49b15",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavers_02/concrete_pavers_02_diff_2k.jpg"
+    },
+    "Rough.jpg": {
+      "md5": "b6e06cf8e86192d189c2b320b234640e",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavers_02/concrete_pavers_02_rough_2k.jpg"
+    },
+    "nor_gl.jpg": {
+      "md5": "a6f2eb3ed2b606481a643e2c8f3bfb0c",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavers_02/concrete_pavers_02_nor_gl_2k.jpg"
+    }
+  }
+}

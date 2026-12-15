@@ -1,0 +1,9 @@
+# Beaty green roof · v056
+
+BeatyGardenMall develops the public centre of VBL10086 facing AERL. BeatyRoof looks over the less frequently mown patch. BeatyCourt looks along the cedar seats toward the glass museum. Building fronts, the visitor plaza, surveyed trees and terrain remain in place.
+
+The UBC [Greenroof & Courtyard](https://biodiversity.ubc.ca/about-us/greenroof-courtyard) species notes and [courtyard diagram](https://biodiversity.ubc.ca/sites/default/files/inline-images/courtyard_map.jpg) show the open meadow, tall western patch, south coastal planting, interior forest planting and winding east path. [Patkau Architects](https://www.patkau.ca/projects/ubc-aquatic-ecosystems-research-laboratory) [north walkway photograph](https://static.wixstatic.com/media/21359c_aad44d07fc094b369e928cc094340f78~mv2.png/v1/fill/w_1450%2Ch_816%2Cq_90%2Cenc_avif%2Cquality_auto/21359c_aad44d07fc094b369e928cc094340f78~mv2.png) shows slats running along the seats and feather reed grass behind them. The [oblique from the south](https://www.google.com/maps/@49.262618,-123.250381,107a,35y,39.47t/data=!3m1!1e3) informed the picnic tables and meadow proportions. [UBC Studios, July 2022](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICusaimHg&heading=55&pitch=6&fov=75) shows the glazed museum edge.
+
+UBC Vancouver landscape polygons 2184, 2200, 11953 and the southern part of 3318 constrain the planting. Route 6420 sets the three main walk axes. The existing campus terrain supports visitors. The mapped runoff feature VWF10064 is in a separate landscape collection. Existing tree records supply the upper canopy. Mown and tall areas, small flowers, branch forms, temporary rope, seating lengths, paving joints and table positions are estimated from public information. Each plant strip is new geometry with original vertex colours.
+
+Production source only. Testing is pending with the user.

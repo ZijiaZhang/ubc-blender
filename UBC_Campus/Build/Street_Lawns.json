@@ -1,0 +1,42 @@
+{
+ "004_012": {
+  "samples": 8058,
+  "new_vertices": 58638,
+  "source_faces": 12602,
+  "faces": 129878,
+  "area_m2": 9243.20911,
+  "min_mm": -37.0,
+  "max_mm": 41.0,
+  "rms_mm": 16.05
+ },
+ "004_013": {
+  "samples": 15236,
+  "new_vertices": 124360,
+  "source_faces": 25421,
+  "faces": 274141,
+  "area_m2": 13600.00754,
+  "min_mm": -37.0,
+  "max_mm": 41.0,
+  "rms_mm": 13.95
+ },
+ "005_012": {
+  "samples": 9807,
+  "new_vertices": 69765,
+  "source_faces": 15457,
+  "faces": 154987,
+  "area_m2": 12640.59508,
+  "min_mm": -37.0,
+  "max_mm": 41.0,
+  "rms_mm": 16.98
+ },
+ "005_013": {
+  "samples": 20122,
+  "new_vertices": 92417,
+  "source_faces": 34435,
+  "faces": 219269,
+  "area_m2": 15209.75892,
+  "min_mm": -37.0,
+  "max_mm": 41.0,
+  "rms_mm": 13.94
+ }
+}

@@ -1,0 +1,5 @@
+# Coast courtyard
+
+[UBC Facilities](https://facilities.ubc.ca/resources/coast-apartment-east/) and [Bastion](https://bastion.ca/residential-leasing/coast/) locate the buildings. [Coast building profile](https://www.rew.ca/buildings/8109/coast-1-vancouver-bc) describes terraced architecture, landscaped courts and water features.
+
+The model follows the lawn apertures 3156 and 3167 in UBCV hardscape 721 and the planted frontage facing Iona. The [courtyard photograph](https://bastion.ca/wp-content/uploads/2017/12/Coast-03-1200x750.jpg) shows water, stepping stones and lawns. An [overhead reference](https://www.google.com/maps/@49.270807,-123.252812,42m/data=!3m1!1e3) locates a narrow 1.52 × 4.9 m basin between the apartments. Its inferred Garden centre is (235.724, 314.51), with about 0.7 m uncertainty. No municipal water-feature record fixes the exact placement. The rim, step count, seats, planting and stone bands are estimates. Entrance stairs belong to NorthArts_Coast. Pending user testing.

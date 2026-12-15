@@ -1,0 +1,9 @@
+# Smart Hydrogen Energy District street pavilion
+
+HydrogenPlaza v036 adds the Thunderbird Boulevard canopy and adjoining small structures as an exterior module. HubCanopy looks up from the sheltered walk. HubWest faces the overhang from the skateboard park side. DPA21002 is a permit reference used for the procedural collection. It does not create another UBC building record or replace Thunderbird Parkade again.
+
+[UBC Campus Planning](https://planning.ubc.ca/hydrogen-fuelling-station) publishes the [DIALOG development application](https://planning.ubc.ca/sites/default/files/2021-02/210201_ApplicationBooklet_DP21002_.pdf). Sheets PH1-A1.02 through A1.04 show a 34 m frontage, a ridge dividing two glazed triangles, white branching steel supports and an exposed timber grid. The [UBC June 2024 opening photograph](https://news.ubc.ca/wp-content/uploads/2024/06/ubc_20240611_pj_6573.jpg) shows the timber, white frame, colour blocks, concrete walk and bicycle markings. A [BC Hydro aerial photograph](https://www.bchydro.com/content/dam/BCHydro/email/images/newsletter/current/2024-11-ubc.jpg) gives the relationship to the parkade solar structures and the older service building.
+
+UBC GIS stores two detached footprints west of the main PART polygon. Their combined area is about 66 m². The model builds directly on those two outlines. The triangular canopy is registered to the street edge and curved driveway in polygon 769 using permit dimensions, with pavements informed by polygon 682. Route 832, the skewed Thunderbird edge and beds 3376, 3377 and 3458 guide the pedestrian route and planting. The TIN changes from 96.0 to 96.7 m across the site.
+
+The precise frame offsets, glass joints, timber spacing, curb positions and planted swales are approximate. The coloured wraps use simplified painted rings. The pavilion is static scenery. Equipment is represented by closed exterior forms only. Pending user testing.

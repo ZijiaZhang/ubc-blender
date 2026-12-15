@@ -1,0 +1,9 @@
+# Sitka at Agronomy Road and Wesbrook Mall
+
+SitkaMall v034 replaces SITK VBL10112 and its campus envelope. SitkaWest frames the stone corner marker and balcony stacks. SitkaNorth faces the glazed vestibule.
+
+[UBC Facilities](https://facilities.ubc.ca/resources/sitka/) identifies the address as 5868 Agronomy Road. The UBC outline includes multiple setbacks. Entrance 420 and route 4087 establish the axis of the north lobby, and landscape polygon 475 defines the garden. The [Hapa Collaborative East Campus Lot 1 drawings](https://planning.ubc.ca/sites/default/files/2019-12/LandscapePlans_EastCampusLot1.pdf) guide the corner site marker, entry crossing, planted edges, water feature and courtyard. Their pre-construction plan differs from the GIS footprint, so precise placement follows the latter.
+
+The [REW listing](https://www.rew.ca/buildings/8753/sitka-1-vancouver-bc), [corner view](https://photos.zillowstatic.com/fp/310d779f60c731515f6d2d5451987ba2-cc_ft_1536.jpg) and [Agronomy Road view](https://photos.zillowstatic.com/fp/4cb30f66aad7d0662dc489cd9cc2dee8-cc_ft_960.jpg) show dark stone courses for the lower three levels, alternating light and dark facade systems, slim metal and glass balcony guards, white edge beams, timber undersides and rooftop fins. The name wall and emblem are modelled in relief with clipped hedging and straw-coloured grasses.
+
+NRCan DSM suggests 136.24 m for the residential roof and 142.2 m over equipment. Local grade near the entry is 95.77 m. The model uses fourteen visible residential bands with a separate mechanical level to reconcile that profile with fifteen floors in the GIS inventory. The level count, exact balcony projections, less visible east and south glazing, lobby, blinds and water feature are estimates. Interiors, neighbouring private landscaping and the underground garage are outside this module. Pending user testing.

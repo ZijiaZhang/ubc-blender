@@ -1,0 +1,9 @@
+# Rix and McGavin street returns
+
+[CampusCourt](../../Scripts/EastEngineering_CampusCourt.py) adds to [McGavinMall](EastEngineering_McGavin.md). Both original envelopes, the stair and door markers and all plant positions remain.
+
+- [Agronomy Road panorama, UBC Studios, July 2022](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2616829%2C-123.2460693&heading=329&pitch=2&fov=74) shows a single framed door at the left of a larger glazed return, narrow left sidelight, broader panes to the right, upper transom and red glass canopy. Added those panels around the v025 door at point 949. Seven canopy channels and two inclined rods span the dark paver mat. Ten silver loops continue east beneath the next bay.
+- [North side](https://www.google.com/maps/@?api=1&map_action=pano&pano=3FOiaYl00qjOSizoERH9aA&heading=68&pitch=16) and [shared drive](https://www.google.com/maps/@?api=1&map_action=pano&pano=QaJsFtvOfJ_ewYSmpQTyWw&heading=349&pitch=4) show steel canopy supports with circular openings and a three-strip concrete drive with parallel stalls on the McGavin side. The new red steel webs have five graduated holes per bracket along the original diagonal axes. The lane uses the setback transitions of [hardscape](../../References/GIS/ubcv_landscape_hard.geojson) driveway 121. Pedestrian objects 547 and 557 guide the approach to McGavin service entry 145 and the jogs along Rix.
+- The [east corner](https://www.google.com/maps/@?api=1&map_action=pano&pano=l3FeLudJAR4rmd4VZvjRoQ&heading=242&pitch=13) and [McGavin west opening](https://www.google.com/maps/@?api=1&map_action=pano&pano=a0u7E5hZ4_Y7Eyr3pdHoOQ&heading=62&pitch=13) inform the red column shoes and silver coping returns. Rain channels, perforation dimensions, pavement joints, lights, bicycle spacing and connection plates are visual estimates.
+
+RixReturn and McGavinCourt are pedestrian exterior stations. Pending user testing.

@@ -1,0 +1,98 @@
+[
+  {
+    "path": "GIS/ubcv_legal_boundary.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/planning/geojson/ubcv_legal_boundary.geojson",
+    "size": 13423,
+    "sha256": "5b61a862fdfb188440f9484fda6c407801efdd7f958951ac3f64c52bf2fc5ced"
+  },
+  {
+    "path": "GIS/ubcv_neighbourhoods.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/planning/geojson/ubcv_neighbourhoods.geojson",
+    "size": 14681,
+    "sha256": "1ec510c4d832a6e0795e29f1a5fde961fdf08240eb139a86114c064375253010"
+  },
+  {
+    "path": "GIS/ubcv_landuse.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/planning/geojson/ubcv_landuse.geojson",
+    "size": 36376,
+    "sha256": "624a9ac6d05d6aa00722489596e61fdd159e24a1d8c8951050a22f4013812b20"
+  },
+  {
+    "path": "GIS/ubcv_campus_trees.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/landscape/geojson/ubcv_campus_trees.geojson",
+    "size": 6181085,
+    "sha256": "c12c5b3dfdf57bc8c4013310cd78974baf1a6a514d6d2b8ad9d1411c9e4a25c0"
+  },
+  {
+    "path": "GIS/ubcv_landscape_hard.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/landscape/geojson/ubcv_landscape_hard.geojson",
+    "size": 3652653,
+    "sha256": "4f9312601e20cfbf5cbf802010aebb01ab0b357ac4157e58bd705dac026fa22e"
+  },
+  {
+    "path": "GIS/ubcv_landscape_soft.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/landscape/geojson/ubcv_landscape_soft.geojson",
+    "size": 7184842,
+    "sha256": "7f3636554460a23801b7b5b09b2b5d50f66b68566f59a782b747bd894640c764"
+  },
+  {
+    "path": "GIS/ubcv_municipal_waterfeatures.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/landscape/geojson/ubcv_municipal_waterfeatures.geojson",
+    "size": 762558,
+    "sha256": "159558bce8d1c4cf5533ebdaed88dc53c83be24f2adb55b3fb361d135a531275"
+  },
+  {
+    "path": "GIS/ubcv_psrp.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/context/geojson/ubcv_psrp.geojson",
+    "size": 52549,
+    "sha256": "d106d6dfe5f4a6344a23e8109275428dee7cdbcf82884d84b3d8f5e90273e574"
+  },
+  {
+    "path": "GIS/ubcv_psrp_trail.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/context/geojson/ubcv_psrp_trail.geojson",
+    "size": 1019236,
+    "sha256": "f2476d56f4494f551c716fbd8fab4b968d96835baf0844f3087458abbad17b54"
+  },
+  {
+    "path": "GIS/ubcv_water.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/context/geojson/ubcv_water.geojson",
+    "size": 25878,
+    "sha256": "134b217501473ba351314d383328fb65f54f26b6cae3cd1d372881aee2f4a440"
+  },
+  {
+    "path": "GIS/ubcv_beach.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/context/geojson/ubcv_beach.geojson",
+    "size": 35910,
+    "sha256": "7a07d980cb665d1d30eecc27fe5945977c29c3c858a3ad82ccca80a560d24d32"
+  },
+  {
+    "path": "GIS/ubcv_coastline.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/context/geojson/ubcv_coastline.geojson",
+    "size": 26679,
+    "sha256": "1a77e3a5391c3da7d7f8ec45e49b8890eb36691580b4ee20db4235d8bd197996"
+  },
+  {
+    "path": "GIS/ubcv_uel.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/context/geojson/ubcv_uel.geojson",
+    "size": 772792,
+    "sha256": "5011f6da7359478fea0af08592740b223aa45aa7483b4925c90a964e8170f73f"
+  },
+  {
+    "path": "GIS/ubcv_routes.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/transportation/geojson/ubcv_routes.geojson",
+    "size": 4962013,
+    "sha256": "b782fabf6f10ad3b13a781c0ee15c4beb3b362f6b2f0af08ba3b9d5780e58fb9"
+  },
+  {
+    "path": "GIS/ubcv_roads_simple.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/transportation/geojson/ubcv_roads_simple.geojson",
+    "size": 186619,
+    "sha256": "1fcc92e7b5d721375d0d347eec5207671e3bad9d0f1d62b94f3cdd78c4a46308"
+  },
+  {
+    "path": "GIS/ubcv_bollards.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/transportation/geojson/ubcv_bollards.geojson",
+    "size": 88005,
+    "sha256": "f34868e274ff0c025f6539ba8973112eea8427ca7fb20ff3e4c0aaa73bad4896"
+  }
+]

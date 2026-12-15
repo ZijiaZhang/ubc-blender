@@ -1,0 +1,30 @@
+{
+  "attribution": "Map data © OpenStreetMap contributors, https://www.openstreetmap.org/copyright",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "source": "https://download.bbbike.org/osm/bbbike/Vancouver/Vancouver.osm.pbf",
+  "publisher_md5": "3318e465e78e18365a0aa0409218d9f9",
+  "source_sha256": "ad6d971b94b27c09fa936a3727a850cc2e3f67dc8dfe6db53765b0d7bbfc898b",
+  "target_bbox_wsen": [
+    -123.277,
+    49.228,
+    -123.206,
+    49.282
+  ],
+  "snapshot_utc": "2026-12-05T00:00:00Z",
+  "source_bounds": "(-123.3070000/48.9990000 -122.6680000/49.4160000)",
+  "selection_bounds": "(-123.2800000/49.2260000 -123.2030000/49.2840000)",
+  "counts": {
+    "nodes_in_bbox": 90686,
+    "tree_nodes_in_bbox": 1187,
+    "highway_ways": 5760,
+    "coastline_ways": 28,
+    "building_tags": 4626,
+    "building_height_tags": 366,
+    "building_level_tags": 219,
+    "nodes": 102514,
+    "ways": 12988,
+    "relations": 168,
+    "dangling_references": 0
+  },
+  "extract_sha256": "2f4305aa6eccc98fced949f21cb0ff7cad063cd2fbfd3db70d1e9a0b8a199ce0"
+}

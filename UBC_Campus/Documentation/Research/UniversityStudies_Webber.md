@@ -1,0 +1,5 @@
+# Webber House · 3388 Webber Lane
+
+Production pending testing. VBL10171 SEC_009_007. UBC locations 885732d supplies the stepped perimeter, 19.66 m height, point 498 and path 4192. The balcony wall sits about 1.35 m behind the longest edges. The red piers and etched panels project to their surveyed outer line. Main glazing follows the sixth of eight bays on the west, on axis with 498.
+
+[UBC Properties Trust](https://ubcproperties.com/project/webber-house/) and [Village Gate Homes](https://www.villagegatehomes.com/properties/webber-house/) show six storeys with an upper white band, five lower brick levels, projecting corner sunshades, three stacks of etched balcony guards and a timber-lined eave. These contemporary counts replace the inventory’s eight-floor estimate. The [oblique view](https://www.google.com/maps/@49.252154,-123.235937,195a,35y,39.47t/data=!3m1!1e3) shows a flat white roof. Apartment pitches, rear balcony groups, minor roof details and shrub heights are estimates. WebberEntry and WebberCourt are at grade near the walk and crossing. Imagery is reference only.

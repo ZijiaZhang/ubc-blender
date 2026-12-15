@@ -1,0 +1,14 @@
+{
+ "height": {
+  "DSM woodland proxy": 5918,
+  "UBC": 4479,
+  "DSM estimate": 3768,
+  "proxy": 722
+ },
+ "skipped": {
+  "inside building or within 30cm": 145,
+  "status": 189,
+  "peak outside woodland": 76,
+  "surface conflict": 21
+ }
+}

@@ -1,0 +1,9 @@
+# Irving K. Barber Learning Centre, East Mall
+
+v055 · LibraryReturn · Pending user testing
+
+The original west masonry, west wings, stairs, lanterns and north approach paving remain. The East Mall facade follows the eastern projections in VBL10080 and the existing Real_Barber volume. The large projecting blue screen runs from Garden y −24.1 to −9.0 m at x 99.19 m. The UBC east entrance record 435 is recessed in that footprint at x 97.956 m. Its three door axes centre on y −17.304 m. The model places them at the outer plane of the retained mass. Entrance 135 sits between two slate window strips, and 892 faces East Mall near the southern end. Entrance 893 follows the west end of the north service court.
+
+The [UBC Library photograph](https://about.library.ubc.ca/files/2017/02/Screen-Shot-2017-02-03-at-3.36.05-PM.png) shows a darker ten-bay central screen, light projecting frames with four lights each, three entrances, thin metal letters and porcelain panels with strip windows. The [August 2010 oblique](https://www.ambuehler.ch/trip_reports/2010_kanada/2010-08-11/vancouver_university-of-british-columbia-02_big.jpg) shows the side returns and the pale support frames below the two flanking projections. Canopy depths, slot lengths, equipment openings and glazing colours are approximations. The East Mall screen cap and three north boxes follow photographic proportions on the base shell heights.
+
+The calibration team's [August 2024 north observation](https://www.google.com/maps/@?api=1&map_action=pano&pano=VzJn45Nx_qDEgy7aZHcxOg&heading=171&pitch=18) identified three tall projecting glazed areas, white shutter, louvres and a line of black steel posts. The loading clearances and exact position of the seven posts remain estimates. LibraryReturnNorth and LibraryReturnEast look toward these two fronts. The south service bridge and loading court details remain for a later pass.

@@ -1,0 +1,25 @@
+# West side of Flag Pole Plaza
+
+v071 · [FlagBoard](../../Scripts/NorthArts_FlagBoard.py) · 633 · Pending user testing
+
+Facing the Rose Garden from Main Mall, two arched structures sit on the left edge of the plaza. This study adds the **northern shelter** beside the parkade landing. FlagDirectory faces the blue-topped case from under its south end. FlagCanopy looks across the square at the columns and arched end. The separate southern shelter and the open view toward the mountains stay clear of this addition.
+
+## Street View observations
+
+The locations below are the actual panorama positions returned by Google Maps, transformed to the Garden frame through [Geo.py](../../Scripts/Geo.py). Bearings are geographic, with pitch 0°. The panorama positions differ from the requested map pins by up to several metres. They guide the design and viewing directions. The site controls below set the placement.
+
+| Image and view | Returned latitude and longitude | Garden X and Y, m | Observation |
+|---|---|---|---|
+| [Google, August 2024, 300°, 24° field](https://www.google.com/maps/@?api=1&map_action=pano&pano=sFzdr050hncebWy_460mUw&heading=300&pitch=0&fov=24) | 49.2688133, −123.2560774 | −78.415, 226.504 | Shallow circular end rib, translucent dark roof, narrow round eave, blue fascia over a framed information case. [Wider context](https://www.google.com/maps/@?api=1&map_action=pano&pano=sFzdr050hncebWy_460mUw&heading=331&pitch=-2&fov=95) locates it left of the island and flag. |
+| [UBC Studios, July 2019, 244°, 75° field](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDavcXBUA&heading=244&pitch=0&fov=75) | 49.269017, −123.2562434 | −78.360, 252.168 | The two distinct shelters are separated by a lawn and walk. The northern case occupies the first opening adjoining the landing. |
+| [UBC Studios, July 2019, 315°, 85° field](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDanezb7AE&heading=315&pitch=0&fov=85) | 49.2689326, −123.2563799 | −91.544, 248.590 | Four near-side columns, longitudinal beam, projecting curved canopy, slender dark guard pickets beginning at the second post. |
+| [UBC Studios, July 2019, 328°, 90° field](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDavYDdCg&heading=328&pitch=0&fov=90) | 49.2689214, −123.2564777 | −98.403, 250.854 | Freestanding flanged posts on low concrete pads with the rail inset behind. The grab rails return downward at the stair head. |
+| [UBC Studios, July 2019, 266°, 90° field](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDa3ZDWsAE&heading=266&pitch=0&fov=90) | 49.2689183, −123.2564742 | −98.342, 250.430 | Board faces east across the covered public landing. Dark frames divide a wide pale insert, smaller notices and a further narrow panel. The content differs from 2024. |
+
+## Layout and limits
+
+The current [PARR entrance record](../../References/Buildings/ubcv_building_entraces.geojson) for VBL10054 at Garden −103.27, 251.90 is a tertiary entrance with zero doors. [Route 6776](../../References/GIS/ubcv_routes.geojson) joins it to route 6766 at −103.29, 249.98. The structural centre follows this axis. Route 1385 at X around −97.2 stays clear to the east. [Hardscape 684](../../References/GIS/ubcv_landscape_hard.geojson), adjoining walk 754 and [softscape 2974](../../References/GIS/ubcv_landscape_soft.geojson) fix the west edge at X about −105.09. The west eave overhangs that edge by about 7 cm. Load-bearing posts stand inside the paved area. [Overhead imagery](https://www.google.com/maps/@49.268952,-123.25655,70a,35y,331.8h/data=!3m1!1e3) places the shelter west of the square paver field. Trees and shadows obscure its true edges.
+
+The [terrain mosaic](../../References/Terrain/2_3-mosaic-1m-dtm-crop.tif) reads approximately 86.7–86.8 m at the entrance, dipping to around 86.0 m near Y 260. The [surface mosaic](../../References/Terrain/2_3-mosaic-1m-dsm-crop.tif) is discontinuous across the roof. I estimated the 3.76 m span, 12.38 m roof length, 2.82 m eave and 0.73 m rise from the entrance axis, pavement limits and relative photo proportions. Joint spacing, bolts and panel dimensions are inferred. The glazed vault and notice cover use the existing Arrival laminated glass. The insert is an original diagram of the flag circle, garden beds and Main Mall. The displayed graphics are neither copied event posters nor current wayfinding instructions.
+
+Eight column volumes, three picket runs, the central rail and the notice case use simple box contacts. Handrails slope into the unmodified deck. The parkade interior and below-grade descent remain outside the exterior model. The [original plaza](../../Scripts/Flag_Plaza.py), [island, seats, lamps and paving](StreetStudies_Flagpole.md), [lower garage driveway](NorthArts_Rose.md), [garden beds](LandscapeStudies_Rose.md) and [University Centre](NorthArts_University.md) are unchanged. No sandwich board, vehicles, parked bicycles or event banners were added.

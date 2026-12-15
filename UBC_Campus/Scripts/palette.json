@@ -1,0 +1,13 @@
+{
+ "Ground":"9FAB84", "Forest":"475F50", "Wild":"526F52", "Farm":"A4A76D", "Garden":"758948",
+ "Lawn":"91AD69", "Planting":"647F50", "Field":"7EAD65", "Turf":"569674", "Sand":"D4BF9C",
+ "Trail":"BF9D75", "Access":"7F8586", "PathGap":"D6CCBA", "Road":"707780", "Driveway":"929695",
+ "Parking":"888D91","Concrete":"B8B5AD", "Pedestrian":"D7CBB8", "Pool":"508F99", "Ocean":"42788A",
+ "Stone":"D9CDBD", "Ivory":"E9E2D5", "Sandstone":"CCB49A", "Slate":"899499", "Steel":"A3A9AA",
+ "Housing":"CBB89E", "Proposed":"CD8354", "PlannedRoof":"F3C597", "Roof":"EFE9DE",
+ "Coping":"B0A99D", "Base":"A6A099", "Fir":"245447", "Spruce":"356454", "Cedar":"476F50",
+ "Oak":"668642", "Lime":"8F9C45", "Maple":"9A983E", "Amber":"CB893B", "Bark":"664F3C",
+ "Trunk":"75604B", "Pine":"2D5C4B", "Aspen":"83A75A", "Metal":"4C5A5F", "Glass":"557884",
+ "Aquaglass":"6F979C", "Shade":"36484F", "Clock":"F5EDDC", "Copper":"B17741", "Cloud":"E4E4DE",
+ "Masonry":"AD9E86", "Zinc":"75828B", "Mortar":"BEAF97", "Light":"F8F2E8", "Bronze":"745F46"
+}

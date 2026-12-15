@@ -1,0 +1,9 @@
+# Walter C. Koerner Library, rear and end elevations
+
+v056 · KoernerReturn · Pending user testing
+
+[UBC Library](https://koerner.library.ubc.ca/koerner-library/about-walter-c-koerner-library/) credits Architectura with Arthur Erickson. [Terri Meyer Boake's architectural gallery](https://wwq.tboake.com/koerner.html) distinguishes the western diamond openings and upper glazed reading area from the east glass fins. [This corner photograph](https://upload.wikimedia.org/wikipedia/commons/a/ad/UBC_-_Walter_C._Koerner_Library.jpg) shows the vertically fluted silver end above the glass and base ledge. The earlier Main Mall glazing, entrance and canopy remain intact.
+
+The calibration team found [a west view from 2019](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDag6TaOw&heading=132&pitch=17) showing four rows of eight ochre diamond windows on the north section, a steel stair, yellow-green wall lamps and a lower grey shutter between yellow posts. A [second station](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDanaCFCw&heading=354&pitch=13) shows the stair slit and low horizontal glazing. The rear wall consists of individual opaque panels around each inset diamond with deep splayed reveals. The upper enclosure follows the existing 20, 23.3 and 29.2789 m massing steps in Generate_Buildings for VBL10154.
+
+Map records 1366–1367 are represented as a loading group. The other leaves and stair origins follow 1365, 1368–1371. Stair and dock assignments, the ten-bay south return, fluting radii, hardware and heights of the west windows remain estimates. The existing mass, ground and eastern frontage constrain these additions. The v055 Main Mall cycle stands and sign remain separate. KoernerReturnSouth and KoernerReturnNorth face the ends of the western wall.

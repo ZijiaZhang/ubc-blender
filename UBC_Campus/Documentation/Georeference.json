@@ -1,0 +1,40 @@
+{
+ "epsg": 32610,
+ "origin_easting_m": 481536,
+ "origin_northing_m": 5457152,
+ "vertical": "CGVD2013",
+ "origin_lon_lat": [
+  -123.25379739180306,
+  49.26685084217787
+ ],
+ "bounds": [
+  -1280.0,
+  -3328.0,
+  2304.0,
+  1536.0
+ ],
+ "campus_area_m2": 4017184.4272002694,
+ "terrain_area_m2": 17432576.0,
+ "sector_m": 256,
+ "seam_pairs_checked": 499,
+ "terrain_z": [
+  -1.4413000345230103,
+  102.12860107421875
+ ],
+ "terrain_triangles": 2242180,
+ "projection_round_trip_m": 2.4035100800546213e-09,
+ "landmarks": {
+  "CLCK to KLIB": {
+   "distance_m": 132.234,
+   "grid_bearing_deg": 234.093
+  },
+  "CLCK to IBLC": {
+   "distance_m": 72.099,
+   "grid_bearing_deg": 68.066
+  },
+  "KLIB to IBLC": {
+   "distance_m": 202.948,
+   "grid_bearing_deg": 59.014
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "asset": "https://polyhaven.com/a/grass_medium_02",
+  "license": "CC0",
+  "authors": {
+    "Rico Cilliers": "All"
+  },
+  "dimensions_mm": [
+    3579.970385879278,
+    1406.527042388916,
+    1448.2848644256592
+  ],
+  "files": {
+    "grass_medium_02.gltf": {
+      "md5": "dd8f166a6399238553bc3b2931677b68",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_medium_02/grass_medium_02_1k.gltf"
+    },
+    "textures/grass_medium_02_nor_gl_1k.jpg": {
+      "md5": "90b4c27b0c0ff058bd37b88bb70784c1",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_nor_gl_1k.jpg"
+    },
+    "textures/grass_medium_02_diff_1k.jpg": {
+      "md5": "4bb5230e09358d60dd767331685b2d36",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_diff_1k.jpg"
+    },
+    "textures/grass_medium_02_arm_1k.jpg": {
+      "md5": "2b7a7e6f8b71fd2da62cf172d4784bbb",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_arm_1k.jpg"
+    },
+    "grass_medium_02.bin": {
+      "md5": "145041ae03fe02783a0adbd1cdcb4988",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/grass_medium_02/grass_medium_02.bin"
+    }
+  }
+}

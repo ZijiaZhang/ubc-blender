@@ -1,0 +1,29 @@
+# UBC 地标镜头与街景速查
+
+从仓库根目录运行 [Open_Landmarks_Ultra.cmd](../../../Open_Landmarks_Ultra.cmd)。从 v070 起，下表按地标路线优先显示的 19 个镜头排列。在 Godot 中按 **Ctrl+K**，输入完整镜头名，选中后按 **Enter**。Blender 中可按同名相机查找。前两列分别给出项目机位和 Google 地图街景的拍摄年月。
+
+**定位提示**　门的位置以 UBC GIS 为准。Koerner 入口的街景视线与 GIS 方位相差约 7.7°，折合横向约 4.4 米。化学楼西门相差约 11°，折合约 5.7 米。这些是全景视线与入口点之间的差值，尚不能据此判断模型偏了多少。Nest 南门和图书馆花园的罗盘也不可靠。
+
+| 项目镜头 | 街景与拍摄年月 | 对照要点与限制 |
+|---|---|---|
+| 01 `BarberLanding` | [2019-08 西阶](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDU65eJ0QE&viewpoint=49.266782%2C-123.25493&heading=189&pitch=2&fov=41) | IKB 扇形石阶、两列扶手和灯座。项目镜头从平台回望。此全景误标在 Koerner，只参考造型。 |
+| 02 `BarberReturn` | [2019-07 侧阶](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2672598%2C-123.2531977&heading=41&pitch=3&fov=31) | 透明栏板、双道金属扶手、灯座与石墙的衔接。平面机位相同，俯仰与取景范围不同。 |
+| 03 `BarberEntryClose` | [2019-08 西门](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDU65eJ0QE&viewpoint=49.266782%2C-123.25493&heading=184&pitch=-4&fov=20) | 木门每扇两列三排玻璃，外侧有窄边窗。与 01 同一误标全景，门上细字难辨。 |
+| 04 `BarberHighWest` | [2019-07 西立面](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDa_enrGA&viewpoint=49.2672435%2C-123.25323432&heading=62&pitch=11&fov=72) | 尖拱、盾饰、镂空菱形和高窗分格。街景偏南，项目长焦正对高窗。 |
+| 05 `BarberEastGlass` | [2022-06 东翼](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.267835%2C-123.252143&heading=242&pitch=6&fov=67) · [2026-08 门扇](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2678216%2C-123.2521795&heading=214&pitch=4&fov=32) | 蓝玻璃、斜撑与三对银框门。前者平面机位相同，后者更适合看横杆、踢脚板和金属字。 |
+| 06 `ClockRecess` | [2021-08 钟楼](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2671967%2C-123.2538071&heading=94&pitch=21&fov=86) | 看基座蓝色与琥珀色竖带。全景朝向失准，无法从这张图确定凹槽深度或铭牌细字。 |
+| 07 `DialogueGlass` | [2021-08 花园侧](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2671967%2C-123.2538071&heading=290&pitch=5&fov=77) | IRSC 的铜棕色檐口、浅木斜撑与深色玻璃框。街景在花园侧，项目近看转角。 |
+| 08 `KoernerEntryClose` | [2022-09 东门](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2668343%2C-123.2545854&heading=236&pitch=1&fov=19) | 凸起的银色馆名、水平门杆、四层粗面花岗岩和混凝土基座。入口方位偏差见上。 |
+| 09 `KoernerCrownEast` | [2022-09 正面](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.266938%2C-123.254641&heading=242&pitch=18&fov=80) · [上层](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2668343%2C-123.2545854&heading=222&pitch=30&fov=24) | 平面机位相同。两翼各四个宽开间，上两层的成对支架最清楚。树冠遮挡部分侧边。 |
+| 10 `NestEntryClose` | [2019-07 南门](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26615973%2C-123.24957415&heading=342&pitch=1&fov=72) | 三对门，左侧一对单独分开，右侧有黄色圆贴和银色按钮柱。街景门组约 342°，GIS 主入口约 48°，仅看相对布局。 |
+| 11 `AlumniArcade` | [2019-07 校友中心](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2656682%2C-123.24944076&heading=304&pitch=5&fov=84) · [门头](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2656682%2C-123.24944076&heading=303&pitch=3&fov=15) | 竖向银色格栅下的白色悬字和四扇门。街景在远处，项目沿廊下看，字牌与门的左右偏移受视差影响。 |
+| 12 `LifeStreet` | [2019-07 西南侧](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26709071%2C-123.25076097&heading=62&pitch=10&fov=76) · [2022-06 西北侧](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26738349%2C-123.25103195&heading=62&pitch=8&fov=80) | 暗棕檐边、蓝绿色檐底与竖槽混凝土。两张图从不同侧观察，枝叶遮住部分门楣。 |
+| 13 `BookstoreStreet` | [2019-07 东门](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2651646%2C-123.2502929&heading=274&pitch=6&fov=52) · [2022-06 北角](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26560915%2C-123.25063178&heading=171&pitch=2&fov=23) | 白砖上凸字、上层细密横排文字、悬挑下另一处店名。东门左侧被墙挡住，北角可补看门框数量。 |
+| 14 `PiperCourtEast` | [2026-07 广场铺装](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26479525%2C-123.2527953&heading=115&pitch=-14&fov=90) · [水池](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26479525%2C-123.2527953&heading=26&pitch=-11&fov=36) | 看深浅间铺的矩形砖、圆井盖、弧形喷头及水面白字。全景方位不可靠，粉色盖板可能为临时铺设。 |
+| 15 `SauderGlass` | [2022-06 商学院](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.265194%2C-123.253166&heading=242&pitch=6&fov=77) · [2019-07 斜视](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26506795%2C-123.25353689&heading=303&pitch=5&fov=81) | 白色外框、透明与蓝绿间隔的竖向玻璃、五根亮绿雨棚柱。项目仰角更大，街景树影较重。 |
+| 16 `ChemPortico` | [2022-06 化学楼](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.265774%2C-123.253454&heading=54&pitch=7&fov=19) | 深木双门、中间石柱、浅弧拱和凸窗下两层挑线。街景较远，台阶约三至四级，方位偏差见上。 |
+| 17 `EarthTimber` | [2022-06 地球科学楼](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.263392%2C-123.25142&heading=242&pitch=6&fov=64) · [2019-07 门组](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2633819%2C-123.2514335&heading=251&pitch=3&fov=19) | 橙棕方木柱、通长横框、两组银门。项目沿柱廊近看，街景从对面看，门组中心方位约差 5–8°。 |
+| 18 `BeatyThreshold` | [2022-06 博物馆](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.263392%2C-123.25142&heading=62&pitch=4&fov=59) · [2019-07 通廊](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2634655969%2C-123.251063979&heading=281&pitch=1&fov=82) | 低墙圆徽与馆名、方柱、金属网状檐底、转角玻璃上的骨骼线图。墙背面是否有字仍不确定。 |
+| 19 `BiologyStreet` | [2019-07 生物楼](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26426939%2C-123.25230192&heading=67.23&pitch=8&fov=84) · [2022-06 连廊](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.2646927%2C-123.25193184&heading=133&pitch=11&fov=81) | 旧翼窄窗、攀缘植物和印花竖板。连廊完成后的六片银色竖向遮阳板与圆点玻璃以 2022 年为准。 |
+
+**街景日期与来源**　表中采用画面底部的拍摄日期。部分 UBC Studios 画面标题显示 2022 年 7 月，底部标注 2019 年 7 月。链接按经纬度、方向和视场打开，Google 可能切换到邻近站点或更新影像。需要原始全景编号、实际返回坐标及测距时，请查阅[图书馆区](LibraryClose_StreetView.md)、[学生广场](StudentClose_StreetView.md)与[主街区](MallClose_StreetView.md)记录。

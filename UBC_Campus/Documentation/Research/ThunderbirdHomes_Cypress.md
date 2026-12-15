@@ -1,0 +1,9 @@
+# Cypress House and Dahlia House
+
+CypressMall covers VBL10322 and VBL10096. Exterior source only, pending testing. The assembly uses the residential facade details introduced with MagnoliaMall and the Mundell opal material.
+
+[UBC’s study inventory](https://sustain.ubc.ca/sites/default/files/seedslibrary/PLAN_528A_Zero%20Waste%20Design%20Strategies%20in%20Multi-Unit%20Residential%20Buildings_FinalReport.pdf#page=15) and [Ventana Construction](https://www.ventanaconstruction.com/multi-family-residential/pine-house-and-cypress-house-ubc) distinguish the later six-storey pair at Pine and Cypress from the four occupied levels at Magnolia and Dahlia. The building maxima in GIS are seven and five, respectively. The two main approaches use the recorded walk endpoints on Gray Avenue and Wesbrook Mall.
+
+[UBC's Cypress House page](https://ubcproperties.com/project/cypress-house/) and its [park elevation](https://ubcproperties.com/wp-content/uploads/2023/08/Cypress-House-Aloy-July_DJI_0121-1-1-768x432.jpg) give a buff and grey six-level block with pale opaque balcony panels, a round feature on the lower courtyard wall and a timber trellis toward the neighbouring Pine building. A cap about 19.98 m above entry plus a short lift enclosure is used because the scan predates this building.
+
+[UBC's Dahlia record](https://ubcproperties.com/project/dahlia-house/) and the [court photograph](https://ubcproperties.com/wp-content/uploads/2023/08/Dhalia-House-2-1-768x576.jpg) give the cream upper floor, contrasting red masonry ends, grey lap siding, dark open rails, hip roofs and a small capped monitor. The [site overview](https://www.google.com/maps/@49.250896,-123.234188,164a,35y,39.47t/data=!3m1!1e3) gives the relation of the wings to the common garden. The two long ridges rise toward 92.7 m, close to the upper band of the DSM. The monitor projects above that band. The join of the hipped roofs, window grouping, circular detail and trellis alignment are estimates.

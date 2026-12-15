@@ -1,0 +1,11 @@
+# West side of Smith Park
+
+WestCrescentMall models Spirit, Crescent West and Larkspur House along Wesbrook Mall and Gray Avenue. The module follows nine UBC ground rings and principal access points. Exterior production pending testing.
+
+- SPRT VBL10238 uses the entrance at 517.357, −2096.852 m. The [Spirit record](https://condos.ca/vancouver/spirit-3478-wesbrook-mall) gives four levels. The [frontage photograph](https://condos.ca/vancouver/spirit-3478-wesbrook-mall/unit-217-R2352728) shows ochre masonry strips between muted green bays, metal balcony rails and wide roof overhangs. Local ground is around 79.25 m and the model roof is 92.295 m with the raised core to 94.623 m.
+- CRSW VBL10219 includes seven wings. Their separate grade controls absorb the change from about 76.7 m to 78.8 m. [UBC Facilities](https://facilities.ubc.ca/resources/crescent-west/) identifies 5879 Gray Avenue. The [oblique view](https://condos.ca/vancouver/crescent-west-5879-gray-ave) shows the dark masonry, pale projecting window surrounds, light gable ends and courtyard walls. Three principal exposed levels with pitched roof elements follow local surface heights around 87–90 m. The source record assigns four levels and 14.05 m.
+- LARK VBL10018 uses the entrance near 517.926, −2025.381 m. [UBC Properties Trust](https://ubcproperties.com/project/larkspur-house/) records the mixed apartment and cityhome project. Its [corner photograph](https://ubcproperties.com/wp-content/uploads/2023/08/11-09-01-161_bl-1469686904-O-1-768x512.jpg) informed the buff lower masonry, grey upper walls, deep eaves over warm soffits and black framed balcony recesses. The roof sits at 92.412 m and the service enclosure reaches 93.524 m.
+
+Ground outlines are surveyed. Entry surrounds, individual housing bays, positions of service enclosures, gable projections, railing and fascia details are estimates. The shared campus daylight series supplies the window glass. No photographs are embedded.
+
+The [overhead context](https://www.google.com/maps/@49.251878,-123.233341,177a,35y,39.47t/data=!3m1!1e3) informed sixteen raised rectangular elements at Spirit and the difference between the flatter roof of Larkspur House and the pitched roofs at Crescent West.

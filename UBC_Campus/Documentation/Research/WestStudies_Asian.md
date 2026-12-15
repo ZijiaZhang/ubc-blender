@@ -1,0 +1,8 @@
+# Asian Centre · 1871 West Mall
+
+[WestStudies_Asian.py](../../Scripts/WestStudies_Asian.py) 登记 `AsianCentreMall` 和 `AsianCentreEast`、`AsianCentreBridge`、`AsianCentrePond`。归档旧 `BLD_ACEN_*` 及 `ACEN | Campus envelope`。外观建模，尚未测试、渲染或运行。
+
+- [UBC Reports 1981 年 6 月 10 日第 2 页](https://www.library.ubc.ca/archives/pdfs/ubcreports/UBC_Reports_1981_06_10.pdf#page=2) 记录大阪世博会三洋馆结构和高起天窗。[市立图书馆记录](https://localhistory.vpl.ca/link/buildings88) 及 [RJC 屋面修缮](https://www.rjc.ca/project-details/ubc-asian-centre-roof-replacement.html) 补足斜屋面横缝、深色檐板、阻雪件、出水口和外倾玻璃天窗构造。
+- [GIS VBL10227](../../References/Buildings/ubcv_buildings.geojson) 位于 SEC_003_012。45.6 米方形边线作为挑檐，按[入口点](../../References/Buildings/ubcv_building_entraces.geojson) 773、156、251、1128 至 1130 内收墙身。1130 和 1129 沿东、南立面向内投影，地下层门槛按局部地形调整。南端庭院在约 73 米处，北侧约 78 米。不同地形基准导致旧清单高度偏差 5.93 米。按 [VBST10274](GeographicAudit_Structures.json) 和 HRDEM 重建，檐口 82.42 米，四坡交接处约 95.68 米，抬起的天窗顶脊估计 97.97 米。
+- [2016 年入口照片](https://livedoor.blogimg.jp/drkgw2012-gourmet_travelogue/imgs/9/9/99f3f018-s.jpg)、[Canadian Library Architecture](https://canadianlibraryarchitecture.wordpress.com/2021/05/02/asian-centre/) 和 [The Ubyssey](https://www.ubyssey.ca/culture/celebrating-asian-heritage-month-in-the-stacks-ubc-asian-library-provides-culturally-specific-research-support/) 显示浅桥、低混凝土桥边、入口题字、深色玻璃框、上段向外倾斜的窗扇以及入口两侧的石块和低灌木。桥沿[通道 2545](../../References/GIS/ubcv_routes.geojson)，与两侧种植带保持距离。
+- [南面街景](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDag4yS2QE&heading=326&pitch=14&fov=84) 及[上空视角](https://www.google.com/maps/@49.265923,-123.25870961,113a,35y,39.47t/data=!3m1!1e3) 用于庭院分隔、屋面比例和天窗。檐下墙体、屋面支座间距、低处窗数、南庭挡墙、浅池水面和石景为推定。原有地形可能局部露出浅池，未开挖共享地形。实景只作参考，不含照片贴图。

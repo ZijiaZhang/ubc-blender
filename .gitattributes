@@ -1,0 +1,11 @@
+* -text -filter
+*.blend binary
+*.bin binary
+*.npz binary
+*.png binary
+*.jpg binary
+*.hdr binary
+*.exr binary
+*.tif binary
+*.tif.part* binary
+*.wav binary

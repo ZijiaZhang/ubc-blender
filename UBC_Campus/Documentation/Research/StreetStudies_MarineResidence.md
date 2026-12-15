@@ -1,0 +1,13 @@
+# Marine Drive Residence promenade
+
+[MarineWalk](../../Scripts/StreetStudies_MarineResidence.py) follows the path under the towers from Lower Mall toward the Commonsblock. The landscape module supplies the fountain and its waterside seats. This street module handles the path-side seats, gate, brick threshold and lawn stairs. MarineApproach faces the Commonsblock and MarineIntersection looks toward the pool from the service lane. Both have a 1.64 m eye height. Geometry is authored. Testing, rendered review and stair contact checks are pending.
+
+The [UBC survey](https://github.com/UBCGeodata/ubc-geospatial-opendata/tree/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv) supplies hardscape 428, 451 and 576, bollard anchors 2, 3 and 57 and rectangular lawn 2582. [Routes](../../References/GIS/ubcv_routes.geojson) 6440, 6442, 6444–6446, 6448 and 6452 set the east-west slope and alignment in plan. The return to Lower Mall follows 7560 and 6050/6053. References use zero-based records.
+
+| Google Maps imagery | Returned Garden metres | Evidence |
+| --- | --- | --- |
+| [July 2019 at the pool](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26188458%2C-123.25544837&heading=209&pitch=-7&fov=81) | −398.660, −476.343 | Four square granite posts with dark reveals, circular utility covers, blue directory, short lights |
+| [March 2015 west](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26154941%2C-123.25637461&heading=237&pitch=-6&fov=87) and [east](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26154941%2C-123.25637461&heading=59&pitch=-8&fov=93) | −459.483, −480.204 | Rectangular pavers, wood seats on steel fins, intermittent backrests, narrow drain lines, stair-edge lights and pale concrete cross paths |
+| [August 2024 vehicle access](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26185548%2C-123.25506587&heading=235&pitch=-10&fov=87) and [front sidewalk](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26198232%2C-123.25516976&heading=245&pitch=-9&fov=83) | −381.267, −488.542 and −381.430, −478.465 | Brick driveway, concrete joint bands and gate position |
+
+The 2015 and 2019 photospheres have uncertain headings. The western panorama returned about 20 m from the requested point. The door, pool and lawn edges control placement. The riser count, tread depth, inset light positions and timber lengths are estimates. The four treads follow local terrain and have a mesh collider. Their return slopes into the upper plaza to stay clear of building entrances. The older images may predate subsequent landscape work.

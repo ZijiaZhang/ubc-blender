@@ -1,0 +1,13 @@
+# Summer planting at the Robert H. Lee Alumni Centre
+
+[AlumniBeds](../../Scripts/LandscapeStudies_Alumni.py) fits the return walls and narrow approach beds in [AlumniMall](UniversityStudies_Alumni.md). The two inspection views are BlossomCourt on the south walk and CherryReturn on the north side. Each eye sits 1.64 m above the existing class 17 pavement.
+
+## Controls
+
+- The [UBC permit record](https://planning.ubc.ca/alumni-centre) links a [planting and tree survey](https://planning.ubc.ca/sites/default/files/2020-02/alumni%20planting.pdf) and [landscape drawings](https://planning.ubc.ca/sites/default/files/2020-02/alumni%20landscape.pdf). The current [UBCV planting footprints](../../References/GIS/ubcv_landscape_soft.geojson) and evaluated grade control placement. The [UBC Properties Trust](https://ubcproperties.com/project/the-robert-h-lee-alumni-centre/) photographs and the team's [north E12](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDa3c6YWg&heading=133.24&pitch=14.18&fov=84) and [south stair](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDa3cLWdA&heading=329.26&pitch=8.42&fov=84) stations inform the visual relationship of walls to planting. The latter station is 30.534 m from its requested location. No photograph shifts the site coordinates.
+- Landscape polygon 2622 is the 51.90 m² southern bed. Both parts of 2659 total 156.31 m² on the west and north sides. Short sections of 2635 and 2639 receive low sedges at the arrival path. The rooting test requires class 6 on the original evaluated terrain. The registered survey and supporting soil remain unmodified. Stem reach over the coping uses the corresponding retaining unit heights in the adjacent module.
+- [UBC tree IDs](../../References/GIS/ubcv_campus_trees.geojson) 5299, 5300, 13489–13492, 14559, 14561, 14566 and 14569 all identify *Prunus serrulata*. Two northern records are just 0.969 m apart. Both retain their existing proxy trees pending independent verification. The result is summer foliage. Cherry bloom occurs in spring in the local [UBC Botanical Garden](https://botanicalgarden.ubc.ca/nitobe-memorial-garden/understanding-japanese-gardens/).
+
+## Check and uncertainty
+
+A Blender 4.5 test on the unsaved v020 working scene confirmed five meshes, 151,082 positive-area triangles, 1,951 shoots, 15,608 leaves and 17,844 grass blades. The planted edge details have no colliders. The original paving, raised wall solids and ramp support the route. The existing procedural understory remains in place. Leaf shapes, plant density, individual stems and the local overhangs are visual estimates. This module does not resolve the potential overlap of closely spaced tree crowns or change their proxy heights.

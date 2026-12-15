@@ -1,0 +1,13 @@
+# Buchanan East Courtyard and Block D
+
+[BuchananLinkWalk](../../Scripts/StreetStudies_BuchananLink.py) joins the Block D door to the path beneath the glazed connector at Block C. It retains the earlier [Buchanan north and east façades](NorthArts_Buchanan.md), their raised thresholds, the west pavilion, and the planting boxes against Block D. BuchananLinkCourt and BuchananLinkPath are 1.64 m pedestrian views. Testing and rendered review are pending.
+
+The [UBC survey](https://github.com/UBCGeodata/ubc-geospatial-opendata/tree/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv) locates this link on hardscape 692, updated April 2026. [Routes](../../References/GIS/ubcv_routes.geojson) 3853, 3905 and 3935 pass under the connector. The branches follow 3933, 3934, 5406 and the curved 3634. The path splits around beds 2970 and 2976. Each of 47 courses uses the measured spans near both edges of that course. The slats follow a smoothed line along lawn 2977, keeping the tree at Garden (79.16, 186.74) on the grass side. The rain channel follows the jog in bed 2968 at x 41.6.
+
+| Reference | Visible evidence |
+|---|---|
+| [UBC Studios, July 2019, toward the knoll](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26896828%2C-123.25410796&heading=37&pitch=-12&fov=96) | Concrete cap with small metal clips, radial timber section, offset seat planks, transverse light stripe and the approach between shrubs to D |
+| [UBC Studios, July 2019, facing west](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=49.26911466%2C-123.25424346&heading=233&pitch=-10&fov=90) | Dark river pebbles, rectangular concrete channel widening at its east end, staggered slabs and continuous path beneath C–D |
+| [UBC sustainability project record, p. 7](https://sustain.ubc.ca/sites/sustain.ubc.ca/files/uploads/CampusSustainability/CS_Images/UBC_SCUP_BuchananCourtyards_FNL.pdf#page=7) and [p. 10](https://sustain.ubc.ca/sites/sustain.ubc.ca/files/uploads/CampusSustainability/CS_Images/UBC_SCUP_BuchananCourtyards_FNL.pdf#page=10) | Identifies the ipe seat wall and shows the stepped edge, drainage stone and rain garden seats |
+
+The returned panorama positions were (53.816, 176.939) and (52.792, 186.469), respectively about 3.7 and 6.9 m from the requested views. Hardscape and bed geometry take priority over panorama offsets. Seat height, timber transition, visible joints, rock distribution and the number of edge clips are estimates. A weathered cedar scan approximates the observed silvery ipe. Native planting and terrain remain in place, so channel vegetation and level transitions need future comparison.

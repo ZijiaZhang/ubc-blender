@@ -1,0 +1,78 @@
+{
+  "license": "CC0",
+  "terms": "https://polyhaven.com/license",
+  "maps": [
+    {
+      "asset": "stone_brick_wall_001",
+      "map": "Diffuse",
+      "res": "4k",
+      "file": "stone_brick_wall_001_diff_4k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/stone_brick_wall_001/stone_brick_wall_001_diff_4k.jpg",
+      "sha256": "f23937888d7352d4c749766220ccd4edc56ede580382547f0196b3411a73f355"
+    },
+    {
+      "asset": "stone_brick_wall_001",
+      "map": "Rough",
+      "res": "4k",
+      "file": "stone_brick_wall_001_rough_4k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/stone_brick_wall_001/stone_brick_wall_001_rough_4k.jpg",
+      "sha256": "b126566b2cd8520e33d161a720879798f739ba14c068ce63d0764dd4df7146f0"
+    },
+    {
+      "asset": "stone_brick_wall_001",
+      "map": "nor_gl",
+      "res": "4k",
+      "file": "stone_brick_wall_001_nor_gl_4k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/stone_brick_wall_001/stone_brick_wall_001_nor_gl_4k.jpg",
+      "sha256": "49b49f174d1cba0fa6f2eff868dbf809633a65c9673a4732817913f035dd71f5"
+    },
+    {
+      "asset": "granite_wall",
+      "map": "Diffuse",
+      "res": "2k",
+      "file": "granite_wall_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_wall/granite_wall_diff_2k.jpg",
+      "sha256": "a7755e7e855630e7ef27c06aba1e97a0d0a92299cd60908a49bcb1074434bc35"
+    },
+    {
+      "asset": "granite_wall",
+      "map": "Rough",
+      "res": "2k",
+      "file": "granite_wall_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_wall/granite_wall_rough_2k.jpg",
+      "sha256": "1c23e8a8574141a302be08aec833887999660dda88e5f8b66c8715877cd45cf7"
+    },
+    {
+      "asset": "granite_wall",
+      "map": "nor_gl",
+      "res": "2k",
+      "file": "granite_wall_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_wall/granite_wall_nor_gl_2k.jpg",
+      "sha256": "2da9fb64bef583ea26b780880be52bde1d731b2b763ea435ecbe67eff85511c2"
+    },
+    {
+      "asset": "concrete_wall_004",
+      "map": "Diffuse",
+      "res": "2k",
+      "file": "concrete_wall_004_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_004/concrete_wall_004_diff_2k.jpg",
+      "sha256": "f0d2060e3ef503a6458ed94c92d059d794be38b56b3a3965e113922a5947ee39"
+    },
+    {
+      "asset": "concrete_wall_004",
+      "map": "Rough",
+      "res": "2k",
+      "file": "concrete_wall_004_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_004/concrete_wall_004_rough_2k.jpg",
+      "sha256": "491ee32fb2a941f627dfd9dc3c5f46da2c3b941a3ba1ac698aa2ea0b0bdec3b6"
+    },
+    {
+      "asset": "concrete_wall_004",
+      "map": "nor_gl",
+      "res": "2k",
+      "file": "concrete_wall_004_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_004/concrete_wall_004_nor_gl_2k.jpg",
+      "sha256": "c8df927b4923dabd7ea243f0bd497713ceefd43b8820ee0c2da05b8951e4ca80"
+    }
+  ]
+}

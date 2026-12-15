@@ -1,0 +1,25 @@
+{
+  "asset": "https://polyhaven.com/a/sandy_gravel",
+  "license": "CC0",
+  "authors": {
+    "Charlotte Baglioni": "All"
+  },
+  "dimensions_mm": [
+    2099.99942779541,
+    2099.99942779541
+  ],
+  "files": {
+    "Diffuse.jpg": {
+      "md5": "0cc676a86082523f9c19c3724f0cbc39",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandy_gravel/sandy_gravel_diff_2k.jpg"
+    },
+    "Rough.jpg": {
+      "md5": "c5a296e23957f130b1ef6002f295acaf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandy_gravel/sandy_gravel_rough_2k.jpg"
+    },
+    "nor_gl.jpg": {
+      "md5": "59b0adcfb61ce90bf4f8e8eb1471fc50",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandy_gravel/sandy_gravel_nor_gl_2k.jpg"
+    }
+  }
+}

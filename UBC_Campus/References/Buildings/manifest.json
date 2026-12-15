@@ -1,0 +1,38 @@
+[
+  {
+    "path": "README.md",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/locations/README.md",
+    "source_sha256": "3fcbff8b8ce4495ab673b3d458f9c313d69fe147832654049be651f467ecd00d",
+    "local_sha256": "3fcbff8b8ce4495ab673b3d458f9c313d69fe147832654049be651f467ecd00d"
+  },
+  {
+    "path": "ubcv_buildings_fields.csv",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/locations/metadata/ubcv_buildings_fields.csv",
+    "source_sha256": "c741cc35ae768571f1ffb34ce1b797cfebccc32ae7ee7f688845e4f188f628d5",
+    "local_sha256": "c741cc35ae768571f1ffb34ce1b797cfebccc32ae7ee7f688845e4f188f628d5"
+  },
+  {
+    "path": "ubcv_buildings.csv",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/locations/csv/ubcv_buildings.csv",
+    "source_sha256": "b5db66095291e6612373e3cd0a334d7771f142f27d841c8ed31369027fed2513",
+    "local_sha256": "b5db66095291e6612373e3cd0a334d7771f142f27d841c8ed31369027fed2513"
+  },
+  {
+    "path": "ubcv_buildings.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/locations/geojson/ubcv_buildings.geojson",
+    "source_sha256": "57433e92b67bf4b6bac7841963d388c6ad2559373155eae07f6287316c011d2e",
+    "local_sha256": "57433e92b67bf4b6bac7841963d388c6ad2559373155eae07f6287316c011d2e"
+  },
+  {
+    "path": "ubcv_subbuildings.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/locations/geojson/ubcv_subbuildings.geojson",
+    "source_sha256": "5357f845de44b31392d088fe1c0f01f1cd0e28bd756f3e09ae20305eb62288ed",
+    "local_sha256": "5357f845de44b31392d088fe1c0f01f1cd0e28bd756f3e09ae20305eb62288ed"
+  },
+  {
+    "path": "ubcv_building_entraces.geojson",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/locations/geojson/ubcv_building_entraces.geojson",
+    "source_sha256": "02f7ae55c2a72665954e3de60f63b472f7cab3aa0f04d811ee2733327853bf07",
+    "local_sha256": "e1f1043b94e4327797cf480508c1c84dea50984519a3cf56bbeaa864abfad2c7"
+  }
+]

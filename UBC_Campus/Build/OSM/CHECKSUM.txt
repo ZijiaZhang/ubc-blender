@@ -1,0 +1,13 @@
+69aee7fe5a9607c70332840b8067eec8  Vancouver.osm.csv.xz
+1e9d6b5c29601eff6549209a806852d3  Vancouver.osm.garmin-onroad-latin1.zip
+80230fc8d83f4a6a305a6b219f6661f2  Vancouver.osm.garmin-ontrail-latin1.zip
+bef927cece94b0434eff6986278237aa  Vancouver.osm.garmin-opentopo-latin1.zip
+cd59ce17a6e18975b80250373f5a2407  Vancouver.osm.garmin-osm.zip
+8d2cdf317aa538d5d6ed5c20d521d959  Vancouver.osm.geopackage.zip
+71ba7be19c71f5a3fec312074c839828  Vancouver.osm.gz
+cd847faf93026a91b1747eb652203509  Vancouver.osm.mapsforge-osm.zip
+9f4ec574c2f303bb8416e8301acd57fa  Vancouver.osm.mbtiles-shortbread.zip
+2d46a808e80b1e0574c367f9e6edce3e  Vancouver.osm.parquet.zip
+3318e465e78e18365a0aa0409218d9f9 Vancouver.osm.pbf
+60b2495bbfe8ca819c65fd66cadb981e  Vancouver.osm.pmtiles-shortbread.zip
+78c49ae6e4079c3706fe0978d63f5963  Vancouver.osm.shp.zip

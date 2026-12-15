@@ -1,0 +1,25 @@
+{
+  "asset": "https://polyhaven.com/a/leafy_grass",
+  "license": "CC0",
+  "authors": {
+    "Charlotte Baglioni": "All"
+  },
+  "dimensions_mm": [
+    2000,
+    2000
+  ],
+  "files": {
+    "Diffuse.jpg": {
+      "md5": "8014f4dace676a62ed71b3dd76119dae",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_diff_2k.jpg"
+    },
+    "Rough.jpg": {
+      "md5": "b5c551ed91162aab5afbfb03b73ae3f5",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_rough_2k.jpg"
+    },
+    "nor_gl.jpg": {
+      "md5": "ea5e91abe01dc5e5d7028c68c3bc9194",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_nor_gl_2k.jpg"
+    }
+  }
+}

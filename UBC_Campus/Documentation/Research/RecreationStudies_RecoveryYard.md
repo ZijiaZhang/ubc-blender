@@ -1,0 +1,8 @@
+# Nurseries Road · recovery buildings
+
+RecoveryYardMall, collection 405, replaces COMP VBL10364 and MARF VBL10203 in the current campus frame. CompostExterior and RecoveryExterior are public exterior views awaiting user review. There is no internal or process modelling.
+
+The hall uses its surveyed 18.92 by 13.06 m plan. The [historical survey](https://services2.arcgis.com/NlsizNmbMFiinWw4/ArcGIS/rest/services/Timeslider_UBC_Buildings_WFL1/FeatureServer/0) reports 57.99 m on VBST10448. The NRCan surface is close to 57.7 m at the centre and 56.6 m near the outer edges. This suggested a low ridge. The current uniform GIS top would be 58.07 m. The muted colour was informed by [UBC exterior photography](https://planning.ubc.ca/sites/default/files/2019-11/PRESENTATION_UBC_FoodwareStrategy.pdf#page=4). Its use on the hall walls and the high window rhythm remain estimates.
+
+The 5.5 by 2.55 m MARF footprint matches the proportions of the portable cabin in [Appendix D, first photograph](https://planning.ubc.ca/sites/default/files/2025-09/Appendix%20D-%20Combined.pdf#page=1). The photograph informs the pale vertical ribs, paired window, raised slab supports and weathered timber decking. The historic top of 55.624 m leaves only about 2.1 m from ground to roof, and the surface raster reads approximately 56.4 to 56.7 m in the centre. The photographic proportions led to a 56.96 m estimate with raised footings. The [2026 South Campus Works Yard permit](https://planning.ubc.ca/SCWY) includes changes to this yard. The surveyed cabin placement is retained until an updated footprint is available.
+

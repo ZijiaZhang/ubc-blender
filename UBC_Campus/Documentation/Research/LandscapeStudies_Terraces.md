@@ -1,0 +1,5 @@
+# Hawthorn Park and Eagles Park
+
+UBC hardscape records 844 and 853 define the two Hawthorn play areas on opposite sides of the greenway. The smaller circle at Eagles follows 851. The [UNA facilities inventory](https://www.myuna.ca/facilities/) confirms the parks. Satoru196's October 2026 photographs inform the [arched ladder and blue slide](https://commons.wikimedia.org/wiki/File:Hawthorn_Park,_UBC,_Vancouver,_2026-10_08.jpg), [wave panel and spinner](https://commons.wikimedia.org/wiki/File:Hawthorn_Park,_UBC,_Vancouver,_2026-10_05.jpg), [smaller slide area](https://commons.wikimedia.org/wiki/File:Hawthorn_Park,_UBC,_Vancouver,_2026-10_01.jpg) and [Eagles play deck with red panels](https://commons.wikimedia.org/wiki/File:Eagles_Park,_UBC,_Vancouver,_2026-10_03.jpg).
+
+The photo locations differ from the survey by several metres. The equipment group assignments, individual positions, cuts in the panels, finishes and sizes are approximate. These are static exterior models. Pending user testing.

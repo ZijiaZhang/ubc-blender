@@ -1,0 +1,26 @@
+[
+  {
+    "path": "Source_Licenses/UBC_planning.md",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/planning/README.md",
+    "size": 818,
+    "sha256": "961653e75dc30da5e096a191c523707d76a023fe3cfe3684bdeed35a42c182ed"
+  },
+  {
+    "path": "Source_Licenses/UBC_landscape.md",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/landscape/README.md",
+    "size": 1759,
+    "sha256": "8322767855a582ee36689e249693582b2da035d2d349857aa2cfa929b1f02745"
+  },
+  {
+    "path": "Source_Licenses/UBC_context.md",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/context/README.md",
+    "size": 856,
+    "sha256": "b4f2b0ef810ba7225b501ac3bae9d30b8060a218ce2b64bf196ff22ee1d7af28"
+  },
+  {
+    "path": "Source_Licenses/UBC_transportation.md",
+    "url": "https://raw.githubusercontent.com/UBCGeodata/ubc-geospatial-opendata/885732d332a20a59143f655c83fb15e1367ebe4d/ubcv/transportation/README.md",
+    "size": 796,
+    "sha256": "bc3a02c6d0a1f53523af4675b9d2f596f2cab661a076be93639cdca18e50fc32"
+  }
+]

@@ -1,0 +1,9 @@
+# Third Space Commons
+
+v050 · ThirdSpace · Pending user testing
+
+Third Quadrant Design locates the campus living lab at 6363 Biological Sciences Road in its [2023 construction report](https://www.thirdquadrantdesign.com/_files/ugd/79e322_534da58a1cc44217b816dc32a882b667.pdf). The envelope uses the map rectangle VBL10447 and east entrance 52. Project coordinates run from −204.873 to −198.021 m across the block and −452.751 to −426.874 m along it. The older surface raster shows the site before construction. The high ridge follows the UBC inventory height above local grade.
+
+[Accoya's cladding photographs](https://www.accoya.com/project/ubc-campus-project-with-accoya-color-grey/) show the paired timber entrance leaves, silver lever plates, two square recessed windows, narrow grey board joints, the warmer multi-light south wall and a timber stair with treads continuing around its end. [UBC Sustainability](https://sustain.ubc.ca/stories/ubc-students-design-modern-carbon-minimal-campus-space) shows the metal seams and folds above the magnolias. [Ledcor's roof photograph](https://s7d9.scene7.com/is/image/ledcor/UBC_ThirdSpaceCommons_01%20%284%29-1?dpr=off&qlt=85&ts=1728430784887) and [the calibration team's aerial reference](https://www.google.com/maps/@49.262476,-123.25326,83a,35y,39.47t/data=!3m1!1e3) informed the valley, low south return, shorter second roof and staggered solar panel field. Eighteen panels have individual frames and cell lines. The long elevations share a scanned timber finish tinted grey.
+
+Ridge positions, window subdivisions, steps and the north sloping return are proportional estimates. The exact solar array circuit layout, south wall reuse pattern, west shutters, path connection and details behind vegetation remain uncertain. ThirdSpaceFront faces the entrance from the southeast. ThirdSpaceNorth looks back along the opposite end of the same elevation.

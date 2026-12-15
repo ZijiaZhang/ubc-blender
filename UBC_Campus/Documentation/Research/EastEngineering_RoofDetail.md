@@ -1,0 +1,11 @@
+# Civil laboratories and Campus Energy Centre
+
+[RoofDetail](../../Scripts/EastEngineering_RoofDetail.py) is additive to LaboratoryMall and EnergyMall. Terrain, all prior windows, penetrations, door centres and walls remain. Both stations are at pedestrian eye level.
+
+The [DIALOG exterior](https://dialogdesign.ca/projects/university-of-british-columbia-campus-energy-centre/) and [UBC Living Labs photograph](https://livinglabs.ubc.ca/sites/default/files/styles/slider_main_1009x558/public/2022-08/ECP_0010_CEC%20Exterior.jpg) show a freestanding directory at the corner, pale segments along the planting edges, a low illuminated strip and the continuous pressure frame at the west display. The corner directory is estimated west of the first rain garden, clear of route 826. Its two diagrams use [UBC building outlines](../../References/Buildings/ubcv_buildings.geojson) clipped to Garden X −40 to 451 and Y −977 to −511, simplified at 3.1 m and rounded to whole metres for small-scale legibility. Labels, palette and printed extent are interpretive. The building is highlighted on both faces.
+
+Paving follows polygons 637, 656 and 682, including the east threshold at route 5730. The new folds and flashings retain the existing [roof groups](EastEngineering_Energy.md). The two dark forms beyond the south wall in the [oblique view](https://www.google.com/maps/@49.2608251,-123.2450879,106a,35y,39.47t/data=!3m1!1e3) could not be located unambiguously in UBC GIS or NRCan surface data. No tanks were placed over the service lane.
+
+[West lab view](https://www.google.com/maps/@?api=1&map_action=pano&pano=cOTEgxYg1v3EDqOVuplc-w&heading=62&pitch=12) and [south end](https://www.google.com/maps/@?api=1&map_action=pano&pano=8sk0Mp8t16OWnm81CEH6Ww&heading=332&pitch=9) inform the sloping canopy trim, shutter returns, rail bases and panel ageing. [Existing orientation notes](EastEngineering_Laboratories.md) describe the four roof datums. Added flashing follows the previously modeled monitor positions. The lane-side and west canopies meet hardscape 753 and 859. Narrow approaches to the earthquake laboratory and adjoining wing follow 524 and 332. Drain positions, fastening pattern and runoff are estimated.
+
+PowerStreet and LaboratoryLane are pending user testing.

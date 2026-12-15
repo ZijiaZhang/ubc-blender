@@ -1,0 +1,43 @@
+{
+ "materials": [
+  "Ground",
+  "Forest",
+  "Wild",
+  "Farm",
+  "Garden",
+  "Lawn",
+  "Planting",
+  "Field",
+  "Turf",
+  "Sand",
+  "Trail",
+  "Access",
+  "PathGap",
+  "Road",
+  "Driveway",
+  "Parking",
+  "Concrete",
+  "Pedestrian",
+  "Pool",
+  "Ocean"
+ ],
+ "route_parts": 7450,
+ "route_m": 256678.5,
+ "gap_m": {
+  "PathGap": 22576.09299978687,
+  "Trail": 33542.486984339805,
+  "Access": 23129.75711376924
+ },
+ "estimated_width_m": {
+  "Service": 4,
+  "Local": 6,
+  "Collector": 7,
+  "Arterial": 8,
+  "Sidewalk": 1.75,
+  "Trail": 1.6,
+  "Ramp": 1.8,
+  "Driveway": 3,
+  "Primary Pathway": 3,
+  "Local Access Pathway": 1.6
+ }
+}

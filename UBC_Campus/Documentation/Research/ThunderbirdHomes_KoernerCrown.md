@@ -1,0 +1,17 @@
+# Koerner Library from Library Garden
+
+KoernerCrown is a visual addition to KLIB VBL10154, collection 607. It uses the upper east frontage above 92.6348 m. [Koerner_Glass](../../Scripts/Koerner_Glass.py) supplies the two curtain walls, cheek panels and existing shallow vault. [NorthArts_Koerner](../../Scripts/NorthArts_Koerner.py) retains the west reading windows, end walls and drum. No existing meshes, window materials, paths or collisions are retired. Production source only, pending user testing.
+
+## Street and photographic control
+
+The [September 2022 Library Garden panorama](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDun_j3Kw&heading=242&pitch=18&fov=80) is near 49.2668343° N, 123.2545854° W. Its reported station projects to approximately −86.69, −18.68 m in the Garden frame. The central axis lies near a heading of 236.5°. Four broad modules on each side have five projecting support stations, a lighter rail above and the setback attic behind. The fan at the centre has approximately ten narrow bays. [North](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDa3dbN3AE&heading=206.55&pitch=23&fov=80) and [south](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDag5j_DQ&heading=281&pitch=29&fov=80) July 2019 obliques are partly obscured by trees. The deepest projecting glass is visible across the two upper tiers of the three-storey curtain wall.
+
+[UBC Library's architectural description](https://koerner.library.ubc.ca/koerner-library/about-walter-c-koerner-library/) identifies the external glass screens, sloping natural zinc at level seven and top-lit central vault. [UBC Research Commons' front view](https://research-commons-2019.sites.olt.ubc.ca/files/2019/10/library4.jpg) gives the staggered centre, projecting pale eaves and proportions of the horizontal rails. The [north oblique](https://csdl2012.sites.olt.ubc.ca/files/2011/10/843912450_afbe5eba55_b.jpg) shows the clear projecting hood in profile.
+
+Terri Meyer Boake's [east corner](https://www.tboake.com/images/koerner_library/walter2817.jpg), [lower oblique](https://www.tboake.com/images/koerner_library/walter2816.jpg) and [underside of the barrel](https://www.tboake.com/images/koerner_library/walter2812.jpg) clarify the vertical glass blades, projecting end shoes and two transverse rows of roof glass. Her [structural gallery](https://www.tboake.com/steel/koerner.html) distinguishes the rectangular rolled sections of the arch from the branching tubular supports. Photographs are reference only.
+
+## Modelling decisions
+
+The same UBC survey edge used by Koerner_Glass provides the south–north axis. The folded eaves follow the stepped existing upper glazing. Thin zinc sheets rise west from the rounded lip to a standing-seam backing. The central clear extension follows the earlier shallow parabolic profile with three curved frames and eleven longitudinal members. Rectangular shoes, dark gaskets, green laminate edges and clamp plates extend the existing fin roots. The added clear pieces reuse the campus guard material.
+
+The camera KoernerCrownEast uses the reported east panorama station and looks toward the upper nave. KoernerProfile is a nearer oblique from the north. Lens choices aim to show the upper assembly. Rib radii, the roughly 2.65 m clear hood projection, fastener locations, panel thickness, zinc slope and support details are inferred. The projected glass, branching ties and rail visibility still need inspection in the assembled scene.

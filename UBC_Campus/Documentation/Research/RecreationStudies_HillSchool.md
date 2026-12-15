@@ -1,0 +1,9 @@
+# University Hill Secondary
+
+HillSchoolMall v042 replaces UHIL VBL10242 in SEC_009_007. The [UBC structure polygons 295 and 633](https://services2.arcgis.com/NlsizNmbMFiinWw4/ArcGIS/rest/services/Timeslider_UBC_Buildings_WFL1/FeatureServer/0/query?objectIds=295,633&outFields=*&outSR=26910&f=json) retain the junction between the former NRC building and the eastern school wings. The rounded western return follows the surveyed chord sequence.
+
+Both structures carry a 99.33 m maximum. The current proxy reaches 100.324 m. The model follows [GHMA elevations and building sections](https://planning.ubc.ca/sites/default/files/2019-12/Elevations%20%2B%20Sections_UniversityHill.pdf) and local NRCan surface changes. It places the upper screen at 99.33 m, principal deck close to 94.87 m and south strip at 91.48 m. The western entrance at 183.410, −1798.403 Garden metres projects approximately 0.51 m onto the recessed wall. The service lane opens between the lower wing and Wesbrook Community Centre.
+
+The [architect's completed photographs](https://www.thinkspace.ca/projects/university-hill-secondary-school/), [glazing references](https://phoenixglassinc.com/project/university-hill-secondary-school/) and [structural designer's account](https://www.fastepp.com/portfolio/university-hill-secondary-school/) inform the black ribbon windows, projecting folded eaves, pale metal walls and yellow portal with a timber-supported glass canopy. [August 2024 imagery](https://www.google.com/maps/@?api=1&map_action=pano&pano=5c4NeZl7vzyZVDDMkSxfXA&heading=148&pitch=5) and [oblique roof view](https://www.google.com/maps/@49.255157,-123.238312,157a,35y,180h,39.47t/data=!3m1!1e3) support the address wall, raised orange strip and rounded roof lantern. Roof curvature, louvre pitches, soffit widths, panel counts and the secondary portal placement are estimated.
+
+HillSchool and HillCourtyard are exterior navigation positions. User inspection is pending.

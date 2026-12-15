@@ -1,0 +1,7 @@
+# Totem Field site edges
+
+WestMallBedsMall adds exterior details at TFS, PLS1 and PLS2, pending testing. The [original survey record](ThunderbirdHomes_Field.md) and the existing footprints, doors, pitched roofs, trees and gate clearances remain.
+
+[West Mall gate view](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICu6r2mlgE&heading=297&pitch=5&fov=84) shows dark chain link and a red hydrant with a yellow hat. The hydrant position near −279.36, −1240.39 m is estimated from the street image. The two returns have additional braces, lower rails and collars. They follow the existing points beside the access route near y −1236.7 m. The [garage elevation](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICu6sbRTA&heading=189&pitch=1&fov=84) shows timber beds with vegetation, a red gate and pale horizontal cladding. The additional timber boards, steel straps, bolts and shoots use the three existing bed centres.
+
+The [street frontage](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICu6qHu-QE&heading=244&pitch=2&fov=84) and [oblique](https://www.google.com/maps/@49.255543,-123.249374,110a,35y,39.47t/data=!3m1!1e3) inform the pitched roof edges. Rainwater pipes, collar spacing, shoe drains and two low planting patches beside the field station are interpretive. The three roof heights follow the earlier module. No movement or access through a building is implied.

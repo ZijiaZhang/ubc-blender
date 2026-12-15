@@ -1,0 +1,300 @@
+{
+  "AA_FXAA": {
+    "altitude": 30.2330074310303,
+    "ambient": 0.461422502994537,
+    "bearing": 221.158477783203,
+    "cloud": 0.055,
+    "direct": 3.43583250045776,
+    "draws": 1201,
+    "exposure": 1.06462502479553,
+    "hour": 15.35,
+    "mode": 0,
+    "night": 0.0,
+    "rain": 0.0,
+    "resolution": [
+      2560,
+      1440
+    ],
+    "sdfgi": true,
+    "ssao": true,
+    "ssil": true
+  },
+  "AA_MSAA4": {
+    "altitude": 30.2330074310303,
+    "ambient": 0.461422502994537,
+    "bearing": 221.158477783203,
+    "cloud": 0.055,
+    "direct": 3.43583250045776,
+    "draws": 1201,
+    "exposure": 1.06462502479553,
+    "hour": 15.35,
+    "mode": 0,
+    "night": 0.0,
+    "rain": 0.0,
+    "resolution": [
+      2560,
+      1440
+    ],
+    "sdfgi": true,
+    "ssao": true,
+    "ssil": true
+  },
+  "AA_Native": {
+    "altitude": 30.2330074310303,
+    "ambient": 0.461422502994537,
+    "bearing": 221.158477783203,
+    "cloud": 0.055,
+    "direct": 3.43583250045776,
+    "draws": 1201,
+    "exposure": 1.06462502479553,
+    "hour": 15.35,
+    "mode": 0,
+    "night": 0.0,
+    "rain": 0.0,
+    "resolution": [
+      2560,
+      1440
+    ],
+    "sdfgi": true,
+    "ssao": true,
+    "ssil": true
+  },
+  "AA_Scale125": {
+    "altitude": 30.2330074310303,
+    "ambient": 0.461422502994537,
+    "bearing": 221.158477783203,
+    "cloud": 0.055,
+    "direct": 3.43583250045776,
+    "draws": 1201,
+    "exposure": 1.06462502479553,
+    "hour": 15.35,
+    "mode": 0,
+    "night": 0.0,
+    "rain": 0.0,
+    "resolution": [
+      2560,
+      1440
+    ],
+    "sdfgi": true,
+    "ssao": true,
+    "ssil": true
+  },
+  "AA_TAA": {
+    "altitude": 30.2330074310303,
+    "ambient": 0.461422502994537,
+    "bearing": 221.158477783203,
+    "cloud": 0.055,
+    "direct": 3.43583250045776,
+    "draws": 1201,
+    "exposure": 1.06462502479553,
+    "hour": 15.35,
+    "mode": 0,
+    "night": 0.0,
+    "rain": 0.0,
+    "resolution": [
+      2560,
+      1440
+    ],
+    "sdfgi": true,
+    "ssao": true,
+    "ssil": true
+  },
+  "AA_UHD": {
+    "altitude": 30.2330074310303,
+    "ambient": 0.461422502994537,
+    "bearing": 221.158477783203,
+    "cloud": 0.055,
+    "direct": 3.43583250045776,
+    "draws": 1201,
+    "exposure": 1.06462502479553,
+    "hour": 15.35,
+    "mode": 0,
+    "night": 0.0,
+    "rain": 0.0,
+    "resolution": [
+      3840,
+      2160
+    ],
+    "sdfgi": true,
+    "ssao": true,
+    "ssil": true
+  },
+  "FXAA": {
+    "cpu_render_ms": 2.84100008010864,
+    "cpu_render_p95": 3.43600010871887,
+    "draws": 1201,
+    "fps": 78.4155049409609,
+    "frame_ms": 12.831,
+    "frames": 100,
+    "gpu_ms": 12.7069997787476,
+    "gpu_p95": 13.6730003356934,
+    "msaa": 0,
+    "p95_ms": 14.714,
+    "scale": 1.0,
+    "size": [
+      2560,
+      1440
+    ],
+    "taa": false,
+    "triangles": 10796764
+  },
+  "MSAA4": {
+    "cpu_render_ms": 2.86700010299683,
+    "cpu_render_p95": 3.83599996566772,
+    "draws": 1201,
+    "fps": 75.9216700945301,
+    "frame_ms": 13.179,
+    "frames": 100,
+    "gpu_ms": 13.1079998016357,
+    "gpu_p95": 14.4659996032715,
+    "msaa": 2,
+    "p95_ms": 16.106,
+    "scale": 1.0,
+    "size": [
+      2560,
+      1440
+    ],
+    "taa": false,
+    "triangles": 10796764
+  },
+  "Native": {
+    "cpu_render_ms": 2.85400009155273,
+    "cpu_render_p95": 3.50600004196167,
+    "draws": 1201,
+    "fps": 70.986427395082,
+    "frame_ms": 14.137,
+    "frames": 100,
+    "gpu_ms": 13.9770002365112,
+    "gpu_p95": 15.1169996261597,
+    "msaa": 1,
+    "p95_ms": 15.64,
+    "scale": 1.0,
+    "size": [
+      2560,
+      1440
+    ],
+    "taa": true,
+    "triangles": 10796764
+  },
+  "NearGrass": {
+    "cpu_render_ms": 2.21499991416931,
+    "cpu_render_p95": 2.92499995231628,
+    "draws": 558,
+    "fps": 39.1056282123644,
+    "frame_ms": 25.519,
+    "frames": 120,
+    "gpu_ms": 25.451000213623,
+    "gpu_p95": 28.4829998016357,
+    "msaa": 1,
+    "p95_ms": 29.586,
+    "scale": 1.0,
+    "size": [
+      2560,
+      1440
+    ],
+    "taa": true,
+    "triangles": 10448622
+  },
+  "Playing": {
+    "cpu_render_ms": 2.82399988174438,
+    "cpu_render_p95": 3.96799993515015,
+    "draws": 1201,
+    "fps": 68.9827232769553,
+    "frame_ms": 14.502,
+    "frames": 180,
+    "gpu_ms": 14.4099998474121,
+    "gpu_p95": 16.3169994354248,
+    "msaa": 1,
+    "p95_ms": 17.005,
+    "scale": 1.0,
+    "size": [
+      2560,
+      1440
+    ],
+    "taa": true,
+    "triangles": 10796764
+  },
+  "Scale125": {
+    "cpu_render_ms": 2.90799999237061,
+    "cpu_render_p95": 3.61700010299683,
+    "draws": 1201,
+    "fps": 52.4471581769578,
+    "frame_ms": 17.983,
+    "frames": 100,
+    "gpu_ms": 17.7049999237061,
+    "gpu_p95": 24.3460006713867,
+    "msaa": 1,
+    "p95_ms": 24.876,
+    "scale": 1.25,
+    "size": [
+      2560,
+      1440
+    ],
+    "taa": true,
+    "triangles": 10796764
+  },
+  "TAA": {
+    "cpu_render_ms": 2.85599994659424,
+    "cpu_render_p95": 3.90300011634827,
+    "draws": 1201,
+    "fps": 80.9297206306044,
+    "frame_ms": 12.498,
+    "frames": 100,
+    "gpu_ms": 12.2790002822876,
+    "gpu_p95": 13.5590000152588,
+    "msaa": 0,
+    "p95_ms": 13.889,
+    "scale": 1.0,
+    "size": [
+      2560,
+      1440
+    ],
+    "taa": true,
+    "triangles": 10796764
+  },
+  "UHD": {
+    "cpu_render_ms": 2.79200005531311,
+    "cpu_render_p95": 3.70499992370605,
+    "draws": 1201,
+    "fps": 34.1899277840345,
+    "frame_ms": 30.173,
+    "frames": 100,
+    "gpu_ms": 29.8600006103516,
+    "gpu_p95": 31.0709991455078,
+    "msaa": 1,
+    "p95_ms": 31.737,
+    "scale": 1.0,
+    "size": [
+      3840,
+      2160
+    ],
+    "taa": true,
+    "triangles": 10796764
+  },
+  "WetNight": {
+    "cpu_render_ms": 3.72000002861023,
+    "cpu_render_p95": 4.59800004959106,
+    "draws": 1204,
+    "fps": 43.6344913200088,
+    "frame_ms": 23.225,
+    "frames": 120,
+    "gpu_ms": 23.1709995269775,
+    "gpu_p95": 25.0160007476807,
+    "msaa": 1,
+    "p95_ms": 25.873,
+    "scale": 1.0,
+    "size": [
+      2560,
+      1440
+    ],
+    "taa": true,
+    "triangles": 10812194
+  },
+  "bake": false,
+  "basis": "[X: (0.087101, 0.0, 0.996199), Y: (-0.103114, 0.994629, 0.009016), Z: (-0.990849, -0.103508, 0.086633)]",
+  "camera_attributes": false,
+  "camera_override": false,
+  "eye": "(-45.62279, 91.07071, -14.79609)",
+  "fov": 103.854438781738,
+  "gpu": "NVIDIA GeForce RTX 4090"
+}

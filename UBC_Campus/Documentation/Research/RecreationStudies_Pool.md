@@ -1,0 +1,15 @@
+# UBC Aquatic Centre · AQUA · VBL10071
+
+[PoolMall](../../Scripts/RecreationStudies_Pool.py) is the aquatic centre beside the transit exchange and the Student Recreation Centre. The AERL building on Main Mall is a separate site. This module replaces the AQUA blockout and old campus envelope in SEC_006_013.
+
+## Exterior references
+
+- [UBC's planning record for DP 13011](https://planning.ubc.ca/aquatic-centre) dates first occupancy to January 2017. The [MJMA and Acton Ostry floor and roof plans](https://planning.ubc.ca/sites/default/files/2020-02/pool%20floor.pdf), sheets A100 and A104, show the southwest entrance, long skylight and plant terrace. [Elevations and sections](https://planning.ubc.ca/sites/default/files/2020-02/pool%20elevation.pdf) establish the sloping canopy, drop over the entry plaza, northern vents and eastern recess. The 2013 proposals predate the completed work.
+- [UBC Properties Trust](https://ubcproperties.com/project/aquatic-centre/) includes a [southwest arrival photograph by Kent Kallberg](https://ubcproperties.com/wp-content/uploads/2023/08/UBC-Aquatic-Centre-Photo-Credit-Kent-Kallberg-1-1024x716.jpg). The angled western glazing, narrow folded panels, recessed automatic door, frit bands, sign and bicycle stands follow the photograph. [Acton Ostry's project](https://www.actonostry.ca/work/community/ubc-aquatic-centre) provides additional entrance photographs.
+- The [Google Maps oblique](https://www.google.com/maps/@49.2666379,-123.2489881,161a,35y,39.47t/data=!3m1!1e3) informed the long skylight, west roof plant and eastern fold. The [east-side UBC Studios panorama](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICOh9-LrwE&heading=262.63&pitch=2.36&fov=84) shows the dark slatted base. [E13, UBC Studios, July 2019](https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIDa_YrtFg&heading=304.27&pitch=6.03&fov=84) shows the south berm, short steps and rails, blue 37 marker and zigzag stands. The calibration pass checked these views. They influence architectural estimates only.
+
+## Fit and limitations
+
+The outer shell reuses the six archived UBC plan corners and 102.532 m roof peak. The imported entrance file contains ten features. Seven match modelled wall lines within 0.077 m. On the east, three UBC points fall 2.521, 3.623 and 4.013 m beyond the door wall, directly beside the paved transit route. To preserve that walk, the model holds their along-wall positions and projects the jambs back beneath the canopy. The east recess and gate depths need field review. The upper opening pattern, folded cladding pitch, exact elevations, lettering, berm details and placement of stands are estimates. No pool interior is included.
+
+The upper and lower edges of each fold are independently modelled. The structure carries 120 rooflight panes and 220 wall or door panes. Nineteen wave hoops and a low bank mark the south side. Collision checks use inclined contacts for the southeast stair approach and landing. The camera sites avoid the adjacent parking lot proxy. The exchange shelters remain outside this module.

@@ -1,0 +1,15 @@
+{
+  "asset": "https://polyhaven.com/a/kloofendal_28d_misty_puresky",
+  "license": "CC0",
+  "authors": {
+    "Greg Zaal": "Processing",
+    "Jenelle van Heerden": "Photography"
+  },
+  "dimensions_mm": null,
+  "files": {
+    "kloofendal_28d_misty_puresky.hdr": {
+      "md5": "c8daf26e6596f253c0bd308e21fa6486",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloofendal_28d_misty_puresky_4k.hdr"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Ambulance station and AYO Smart Home
+
+WesbrookServices covers the station at 2333 Wesbrook Mall, VBL10186, and the AYO demonstration home at 5935 Agronomy Road, VBL10294. Their former blocks and envelopes are superseded together. Views AmbulanceStation and AyoHouse face the apparatus doors and solar approach. Production work awaits user testing.
+
+## Geometry and reference evidence
+
+The two wood structures use separate GIS objects. The ten-vertex station and four-vertex AYO exterior keep the UBC Vancouver local frame, 28° Garden rotation around UTM zone 10N origin 481536, 5457152. Terrain is close to 94.2–94.5 m. Several higher NRCan returns cross the station and yard under nearby tree crowns. The building heights of 6.44 and 4.78198 m establish roof limits, and roof pitch remains interpretive.
+
+[UBC Facilities](https://facilities.ubc.ca/resources/ambulance-station/) identifies the station. July 2018 Street View U53QyulWrATeaGPxEPLwQQ at 154° shows a brown hipped roof over white vertical battens and a horizontal dado. Both segmented doors have an oval window, sign and lamp. Three yellow posts and paired yellow lines divide the drive. The lower side wing, west windows and material ageing are estimates. Entrance 616 sits about 1.47 m inside the mapped edge on path 5547. West doors 1031 and 1032 move approximately 0.34 m towards the exposed face. Paths 5553 and 5554 approach from Wesbrook Mall.
+
+[AYO Smart Home pilot photograph](https://gabreport.com/wp-content/uploads/2017/08/ayo17.jpg) and [project description](https://gabreport.com/partner-in-reconciliation-building-for-the-indigenous-people-of-canada/) show the timber columns, slate siding, pale transoms, roof panels, detached low solar racks and a narrow walk through the aggregate. [Google aerial](https://www.google.com/maps/@49.262445,-123.243454,88a,35y,39.47t/data=!3m1!1e3) and July 2022 Street View CIHM0ogKEICAgICu0ubbrwE at 10° support a shallow grey roof and five porch openings. The source point 1033 on the east face is separate from the photographed south door. The porch, rack spacing, small side windows and southern approach are inferred. The survey lists the pilot as unoccupied. Current equipment and site occupancy need fresh evidence.
